@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Gul hjullastare</title>
+  <desc id="desc">En kraftig gul hjullastare med fyra stora hjul, glasad förarhytt och en bred skopa framtill.</desc>
+  <defs>
+    <linearGradient id="body" x2="0" y2="1"><stop stop-color="#f2c346"/><stop offset="1" stop-color="#dba226"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#4c6a63"/><stop offset="1" stop-color="#243e38"/></linearGradient>
+  </defs>
+  <path fill="#f1efe8" d="M0 0h640v400H0z"/>
+  <circle cx="151" cy="131" r="72" fill="#e9e6db"/>
+  <path d="M0 291h640v109H0z" fill="#e8e5dd"/>
+  <path d="M35 291h571M464 307h122M44 325h65" stroke="#d7d4cb" stroke-width="2"/>
+  <ellipse cx="329" cy="332" rx="245" ry="17" fill="#d3d0c6"/>
+  <path d="M111 221q0-18 17-18h104l17-57h74l28 80 43 15 15 40H112z" fill="url(#body)"/>
+  <path d="M119 253h278v30H119z" fill="#b78620"/>
+  <path d="m249 155-14 68h98l-21-68z" fill="url(#glass)"/>
+  <path d="m254 161-11 54h23v-54z" fill="#79978c" opacity=".6"/>
+  <path d="M274 153v73m-42 4h106" stroke="#273c32" stroke-width="5"/>
+  <path d="M246 145h77" stroke="#3f4b35" stroke-width="7" stroke-linecap="round"/>
+  <path d="M288 134h13v9h-13z" fill="#de8b28"/>
+  <path d="M134 215h69v30h-69z" fill="#ba9235"/>
+  <path d="M143 219v22m10-22v22m10-22v22m10-22v22m10-22v22m10-22v22" stroke="#5d5636" stroke-width="4"/>
+  <path d="M214 198v-30h-9" fill="none" stroke="#3d4937" stroke-width="7"/>
+  <path d="m347 250 65-48 61 48-15 19-51-37-44 39z" fill="#e4ab29"/>
+  <path d="m354 235 48-38 68 43" fill="none" stroke="#a9771a" stroke-width="7"/>
+  <path d="m370 242 51-19 42 36" fill="none" stroke="#354536" stroke-width="10" stroke-linecap="round"/>
+  <path d="m379 239 34-13" stroke="#b0b4a5" stroke-width="6" stroke-linecap="round"/>
+  <path d="m460 242 35-20 29 62 51 9-7 26H466l-13-40z" fill="#4d5846"/>
+  <path d="m473 246 16-11 31 60h47l-3 13h-89l-10-29z" fill="#6d755e"/>
+  <path d="M466 319h106" stroke="#344231" stroke-width="7"/>
+  <g fill="#27342d" stroke="#1c2922" stroke-width="3"><circle cx="168" cy="285" r="49"/><circle cx="352" cy="285" r="49"/></g>
+  <g fill="none" stroke="#485044" stroke-width="7" stroke-dasharray="10 9"><circle cx="168" cy="285" r="40"/><circle cx="352" cy="285" r="40"/></g>
+  <g fill="#d3a33c"><circle cx="168" cy="285" r="24"/><circle cx="352" cy="285" r="24"/></g>
+  <g fill="#8e7539"><circle cx="168" cy="285" r="10"/><circle cx="352" cy="285" r="10"/></g>
+  <path d="M118 245q48-39 97 0m90 0q48-39 97 0" fill="none" stroke="#e9b630" stroke-width="12"/>
+  <path d="M282 239h19v5h-19z" fill="#424b33"/>
+  <circle cx="408" cy="215" r="8" fill="#786a2d"/>
+  <circle cx="463" cy="256" r="7" fill="#786a2d"/>
+</svg>

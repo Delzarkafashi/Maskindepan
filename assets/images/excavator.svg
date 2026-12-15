@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Gul bandgrävmaskin</title>
+  <desc id="desc">En gul grävmaskin med mörk hytt, band och upplyft grävarm på en ljus sandfärgad arbetsplats.</desc>
+  <defs>
+    <linearGradient id="body" x2="0" y2="1"><stop stop-color="#f3c649"/><stop offset="1" stop-color="#dca626"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#46645f"/><stop offset="1" stop-color="#223c39"/></linearGradient>
+  </defs>
+  <path fill="#f1efe8" d="M0 0h640v400H0z"/>
+  <circle cx="497" cy="115" r="72" fill="#e9e6db"/>
+  <path d="M0 291h640v109H0z" fill="#e8e5dd"/>
+  <path d="M35 291h571M464 307h122M44 325h65" stroke="#d7d4cb" stroke-width="2"/>
+  <ellipse cx="328" cy="332" rx="233" ry="17" fill="#d3d0c6"/>
+  <rect x="113" y="280" width="267" height="46" rx="23" fill="#28332e"/>
+  <rect x="126" y="290" width="241" height="26" rx="13" fill="#4c5146"/>
+  <g fill="#727362"><circle cx="144" cy="303" r="10"/><circle cx="187" cy="303" r="10"/><circle cx="230" cy="303" r="10"/><circle cx="273" cy="303" r="10"/><circle cx="316" cy="303" r="10"/><circle cx="349" cy="303" r="10"/></g>
+  <path d="M129 285h234M129 321h234" stroke="#131f1b" stroke-width="4" stroke-dasharray="13 6"/>
+  <rect x="211" y="265" width="93" height="18" rx="5" fill="#5a5a45"/>
+  <path d="M122 235q0-16 17-16h97v-56q0-14 14-14h57l30 84v34H122z" fill="url(#body)"/>
+  <path d="M124 250h214v18H124z" fill="#c68c1c"/>
+  <path d="M246 160h53l26 72h-79z" fill="url(#glass)"/>
+  <path d="M252 166h19v59h-19z" fill="#78958b" opacity=".55"/>
+  <path d="M278 162v72M242 238h90" stroke="#203530" stroke-width="5"/>
+  <rect x="293" y="238" width="20" height="4" rx="2" fill="#3e4835"/>
+  <rect x="139" y="231" width="65" height="18" rx="3" fill="#b58b2d"/>
+  <path d="M149 234v12m9-12v12m9-12v12m9-12v12m9-12v12m9-12v12" stroke="#574f32" stroke-width="3"/>
+  <path d="m315 218 46-124q5-13 18-13h53l-6 28-42 2-36 124z" fill="url(#body)"/>
+  <path d="m374 102 49-5 84 126-22 12-84-119-26 1z" fill="#e3ac2a"/>
+  <path d="m422 102 82 121" stroke="#a67418" stroke-width="6"/>
+  <path d="m350 199 25-74M389 113l69 93" stroke="#3f4537" stroke-width="10" stroke-linecap="round"/>
+  <path d="m354 188 18-53M396 121l44 60" stroke="#a8aaa0" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#6b642f"><circle cx="333" cy="222" r="9"/><circle cx="378" cy="103" r="8"/><circle cx="419" cy="101" r="8"/><circle cx="499" cy="228" r="8"/></g>
+  <path d="m490 230 37-8 9 31 27 10-12 33-50-9-24-36z" fill="#4b5143"/>
+  <path d="m502 236 20-5 8 28 24 11-7 14-39-7z" fill="#67705b"/>
+  <path d="m510 287 3 12m14-9 3 12m14-10 3 11" stroke="#354135" stroke-width="6"/>
+  <path d="M238 148h64" stroke="#4a513a" stroke-width="6" stroke-linecap="round"/>
+  <rect x="264" y="137" width="12" height="9" rx="3" fill="#dc8d28"/>
+  <path d="M208 210v-23h-9" fill="none" stroke="#374534" stroke-width="5"/>
+</svg>

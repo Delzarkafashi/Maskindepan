@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Gul teleskoplastare</title>
+  <desc id="desc">En gul teleskoplastare med fyra grova hjul och en lång teleskoparm som bär en pallgaffel.</desc>
+  <defs>
+    <linearGradient id="body" x2="0" y2="1"><stop stop-color="#f1c344"/><stop offset="1" stop-color="#dca126"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#4a6b60"/><stop offset="1" stop-color="#233b34"/></linearGradient>
+  </defs>
+  <path fill="#f1efe8" d="M0 0h640v400H0z"/>
+  <circle cx="465" cy="129" r="72" fill="#e9e6db"/>
+  <path d="M0 291h640v109H0z" fill="#e8e5dd"/>
+  <path d="M35 291h571M464 307h122M44 325h65" stroke="#d7d4cb" stroke-width="2"/>
+  <ellipse cx="328" cy="332" rx="244" ry="17" fill="#d3d0c6"/>
+  <path d="M113 239q0-17 18-17h92l16-68h66l26 85h78v47H113z" fill="url(#body)"/>
+  <path d="m246 164-12 65h82l-20-65z" fill="url(#glass)"/>
+  <path d="m251 171-9 50h20v-50z" fill="#859e90" opacity=".55"/>
+  <path d="M270 162v69m-38 5h87" stroke="#2d4134" stroke-width="5"/>
+  <path d="M239 153h66" stroke="#434e35" stroke-width="7" stroke-linecap="round"/>
+  <rect x="265" y="141" width="12" height="9" rx="3" fill="#df8b29"/>
+  <path d="M115 263h296v24H115z" fill="#b58420"/>
+  <path d="M132 235h67v18h-67z" fill="#ba9032"/>
+  <path d="M140 239v10m9-10v10m9-10v10m9-10v10m9-10v10m9-10v10" stroke="#5d5734" stroke-width="3"/>
+  <path d="M212 218v-29h-10" fill="none" stroke="#354535" stroke-width="6"/>
+  <path d="m329 250 129-121 26 25-131 120z" fill="url(#body)"/>
+  <path d="m355 247 121-111 17 19-120 112z" fill="#b78620"/>
+  <path d="m384 220 119-110 16 17-119 110z" fill="#e5b338"/>
+  <path d="m405 207 105-97 8 9-105 97z" fill="#f3ce61"/>
+  <path d="m360 246 53-49" stroke="#384838" stroke-width="11" stroke-linecap="round"/>
+  <path d="m369 237 29-27" stroke="#b5b7a9" stroke-width="6" stroke-linecap="round"/>
+  <path d="m510 112 22 17-15 21-22-17z" fill="#5b6248"/>
+  <path d="M524 139v91h-13v-91z" fill="#394b39"/>
+  <path d="M512 217h60v10h-60zm-7 12h59v9h-59z" fill="#4d5e47"/>
+  <path d="M520 144v67" stroke="#748068" stroke-width="4"/>
+  <g fill="#28352c" stroke="#1d2b22" stroke-width="3"><circle cx="168" cy="286" r="47"/><circle cx="366" cy="286" r="47"/></g>
+  <g fill="none" stroke="#485044" stroke-width="7" stroke-dasharray="10 9"><circle cx="168" cy="286" r="38"/><circle cx="366" cy="286" r="38"/></g>
+  <g fill="#d3a33c"><circle cx="168" cy="286" r="23"/><circle cx="366" cy="286" r="23"/></g>
+  <g fill="#8d7337"><circle cx="168" cy="286" r="9"/><circle cx="366" cy="286" r="9"/></g>
+  <path d="M120 249q48-35 96 0m102 0q48-35 96 0" fill="none" stroke="#e8b330" stroke-width="11"/>
+  <circle cx="344" cy="257" r="8" fill="#74652b"/>
+  <rect x="283" y="242" width="17" height="4" rx="2" fill="#475033"/>
+</svg>
