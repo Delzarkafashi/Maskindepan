@@ -1,7 +1,9 @@
 import { statusLabels, machineImages } from './machines.js';
-import { getMachines } from './api.js';
+import { getMachines, createMachine, updateMachine } from './api.js';
 
 let machines = [];
+let editingId = null;
+let busy = false;
 const filters = { search: '', type: 'all', status: 'all', sort: 'name' };
 
 // Vecka 4: bearbeta en array med funktioner, loopar och villkor.
@@ -60,6 +62,11 @@ function createMachineCard(machine) {
     document.querySelector('#feedback').textContent = `${machine.name}: ${statusLabels[machine.status]}.`;
   });
   bottom.append(statusButton);
+  const editButton = element('button', 'text-button', 'Redigera ↗');
+  editButton.type = 'button';
+  editButton.setAttribute('aria-label', `Redigera ${machine.name}`);
+  editButton.addEventListener('click', () => openEditor(machine));
+  bottom.append(editButton);
   body.append(element('p', 'machine-type', machine.type.toLocaleUpperCase('sv-SE')), heading, specs, bottom);
   card.append(picture, body);
   return card;
@@ -119,35 +126,67 @@ const form = document.querySelector('#machine-form');
 document.querySelector('#machine-year').max = new Date().getFullYear() + 1;
 
 document.querySelector('#add-machine').addEventListener('click', () => {
+  openEditor();
+});
+
+function openEditor(machine = null) {
+  editingId = machine?.id ?? null;
   form.reset();
+  if (machine) {
+    for (const field of ['name', 'type', 'status', 'weight', 'year', 'price']) {
+      form.elements[field].value = machine[field];
+    }
+  }
+  document.querySelector('#dialog-title').textContent = machine ? 'Redigera maskin' : 'Lägg till maskin';
+  document.querySelector('#save-machine').textContent = machine ? 'Spara ändringar' : 'Lägg till maskin';
   document.querySelector('#form-error').textContent = '';
   dialog.showModal();
   document.querySelector('#machine-name').focus();
-});
+}
+
+function setBusy(value) {
+  busy = value;
+  document.querySelectorAll('#add-machine, #machine-grid button, #machine-form button, #machine-form input, #machine-form select').forEach(control => { control.disabled = value; });
+  document.querySelector('#save-machine').textContent = value ? 'Sparar…' : editingId ? 'Spara ändringar' : 'Lägg till maskin';
+}
+
+function showFeedback(message, kind = 'success') {
+  const feedback = document.querySelector('#feedback');
+  feedback.textContent = message;
+  feedback.dataset.kind = kind;
+}
 document.querySelector('#close-dialog').addEventListener('click', () => dialog.close());
 document.querySelector('#cancel-dialog').addEventListener('click', () => dialog.close());
-form.addEventListener('submit', event => {
+form.addEventListener('submit', async event => {
   event.preventDefault();
-  if (!form.reportValidity()) return;
+  if (busy || !form.reportValidity()) return;
   const data = new FormData(form);
   const machine = {
-    id: crypto.randomUUID(),
     name: data.get('name').trim(),
     type: data.get('type'),
     status: data.get('status'),
     weight: data.get('weight').trim(),
     year: Number(data.get('year')),
     price: Number(data.get('price')),
-    image: machineImages[data.get('type')],
   };
   if (machine.name.length < 2 || !machine.weight) {
     document.querySelector('#form-error').textContent = 'Ange ett namn med minst två tecken och en vikt.';
     return;
   }
-  machines.push(machine);
-  renderMachines();
-  dialog.close();
-  document.querySelector('#feedback').textContent = `${machine.name} har lagts till. Ändringen sparas tills sidan laddas om.`;
+  setBusy(true);
+  document.querySelector('#form-error').textContent = '';
+  try {
+    const saved = editingId ? await updateMachine(editingId, machine) : await createMachine(machine);
+    if (editingId) machines = machines.map(item => item.id === editingId ? saved : item);
+    else machines.push(saved);
+    renderMachines();
+    dialog.close();
+    showFeedback(`${saved.name} har ${editingId ? 'uppdaterats' : 'lagts till'}.`);
+  } catch (error) {
+    document.querySelector('#form-error').textContent = `Kunde inte spara. ${error.message}`;
+  } finally {
+    setBusy(false);
+  }
 });
 
 async function loadMachines() {
