@@ -1,9 +1,10 @@
 import { statusLabels, machineImages } from './machines.js';
-import { getMachines, createMachine, updateMachine } from './api.js';
+import { getMachines, createMachine, updateMachine, changeMachineStatus, deleteMachine } from './api.js';
 
 let machines = [];
 let editingId = null;
 let busy = false;
+let deletingMachine = null;
 const filters = { search: '', type: 'all', status: 'all', sort: 'name' };
 
 // Vecka 4: bearbeta en array med funktioner, loopar och villkor.
@@ -52,22 +53,42 @@ function createMachineCard(machine) {
   bottom.append(price);
   const statusButton = element('button', 'text-button', 'Byt status ↻');
   statusButton.type = 'button';
-  statusButton.hidden = true;
   statusButton.setAttribute('aria-label', `Byt status för ${machine.name}`);
-  statusButton.addEventListener('click', () => {
+  statusButton.addEventListener('click', async () => {
+    if (busy) return;
     const statuses = Object.keys(statusLabels);
     const nextIndex = (statuses.indexOf(machine.status) + 1) % statuses.length;
-    machine.status = statuses[nextIndex];
-    renderMachines();
-    document.querySelector('#feedback').textContent = `${machine.name}: ${statusLabels[machine.status]}.`;
+    setBusy(true);
+    try {
+      const saved = await changeMachineStatus(machine.id, statuses[nextIndex]);
+      machines = machines.map(item => item.id === saved.id ? saved : item);
+      renderMachines();
+      showFeedback(`${saved.name}: ${statusLabels[saved.status]}.`);
+    } catch (error) {
+      showFeedback(`Kunde inte ändra status. ${error.message}`, 'error');
+    } finally {
+      setBusy(false);
+    }
   });
-  bottom.append(statusButton);
   const editButton = element('button', 'text-button', 'Redigera ↗');
   editButton.type = 'button';
   editButton.setAttribute('aria-label', `Redigera ${machine.name}`);
   editButton.addEventListener('click', () => openEditor(machine));
   bottom.append(editButton);
   body.append(element('p', 'machine-type', machine.type.toLocaleUpperCase('sv-SE')), heading, specs, bottom);
+  const actions = element('div', 'machine-actions');
+  const removeButton = element('button', 'text-button delete-button', 'Ta bort');
+  removeButton.type = 'button';
+  removeButton.setAttribute('aria-label', `Ta bort ${machine.name}`);
+  removeButton.addEventListener('click', () => {
+    deletingMachine = machine;
+    document.querySelector('#delete-description').textContent = `Vill du ta bort ${machine.name} från maskinparken? Detta går inte att ångra.`;
+    document.querySelector('#delete-error').textContent = '';
+    deleteDialog.showModal();
+    document.querySelector('#cancel-delete').focus();
+  });
+  actions.append(statusButton, removeButton);
+  body.append(actions);
   card.append(picture, body);
   return card;
 }
@@ -146,7 +167,7 @@ function openEditor(machine = null) {
 
 function setBusy(value) {
   busy = value;
-  document.querySelectorAll('#add-machine, #machine-grid button, #machine-form button, #machine-form input, #machine-form select').forEach(control => { control.disabled = value; });
+  document.querySelectorAll('#add-machine, #machine-grid button, #machine-form button, #machine-form input, #machine-form select, #confirm-delete, #cancel-delete').forEach(control => { control.disabled = value; });
   document.querySelector('#save-machine').textContent = value ? 'Sparar…' : editingId ? 'Spara ändringar' : 'Lägg till maskin';
 }
 
@@ -157,6 +178,23 @@ function showFeedback(message, kind = 'success') {
 }
 document.querySelector('#close-dialog').addEventListener('click', () => dialog.close());
 document.querySelector('#cancel-dialog').addEventListener('click', () => dialog.close());
+const deleteDialog = document.querySelector('#delete-dialog');
+document.querySelector('#cancel-delete').addEventListener('click', () => deleteDialog.close());
+document.querySelector('#confirm-delete').addEventListener('click', async () => {
+  if (busy || !deletingMachine) return;
+  setBusy(true);
+  try {
+    await deleteMachine(deletingMachine.id);
+    machines = machines.filter(machine => machine.id !== deletingMachine.id);
+    renderMachines();
+    deleteDialog.close();
+    showFeedback(`${deletingMachine.name} har tagits bort.`);
+  } catch (error) {
+    document.querySelector('#delete-error').textContent = `Kunde inte ta bort maskinen. ${error.message}`;
+  } finally {
+    setBusy(false);
+  }
+});
 form.addEventListener('submit', async event => {
   event.preventDefault();
   if (busy || !form.reportValidity()) return;
@@ -190,6 +228,8 @@ form.addEventListener('submit', async event => {
 });
 
 async function loadMachines() {
+  if (busy) return;
+  setBusy(true);
   const feedback = document.querySelector('#feedback');
   const retry = document.querySelector('#retry-load');
   document.querySelector('#machine-grid').replaceChildren();
@@ -211,6 +251,7 @@ async function loadMachines() {
     document.querySelector('#result-summary').textContent = 'Maskinparken kunde inte hämtas';
   } finally {
     document.querySelector('#machine-grid').setAttribute('aria-busy', 'false');
+    setBusy(false);
   }
 }
 

@@ -149,6 +149,13 @@ dialog::backdrop { background: #18271c77; backdrop-filter: blur(3px); }
 .dialog-actions { display: flex; justify-content: flex-end; gap: 10px; padding-top: 21px; margin-top: 20px; border-top: 1px solid var(--line); }
 .form-error { color: #a52c1e; font-size: 12px; margin: 13px 0 0; }
 .form-error:empty { display: none; }
+.machine-actions { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid #eef0ec; margin-top: 12px; padding-top: 5px; }
+.machine-actions .text-button { padding-left: 0; }
+.delete-button { color: #96614e; }
+.button.danger { background: #a8392b; color: white; border-color: #a8392b; }
+.button.danger:hover { background: #892c20; }
+#delete-title { font-size: 24px; letter-spacing: -.5px; }
+#delete-description { font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
 @media (max-width: 400px) {
   dialog { padding: 22px 18px; }
   .form-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }

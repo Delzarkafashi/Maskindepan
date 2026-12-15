@@ -18,3 +18,5 @@ async function request(path = '', options = {}) {
 export const getMachines = () => request();
 export const createMachine = machine => request('', { method: 'POST', body: JSON.stringify(machine) });
 export const updateMachine = (id, machine) => request(`/${encodeURIComponent(id)}`, { method: 'PUT', body: JSON.stringify(machine) });
+export const changeMachineStatus = (id, status) => request(`/${encodeURIComponent(id)}`, { method: 'PATCH', body: JSON.stringify({ status }) });
+export const deleteMachine = id => request(`/${encodeURIComponent(id)}`, { method: 'DELETE' });
