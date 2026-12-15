@@ -4,6 +4,17 @@ Detta repo ska innehålla kursprojektet **Maskindepån**, en webbplats med gräv
 
 Det här dokumentet är den sparade planen som vi utgår från när projektet byggs och återanvänds.
 
+Detta är en demo för nybörjare. Vi använder få exempel och tydlig kod. Varje vecka bygger vidare med just veckans moment.
+
+## Den här grenen: v3 – Responsiv design
+
+Öppna sidan och ändra webbläsarfönstrets bredd. Jämför en, två och tre kolumner.
+
+Vi bygger i två små steg:
+
+1. Placera maskinerna med Grid.
+2. Ändra antal kolumner med media queries.
+
 ## Veckoplanering
 
 | Vecka | Tekniskt innehåll | Vad vi bygger i Maskindepån |

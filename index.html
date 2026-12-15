@@ -3,47 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Maskindepån – överblick över grävmaskiner, hjullastare och andra maskiner. Ett kursprojekt i HTML, CSS och JavaScript.">
-  <title>Maskinöversikt | Maskindepån</title>
+  <title>Maskindepån</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Hoppa till innehållet</a>
-  <aside class="sidebar" aria-label="Sidomeny">
-    <a class="brand" href="./" aria-label="Maskindepån, startsida"><span class="brand-symbol" aria-hidden="true">M<span>↗</span></span><span>Maskindepån<span class="brand-caption">RÄTT MASKIN. RÄTT JOBB.</span></span></a>
-    <p class="nav-label">DIN ARBETSPLATS</p>
-    <nav aria-label="Huvudnavigation">
-      <a class="nav-item active" href="#maskiner" aria-current="page"><span aria-hidden="true">▦</span> Maskinöversikt</a>
-      <a class="nav-item" href="#om-depan"><span aria-hidden="true">ⓘ</span> Om depån</a>
-      <a class="nav-item" href="#kontakt"><span aria-hidden="true">↗</span> Kontakt</a>
+  <header>
+    <h1>Maskindepån</h1>
+    <p>Här kan du hyra maskiner för stora och små jobb.</p>
+    <nav>
+      <a href="#maskiner">Våra maskiner</a>
+      <a href="#kontakt">Kontakt</a>
     </nav>
-    <section class="sidebar-note" aria-labelledby="sidebar-heading"><span class="small-label">BYGG MED OSS</span><h2 id="sidebar-heading">Stora jobb börjar<br>med rätt maskin.</h2><p>En samlad plats för hela maskinparken.</p><span class="note-arrow" aria-hidden="true">↗</span></section>
-    <div class="sidebar-footer"><span class="avatar" aria-hidden="true">MD</span><div><strong>Maskindepån</strong><span>Din lokala maskinpartner</span></div></div>
-  </aside>
-  <div class="workspace">
-    <header class="topbar"><span class="breadcrumb">Depån <span aria-hidden="true">/</span> <strong>Maskinöversikt</strong></span><span class="topbar-note"><span class="online-dot" aria-hidden="true"></span> Koll på maskinparken</span></header>
-    <main id="main">
-      <section id="maskiner" aria-labelledby="page-title">
-        <div class="page-heading"><div><p class="eyebrow"><span aria-hidden="true"></span> MASKINPARKEN</p><h1 id="page-title">Redo för nästa <em>stora jobb.</em></h1><p class="intro">Alla dina maskiner. En tydlig överblick.</p></div><a class="button primary" href="#kontakt">Kontakta depån <span aria-hidden="true">↗</span></a></div>
-        <section class="stats-grid" aria-label="Maskinparkens status">
-          <div class="stat-card"><span>Totalt i maskinparken</span><strong id="stat-total">6</strong><span class="stat-foot">Maskiner för varje uppdrag <span aria-hidden="true">↗</span></span></div>
-          <div class="stat-card"><span><i class="status-dot available" aria-hidden="true"></i> Tillgängliga</span><strong id="stat-available">3</strong><span class="stat-foot">Redo att rulla ut</span></div>
-          <div class="stat-card"><span><i class="status-dot rented" aria-hidden="true"></i> Uthyrda</span><strong id="stat-rented">2</strong><span class="stat-foot">Ute och gör skillnad</span></div>
-          <div class="stat-card"><span><i class="status-dot service" aria-hidden="true"></i> På service</span><strong id="stat-service">1</strong><span class="stat-foot">Snart tillbaka i arbete</span></div>
-        </section>
-        <div class="section-heading"><h2>Våra maskiner <span class="count-badge" id="machine-count">6</span></h2><span class="section-caption">Kraft för alla typer av projekt</span></div>
-        <div id="machine-grid" class="machine-grid">
-          <article class="machine-card"><div class="machine-image"><span class="status-badge available">Tillgänglig</span><img src="assets/images/excavator.svg" alt="Gul grävmaskin med skopa och larvband" width="640" height="400"><span class="machine-id">MD-001</span></div><div class="machine-body"><p class="machine-type">GRÄVMASKIN</p><h3>Volvo EC220 E</h3><dl class="machine-specs"><div><dt>Vikt</dt><dd>22 ton</dd></div><div><dt>Årsmodell</dt><dd>2022</dd></div></dl><div class="machine-bottom"><p class="price">2 400 <span>kr / dag</span></p><span class="card-arrow" aria-hidden="true">↗</span></div></div></article>
-          <article class="machine-card"><div class="machine-image"><span class="status-badge rented">Uthyrd</span><img src="assets/images/excavator.svg" alt="Gul grävmaskin med skopa och larvband" width="640" height="400" loading="lazy"><span class="machine-id">MD-002</span></div><div class="machine-body"><p class="machine-type">GRÄVMASKIN</p><h3>Caterpillar 320</h3><dl class="machine-specs"><div><dt>Vikt</dt><dd>21 ton</dd></div><div><dt>Årsmodell</dt><dd>2021</dd></div></dl><div class="machine-bottom"><p class="price">2 200 <span>kr / dag</span></p><span class="card-arrow" aria-hidden="true">↗</span></div></div></article>
-          <article class="machine-card"><div class="machine-image"><span class="status-badge available">Tillgänglig</span><img src="assets/images/loader.svg" alt="Gul hjullastare med stor skopa" width="640" height="400" loading="lazy"><span class="machine-id">MD-003</span></div><div class="machine-body"><p class="machine-type">HJULLASTARE</p><h3>Volvo L120H</h3><dl class="machine-specs"><div><dt>Vikt</dt><dd>20 ton</dd></div><div><dt>Årsmodell</dt><dd>2023</dd></div></dl><div class="machine-bottom"><p class="price">1 900 <span>kr / dag</span></p><span class="card-arrow" aria-hidden="true">↗</span></div></div></article>
-          <article class="machine-card"><div class="machine-image"><span class="status-badge service">På service</span><img src="assets/images/dumper.svg" alt="Gul dumper med tippflak" width="640" height="400" loading="lazy"><span class="machine-id">MD-004</span></div><div class="machine-body"><p class="machine-type">DUMPER</p><h3>Volvo A30G</h3><dl class="machine-specs"><div><dt>Vikt</dt><dd>23 ton</dd></div><div><dt>Årsmodell</dt><dd>2020</dd></div></dl><div class="machine-bottom"><p class="price">2 800 <span>kr / dag</span></p><span class="card-arrow" aria-hidden="true">↗</span></div></div></article>
-          <article class="machine-card"><div class="machine-image"><span class="status-badge rented">Uthyrd</span><img src="assets/images/telehandler.svg" alt="Gul teleskoplastare med lyftgafflar" width="640" height="400" loading="lazy"><span class="machine-id">MD-005</span></div><div class="machine-body"><p class="machine-type">TELESKOPLASTARE</p><h3>JCB 540-140</h3><dl class="machine-specs"><div><dt>Vikt</dt><dd>11 ton</dd></div><div><dt>Årsmodell</dt><dd>2022</dd></div></dl><div class="machine-bottom"><p class="price">1 600 <span>kr / dag</span></p><span class="card-arrow" aria-hidden="true">↗</span></div></div></article>
-          <article class="machine-card"><div class="machine-image"><span class="status-badge available">Tillgänglig</span><img src="assets/images/excavator.svg" alt="Gul kompakt grävmaskin med larvband" width="640" height="400" loading="lazy"><span class="machine-id">MD-006</span></div><div class="machine-body"><p class="machine-type">GRÄVMASKIN</p><h3>Komatsu PC138US</h3><dl class="machine-specs"><div><dt>Vikt</dt><dd>14 ton</dd></div><div><dt>Årsmodell</dt><dd>2023</dd></div></dl><div class="machine-bottom"><p class="price">1 700 <span>kr / dag</span></p><span class="card-arrow" aria-hidden="true">↗</span></div></div></article>
-        </div>
-      </section>
-      <section class="depot-banner" id="om-depan" aria-labelledby="depot-title"><div><p class="small-label">DIN PARTNER PÅ ARBETSPLATSEN</p><h2 id="depot-title">Maskiner som tar<br>ditt projekt framåt.</h2><p>Från första spadtaget till sista lyftet. Hos Maskindepån finns kraften för jobbet.</p></div><ul><li><span aria-hidden="true">✓</span> En maskin för varje uppdrag</li><li><span aria-hidden="true">✓</span> Tydlig status på hela maskinparken</li><li><span aria-hidden="true">✓</span> Nära till hjälp när du behöver den</li></ul></section>
-      <footer id="kontakt"><p><strong>Maskindepån</strong> <span>· Ett kursprojekt som växer, steg för steg.</span></p><a href="mailto:kontakt@example.com">Kontakta depån ↗</a><p class="demo-note">Demoprojekt för undervisning. Maskiner och kontaktuppgifter är exempel.</p></footer>
-    </main>
-  </div>
+  </header>
+
+  <main id="maskiner">
+    <h2>Våra maskiner</h2>
+    <div id="machine-list" class="machine-list">
+      <article class="machine-card">
+        <h3>Volvo EC220 E</h3>
+        <img src="assets/images/excavator.svg" alt="En gul grävmaskin" width="300">
+        <p>Grävmaskin</p>
+        <p class="available">Tillgänglig</p>
+      </article>
+      <article class="machine-card">
+        <h3>Volvo L120H</h3>
+        <img src="assets/images/loader.svg" alt="En gul hjullastare" width="300">
+        <p>Hjullastare</p>
+        <p class="rented">Uthyrd</p>
+      </article>
+      <article class="machine-card">
+        <h3>Volvo A30G</h3>
+        <img src="assets/images/dumper.svg" alt="En gul dumper" width="300">
+        <p>Dumper</p>
+        <p class="service">På service</p>
+      </article>
+    </div>
+  </main>
+
+  <footer id="kontakt">
+    <h2>Kontakt</h2>
+    <a href="mailto:kontakt@example.com">kontakt@example.com</a>
+  </footer>
 </body>
 </html>
