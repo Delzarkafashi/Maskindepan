@@ -1,4 +1,8 @@
-import { machines, statusLabels, machineImages } from './machines.js';
+import { statusLabels, machineImages } from './machines.js';
+import { getMachines } from './api.js';
+
+let machines = [];
+const message = document.querySelector('#message');
 
 const list = document.querySelector('#machine-list');
 const search = document.querySelector('#search');
@@ -66,6 +70,7 @@ const typeInput = document.querySelector('#machine-type');
 
 form.addEventListener('submit', (event) => {
   event.preventDefault();
+  if (form.querySelector('button').disabled) return;
   nameInput.value = nameInput.value.trim();
   if (!form.reportValidity()) return;
 
@@ -83,4 +88,17 @@ form.addEventListener('submit', (event) => {
   renderMachines();
 });
 
-renderMachines();
+async function start() {
+  const submitButton = form.querySelector('button');
+  submitButton.disabled = true;
+  try {
+    machines = await getMachines();
+    renderMachines();
+    message.textContent = '';
+    submitButton.disabled = false;
+  } catch (error) {
+    message.textContent = 'Kunde inte hämta maskiner. ' + error.message + ' Ladda om sidan för att försöka igen.';
+  }
+}
+
+start();
