@@ -4,6 +4,17 @@ Detta repo ska innehålla kursprojektet **Maskindepån**, en webbplats med gräv
 
 Det här dokumentet är den sparade planen som vi utgår från när projektet byggs och återanvänds.
 
+Detta är en demo för nybörjare. Vi använder få exempel och tydlig kod. Varje vecka bygger vidare med just veckans moment.
+
+## Den här grenen: v6 – Interaktivitet och moduler
+
+Öppna projektet med Live Server eftersom JavaScript nu använder moduler. Prova sökning, statusfilter och formuläret. Ändringar gäller tills sidan laddas om.
+
+Vi bygger i två små steg:
+
+1. Sök och filtrera med JavaScript-moduler.
+2. Lägg till en maskin i den lokala listan.
+
 ## Veckoplanering
 
 | Vecka | Tekniskt innehåll | Vad vi bygger i Maskindepån |
