@@ -1,4 +1,4 @@
-import { machines, statusLabels } from './machines.js';
+import { machines, statusLabels, machineImages } from './machines.js';
 
 const list = document.querySelector('#machine-list');
 const search = document.querySelector('#search');
@@ -59,5 +59,28 @@ function renderMachines() {
 
 search.addEventListener('input', renderMachines);
 statusFilter.addEventListener('change', renderMachines);
+
+const form = document.querySelector('#machine-form');
+const nameInput = document.querySelector('#machine-name');
+const typeInput = document.querySelector('#machine-type');
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  nameInput.value = nameInput.value.trim();
+  if (!form.reportValidity()) return;
+
+  machines.push({
+    id: String(Date.now()),
+    name: nameInput.value,
+    type: typeInput.value,
+    status: 'available',
+    image: machineImages[typeInput.value],
+  });
+
+  form.reset();
+  search.value = '';
+  statusFilter.value = 'all';
+  renderMachines();
+});
 
 renderMachines();

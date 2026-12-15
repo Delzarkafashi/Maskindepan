@@ -28,6 +28,22 @@
       <option value="rented">Uthyrd</option>
       <option value="service">På service</option>
     </select>
+
+    <form id="machine-form">
+      <h3>Lägg till en maskin</h3>
+      <label for="machine-name">Namn</label>
+      <input type="text" id="machine-name" required minlength="2" maxlength="80">
+
+      <label for="machine-type">Typ</label>
+      <select id="machine-type">
+        <option>Grävmaskin</option>
+        <option>Hjullastare</option>
+        <option>Dumper</option>
+      </select>
+
+      <button type="submit">Lägg till</button>
+      <p>Ändringarna gäller tills du laddar om sidan.</p>
+    </form>
     <div id="machine-list" class="machine-list">
 
     </div>
