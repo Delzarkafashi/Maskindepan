@@ -252,8 +252,8 @@
         },
         {
           "id": "v9-02",
-          "title": "Prova flöden och granska förbättringsförslag",
-          "description": "Prova flöden och granska förbättringsförslag.",
+          "title": "Verifiera veckogrenar och granska förbättringsförslag",
+          "description": "Verifiera veckogrenar och granska förbättringsförslag.",
           "files": [
             "docs/KVALITET.md",
             "mock-api/server.test.js",
@@ -262,7 +262,7 @@
             "tests/course.test.cjs",
             "tests/ui.test.cjs"
           ],
-          "commitSubject": "v9-02: Prova flöden och granska förbättringsförslag"
+          "commitSubject": "v9-02: Verifiera veckogrenar och granska förbättringsförslag"
         }
       ]
     }

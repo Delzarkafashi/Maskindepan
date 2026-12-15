@@ -1,6 +1,6 @@
 # Kodsteg i Maskindepån
 
-Varje veckogren v1–v9 slutar med en enkel version för veckans lärandemål. main innehåller vecka 9.
+Varje veckogren v1–v9 slutar med en enkel version för veckans lärandemål. v9 innehåller den samlade förenklade kursen.
 
 I kodstegen.json finns två små steg per vecka. commitSubject pekar på de nya förenklade kodstegen. Äldre versioner finns kvar i Git-historiken.
 

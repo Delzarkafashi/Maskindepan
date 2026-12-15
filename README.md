@@ -13,7 +13,7 @@ Kör `npm start` och öppna http://localhost:3000. Följ den korta testlistan i 
 Vi bygger i två små steg:
 
 1. Kontrollera API-data och visa säker text.
-2. Prova flöden och granska förbättringsförslag.
+2. Verifiera veckogrenar och granska förbättringsförslag.
 
 ## Veckoplanering
 
