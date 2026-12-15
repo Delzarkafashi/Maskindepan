@@ -4,6 +4,7 @@ import { getMachines, createMachine, updateMachine, changeMachineStatus, deleteM
 let machines = [];
 let editingId = null;
 let busy = false;
+let loaded = false;
 let deletingMachine = null;
 const filters = { search: '', type: 'all', status: 'all', sort: 'name' };
 
@@ -130,7 +131,7 @@ document.querySelectorAll('[data-status]').forEach(button => {
     renderMachines();
   });
 });
-document.querySelector('#reset-filters').addEventListener('click', () => {
+function resetFilters() {
   filters.search = '';
   filters.type = 'all';
   filters.status = 'all';
@@ -140,7 +141,8 @@ document.querySelector('#reset-filters').addEventListener('click', () => {
   document.querySelector('#sort').value = 'name';
   document.querySelectorAll('[data-status]').forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.status === 'all')));
   renderMachines();
-});
+}
+document.querySelector('#reset-filters').addEventListener('click', resetFilters);
 
 const dialog = document.querySelector('#machine-dialog');
 const form = document.querySelector('#machine-form');
@@ -151,6 +153,7 @@ document.querySelector('#add-machine').addEventListener('click', () => {
 });
 
 function openEditor(machine = null) {
+  if (busy) return;
   editingId = machine?.id ?? null;
   form.reset();
   if (machine) {
@@ -167,7 +170,10 @@ function openEditor(machine = null) {
 
 function setBusy(value) {
   busy = value;
-  document.querySelectorAll('#add-machine, #machine-grid button, #machine-form button, #machine-form input, #machine-form select, #confirm-delete, #cancel-delete').forEach(control => { control.disabled = value; });
+  document.querySelectorAll('#add-machine, #machine-grid button, #machine-form button, #machine-form input, #machine-form select, #confirm-delete, #cancel-delete, .toolbar input, .toolbar select, [data-status], #reset-filters').forEach(control => { control.disabled = value; });
+  if (!loaded) {
+    document.querySelectorAll('#add-machine, .toolbar input, .toolbar select, [data-status], #reset-filters').forEach(control => { control.disabled = true; });
+  }
   document.querySelector('#save-machine').textContent = value ? 'Sparar…' : editingId ? 'Spara ändringar' : 'Lägg till maskin';
 }
 
@@ -179,10 +185,14 @@ function showFeedback(message, kind = 'success') {
 document.querySelector('#close-dialog').addEventListener('click', () => dialog.close());
 document.querySelector('#cancel-dialog').addEventListener('click', () => dialog.close());
 const deleteDialog = document.querySelector('#delete-dialog');
+for (const modal of [dialog, deleteDialog]) {
+  modal.addEventListener('cancel', event => { if (busy) event.preventDefault(); });
+}
 document.querySelector('#cancel-delete').addEventListener('click', () => deleteDialog.close());
 document.querySelector('#confirm-delete').addEventListener('click', async () => {
   if (busy || !deletingMachine) return;
   setBusy(true);
+  document.querySelector('#delete-error').textContent = '';
   try {
     await deleteMachine(deletingMachine.id);
     machines = machines.filter(machine => machine.id !== deletingMachine.id);
@@ -193,6 +203,7 @@ document.querySelector('#confirm-delete').addEventListener('click', async () => 
     document.querySelector('#delete-error').textContent = `Kunde inte ta bort maskinen. ${error.message}`;
   } finally {
     setBusy(false);
+    if (deleteDialog.open) document.querySelector('#confirm-delete').focus();
   }
 });
 form.addEventListener('submit', async event => {
@@ -216,7 +227,10 @@ form.addEventListener('submit', async event => {
   try {
     const saved = editingId ? await updateMachine(editingId, machine) : await createMachine(machine);
     if (editingId) machines = machines.map(item => item.id === editingId ? saved : item);
-    else machines.push(saved);
+    else {
+      machines.push(saved);
+      resetFilters();
+    }
     renderMachines();
     dialog.close();
     showFeedback(`${saved.name} har ${editingId ? 'uppdaterats' : 'lagts till'}.`);
@@ -224,6 +238,7 @@ form.addEventListener('submit', async event => {
     document.querySelector('#form-error').textContent = `Kunde inte spara. ${error.message}`;
   } finally {
     setBusy(false);
+    if (dialog.open) document.querySelector('#save-machine').focus();
   }
 });
 
@@ -242,6 +257,7 @@ async function loadMachines() {
   feedback.dataset.kind = 'info';
   try {
     machines = await getMachines();
+    loaded = true;
     renderMachines();
     feedback.textContent = '';
   } catch (error) {
