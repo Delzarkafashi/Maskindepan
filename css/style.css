@@ -23,3 +23,33 @@ nav {
 a {
   color: #755000;
 }
+
+.machine-list {
+  display: flex;
+  gap: 20px;
+}
+
+.machine-card {
+  flex: 1;
+  background-color: white;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.available {
+  color: #246d31;
+}
+
+.rented {
+  color: #795300;
+}
+
+.service {
+  color: #a12622;
+}
