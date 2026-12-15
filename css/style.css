@@ -1,113 +1,25 @@
-/* Vecka 2: färger, typografi, boxmodellen och Flexbox. */
-:root {
-  --paper: #f7f8fa;
-  --surface: #fff;
-  --ink: #202722;
-  --muted: #647068;
-  --line: #e5e9e5;
-  --yellow: #f5ce46;
-  --green: #23734b;
-  --radius: 14px;
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #222;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 24px; }
-body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Segoe UI", Arial, sans-serif; font-size: 14px; line-height: 1.6; }
-button, input, select { font: inherit; }
-button, a, input, select { -webkit-tap-highlight-color: transparent; }
-button, select { cursor: pointer; }
-a { color: inherit; text-decoration: none; }
-button { color: inherit; }
-button:disabled { cursor: wait; opacity: .6; }
-h1, h2, h3, p { margin-top: 0; }
-button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #986d00; outline-offset: 4px; }
-.skip-link { position: absolute; top: -80px; left: 16px; z-index: 20; padding: 10px 18px; background: var(--ink); color: white; }
-.skip-link:focus { top: 12px; }
-.sidebar { position: fixed; inset: 0 auto 0 0; width: 246px; padding: 35px 22px 24px; background: var(--surface); border-right: 1px solid var(--line); display: flex; flex-direction: column; }
-.brand { display: flex; align-items: center; gap: 11px; font-size: 20px; font-weight: 800; letter-spacing: -.8px; line-height: 1.2; }
-.brand-symbol { display: flex; align-items: center; justify-content: center; position: relative; width: 39px; height: 39px; flex-shrink: 0; background: var(--yellow); border-radius: 9px; font-size: 24px; font-weight: 900; }
-.brand-symbol > span { position: absolute; right: 3px; top: -3px; font-size: 18px; }
-.brand-caption { display: block; margin-top: 7px; color: var(--muted); font-size: 8px; letter-spacing: 1.7px; font-weight: 650; }
-.nav-label { margin: 52px 12px 12px; font-size: 9px; letter-spacing: 1.6px; color: var(--muted); font-weight: 700; }
-nav { display: flex; flex-direction: column; gap: 8px; }
-.nav-item { display: flex; align-items: center; gap: 13px; padding: 11px 14px; border-radius: 8px; color: var(--muted); font-weight: 600; font-size: 13px; }
-.nav-item > span { width: 18px; font-size: 20px; line-height: 1; }
-.nav-item.active { background: #fcf4d5; color: #5e4d11; }
-.nav-item:hover { background: #f4f5f2; }
-.sidebar-note { position: relative; margin-top: auto; padding: 22px 18px 37px; background: #f5f6ef; border-radius: 12px; }
-.small-label { font-size: 9px; font-weight: 750; letter-spacing: 1.5px; }
-.sidebar-note h2 { margin: 12px 0 9px; font-size: 20px; letter-spacing: -.8px; line-height: 1.35; }
-.sidebar-note p { color: var(--muted); font-size: 11px; line-height: 1.7; margin: 0; }
-.note-arrow { position: absolute; right: 18px; bottom: 12px; font-size: 22px; }
-.sidebar-footer { margin-top: 23px; padding-top: 21px; border-top: 1px solid var(--line); display: flex; gap: 11px; align-items: center; }
-.avatar { width: 33px; height: 33px; display: flex; align-items: center; justify-content: center; background: #eff1ec; border-radius: 50%; font-size: 10px; font-weight: 750; }
-.sidebar-footer strong { display: block; font-size: 11px; }
-.sidebar-footer div > span { display: block; color: var(--muted); font-size: 9px; }
-.workspace { margin-left: 246px; }
-.topbar { height: 77px; display: flex; align-items: center; justify-content: space-between; padding: 0 42px; border-bottom: 1px solid var(--line); background: #fff; font-size: 11px; }
-.breadcrumb { color: var(--muted); }
-.breadcrumb > span { margin: 0 12px; color: #b8bfb9; }
-.breadcrumb strong { color: var(--ink); font-weight: 600; }
-.topbar-note { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 10px; }
-.online-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
-main { max-width: 1540px; margin: auto; padding: 40px 42px 0; }
-.page-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 28px; }
-.eyebrow { display: flex; align-items: center; gap: 7px; font-size: 9px; font-weight: 750; letter-spacing: 2px; margin-bottom: 12px; }
-.eyebrow > span { background: var(--yellow); width: 18px; height: 3px; }
-h1 { margin-bottom: 8px; font-size: 36px; letter-spacing: -1.6px; line-height: 1.2; font-weight: 750; }
-h1 em { font-style: normal; color: #747d70; }
-.intro { color: var(--muted); font-size: 12px; margin: 0; }
-.button { display: inline-flex; gap: 16px; align-items: center; justify-content: center; min-height: 42px; padding: 10px 17px; border-radius: 7px; border: 1px solid var(--line); background: white; font-size: 11px; font-weight: 700; white-space: nowrap; }
-.button.primary { background: var(--yellow); border-color: var(--yellow); }
-.button.primary:hover { background: #e9bf29; }
-.button > span { font-size: 17px; }
-.stats-grid { display: flex; gap: 16px; margin-bottom: 33px; }
-.stat-card { flex: 1; min-width: 0; padding: 19px 21px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
-.stat-card > span:first-child { color: var(--muted); font-size: 10px; }
-.stat-card > strong { display: block; margin: 5px 0 4px; font-size: 32px; font-weight: 650; letter-spacing: -1px; line-height: 1.4; }
-.stat-foot { display: flex; justify-content: space-between; align-items: center; font-size: 9px; color: var(--muted); }
-.status-dot { display: inline-block; height: 6px; width: 6px; border-radius: 50%; margin-right: 5px; }
-.status-dot.available { background: #35875b; }
-.status-dot.rented { background: #dfab2d; }
-.status-dot.service { background: #b76b41; }
-.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 17px; }
-.section-heading h2 { font-size: 18px; letter-spacing: -.5px; margin: 0; display: flex; align-items: center; gap: 10px; }
-.count-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 25px; height: 22px; background: #e9ece7; color: #58614f; border-radius: 5px; font-size: 10px; letter-spacing: 0; }
-.section-caption { color: var(--muted); font-size: 10px; }
-.machine-grid { display: flex; flex-wrap: wrap; gap: 20px; }
-.machine-card { flex: 1 1 260px; }
-.depot-banner { display: flex; justify-content: space-between; align-items: center; gap: 30px; margin-top: 34px; padding: 32px 38px; border-radius: var(--radius); background: #e9ede3; }
-.depot-banner .small-label { color: #5b694f; margin-bottom: 12px; }
-.depot-banner h2 { margin-bottom: 10px; font-size: 26px; letter-spacing: -.9px; line-height: 1.2; }
-.depot-banner p:last-child { max-width: 390px; color: #61705b; font-size: 11px; margin: 0; }
-.depot-banner ul { list-style: none; padding: 0; margin: 0; flex-shrink: 0; }
-.depot-banner li { margin: 15px 0; font-size: 11px; }
-.depot-banner li span { display: inline-flex; justify-content: center; align-items: center; width: 21px; height: 21px; border-radius: 50%; background: #dce3d3; margin-right: 9px; font-weight: 700; }
-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 26px 0; font-size: 9px; color: var(--muted); }
-footer p { margin: 0; }
-footer strong { color: var(--ink); }
-footer a { font-weight: 650; }
-.demo-note { flex-basis: 100%; font-size: 9px; }
 
-/* Vecka 2, steg 2: kortens boxmodell, bilder och status. */
-.machine-card { overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 2px 3px #20272202; }
-.machine-image { position: relative; background: #f5f1e8; overflow: hidden; }
-.machine-image img { display: block; width: 100%; height: auto; aspect-ratio: 1.85; object-fit: cover; transition: transform .2s ease; }
-.machine-card:hover .machine-image img { transform: scale(1.035); }
-.status-badge { display: inline-flex; align-items: center; gap: 5px; padding: 4px 8px; border-radius: 5px; font-size: 9px; font-weight: 650; }
-.machine-image > .status-badge { position: absolute; z-index: 1; top: 14px; left: 14px; }
-.status-badge::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
-.status-badge.available { background: #e5f1e6; color: #2f7045; }
-.status-badge.rented { background: #fff0c8; color: #765807; }
-.status-badge.service { background: #f7e5d9; color: #914826; }
-.machine-id { position: absolute; right: 12px; bottom: 10px; font-size: 8px; font-weight: 700; color: #6b7066; letter-spacing: .8px; }
-.machine-body { padding: 18px 20px 17px; }
-.machine-type { font-size: 8px; letter-spacing: 1.7px; color: var(--muted); margin: 0 0 4px; font-weight: 650; }
-.machine-body h3 { margin: 0 0 13px; font-size: 19px; line-height: 1.4; letter-spacing: -.6px; overflow-wrap: anywhere; }
-.machine-specs { display: flex; margin: 0; padding-bottom: 15px; border-bottom: 1px solid #eef0ec; gap: 20px; }
-.machine-specs > div { display: flex; gap: 6px; font-size: 10px; }
-.machine-specs dt { color: var(--muted); }
-.machine-specs dd { margin: 0; font-weight: 650; }
-.machine-bottom { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 13px; }
-.price { font-size: 17px; font-weight: 750; letter-spacing: -.4px; margin: 0; }
-.price span { font-size: 9px; letter-spacing: 0; font-weight: 500; color: var(--muted); }
-.card-arrow { font-size: 21px; color: #70796a; }
+header, main, footer {
+  margin-bottom: 30px;
+}
+
+h1 {
+  color: #755000;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+a {
+  color: #755000;
+}

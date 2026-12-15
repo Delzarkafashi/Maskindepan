@@ -4,6 +4,17 @@ Detta repo ska innehålla kursprojektet **Maskindepån**, en webbplats med gräv
 
 Det här dokumentet är den sparade planen som vi utgår från när projektet byggs och återanvänds.
 
+Detta är en demo för nybörjare. Vi använder få exempel och tydlig kod. Varje vecka bygger vidare med just veckans moment.
+
+## Den här grenen: v2 – CSS
+
+Öppna `index.html` i webbläsaren och prova att ändra en CSS-regel i taget.
+
+Vi bygger i två små steg:
+
+1. Lägg till enkel CSS och navigation.
+2. Styla tre enkla maskinkort.
+
 ## Veckoplanering
 
 | Vecka | Tekniskt innehåll | Vad vi bygger i Maskindepån |
