@@ -1,0 +1,10 @@
+{
+  "name": "maskindepan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ett frontendprojekt i nio veckor med HTML, CSS och Vanilla JavaScript.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node mock-api/server.js"
+  }
+}

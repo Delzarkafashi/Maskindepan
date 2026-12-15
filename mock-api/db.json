@@ -1,0 +1,10 @@
+{
+  "machines": [
+    { "id": "m1", "name": "Volvo EC220 E", "type": "Grävmaskin", "status": "available", "weight": "22 ton", "year": 2023, "price": 2450, "image": "assets/images/excavator.svg" },
+    { "id": "m2", "name": "Caterpillar 320", "type": "Grävmaskin", "status": "rented", "weight": "22 ton", "year": 2022, "price": 2650, "image": "assets/images/excavator.svg" },
+    { "id": "m3", "name": "Volvo L120H", "type": "Hjullastare", "status": "available", "weight": "21 ton", "year": 2023, "price": 2250, "image": "assets/images/loader.svg" },
+    { "id": "m4", "name": "Volvo A30G", "type": "Dumper", "status": "available", "weight": "29 ton", "year": 2021, "price": 2950, "image": "assets/images/dumper.svg" },
+    { "id": "m5", "name": "JCB 540-140", "type": "Teleskoplastare", "status": "service", "weight": "11 ton", "year": 2022, "price": 1850, "image": "assets/images/telehandler.svg" },
+    { "id": "m6", "name": "Komatsu PC138US", "type": "Grävmaskin", "status": "rented", "weight": "14 ton", "year": 2024, "price": 1950, "image": "assets/images/excavator.svg" }
+  ]
+}
