@@ -8,12 +8,11 @@ const ROOT = path.resolve(__dirname, "..");
 const SEED_FILE = path.join(__dirname, "db.json");
 const LOCAL_FILE = path.join(__dirname, ".local-db.json");
 const MAX_BODY_BYTES = 32 * 1024;
-const FIELDS = ["name", "type", "status", "weight", "year", "price"];
+const FIELDS = ["name", "type", "status"];
 const IMAGES = {
   Grävmaskin: "assets/images/excavator.svg",
   Hjullastare: "assets/images/loader.svg",
   Dumper: "assets/images/dumper.svg",
-  Teleskoplastare: "assets/images/telehandler.svg",
 };
 const MIME_TYPES = {
   ".html": "text/html; charset=utf-8",
@@ -95,29 +94,6 @@ function validate(body, partial = false) {
       !["available", "rented", "service"].includes(value)
     ) {
       throw fail(400, "Välj status available, rented eller service.");
-    }
-    if (
-      field === "weight" &&
-      (typeof value !== "string" || !value || value.length > 30)
-    ) {
-      throw fail(400, "Vikt ska anges med 1–30 tecken, exempelvis 22 ton.");
-    }
-    if (
-      field === "year" &&
-      (!Number.isInteger(value) ||
-        value < 1990 ||
-        value > new Date().getFullYear() + 1)
-    ) {
-      throw fail(400, "Ange ett giltigt tillverkningsår, tidigast 1990.");
-    }
-    if (
-      field === "price" &&
-      (typeof value !== "number" ||
-        !Number.isFinite(value) ||
-        value < 0 ||
-        value > 100000)
-    ) {
-      throw fail(400, "Dygnspriset ska vara ett tal mellan 0 och 100 000 kr.");
     }
     result[field] = value;
   }
