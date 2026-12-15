@@ -1,5 +1,11 @@
 const list = document.querySelector('#machine-list');
 
+function nextStatus(status) {
+  if (status === 'available') return 'rented';
+  if (status === 'rented') return 'service';
+  return 'available';
+}
+
 function renderMachines() {
   list.replaceChildren();
 
@@ -22,7 +28,14 @@ function renderMachines() {
     status.textContent = statusLabels[machine.status];
     status.className = machine.status;
 
-    card.append(heading, image, type, status);
+    const button = document.createElement('button');
+    button.textContent = 'Byt status';
+    button.addEventListener('click', () => {
+      machine.status = nextStatus(machine.status);
+      renderMachines();
+    });
+
+    card.append(heading, image, type, status, button);
     list.append(card);
   }
 }

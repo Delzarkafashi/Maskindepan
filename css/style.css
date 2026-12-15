@@ -68,3 +68,23 @@ img {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+button, input, select {
+  font: inherit;
+  padding: 8px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+form {
+  margin: 20px 0;
+}
