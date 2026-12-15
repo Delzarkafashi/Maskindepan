@@ -10,6 +10,7 @@ import {
 let machines = [];
 let editingId = null;
 let busy = false;
+let loaded = false;
 let deletingMachine = null;
 const filters = { search: "", type: "all", status: "all", sort: "name" };
 
@@ -250,6 +251,15 @@ function setBusy(value) {
     .forEach((control) => {
       control.disabled = value;
     });
+  if (!loaded) {
+    document
+      .querySelectorAll(
+        "#add-machine, .toolbar input, .toolbar select, [data-status], #reset-filters",
+      )
+      .forEach((control) => {
+        control.disabled = true;
+      });
+  }
   document.querySelector("#save-machine").textContent = value
     ? "Sparar…"
     : editingId
@@ -301,6 +311,7 @@ document
         `Kunde inte ta bort maskinen. ${error.message}`;
     } finally {
       setBusy(false);
+      if (deleteDialog.open) document.querySelector("#confirm-delete").focus();
     }
   });
 form.addEventListener("submit", async (event) => {
@@ -351,6 +362,7 @@ form.addEventListener("submit", async (event) => {
       `Kunde inte spara. ${error.message}`;
   } finally {
     setBusy(false);
+    if (dialog.open) document.querySelector("#save-machine").focus();
   }
 });
 
@@ -374,6 +386,7 @@ async function loadMachines() {
   feedback.dataset.kind = "info";
   try {
     machines = await getMachines();
+    loaded = true;
     renderMachines();
     feedback.textContent = "";
   } catch (error) {

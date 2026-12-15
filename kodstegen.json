@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "title": "Maskindepån",
+  "language": "sv",
+  "weeks": [
+    {
+      "id": "v1",
+      "week": 1,
+      "title": "HTML",
+      "description": "Bygg en statisk, semantisk presentation av Maskindepån och dess maskiner.",
+      "steps": [
+        {
+          "id": "v1-01",
+          "title": "Sidans struktur",
+          "description": "Skapa dokumentet med svenska som språk, sidhuvud, navigation, huvudinnehåll och sidfot. Förklara rubriknivåer och semantiska element.",
+          "files": ["index.html"],
+          "commitSubject": "v1-01: Skapa sidans semantiska struktur"
+        },
+        {
+          "id": "v1-02",
+          "title": "Maskiner och innehåll",
+          "description": "Presentera maskiner med rubriker, listor, länkar, bilder och alternativa bildtexter. Jämför HTML-koden med det synliga resultatet.",
+          "files": [
+            "index.html",
+            "assets/images/excavator.svg",
+            "assets/images/loader.svg",
+            "assets/images/dumper.svg",
+            "assets/images/telehandler.svg"
+          ],
+          "commitSubject": "v1-02: Presentera maskiner med bilder och fakta"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "week": 2,
+      "title": "CSS",
+      "description": "Ge den befintliga HTML-sidan en sammanhängande visuell form med CSS och Flexbox.",
+      "steps": [
+        {
+          "id": "v2-01",
+          "title": "Färg, text och navigation",
+          "description": "Koppla in stilmallen och använd selektorer för färger, typsnitt, avstånd och navigation med Flexbox.",
+          "files": ["index.html", "css/style.css"],
+          "commitSubject": "v2-01: Ge sidan färger typografi och navigation"
+        },
+        {
+          "id": "v2-02",
+          "title": "Maskinkort och status",
+          "description": "Använd boxmodellen för att forma maskinkort och skapa statusmarkeringar som har både text och färg.",
+          "files": ["css/style.css"],
+          "commitSubject": "v2-02: Forma maskinkort och statusmarkeringar"
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "week": 3,
+      "title": "Responsiv design",
+      "description": "Låt samma innehåll fungera på mobil, surfplatta och dator med CSS Grid och media queries.",
+      "steps": [
+        {
+          "id": "v3-01",
+          "title": "Översikt med Grid",
+          "description": "Placera maskinkorten i ett rutnät med CSS Grid och jämför med veckans tidigare Flexbox-layout.",
+          "files": ["css/style.css"],
+          "commitSubject": "v3-01: Bygg maskinöversikten med CSS Grid"
+        },
+        {
+          "id": "v3-02",
+          "title": "Anpassa till skärmbredden",
+          "description": "Anpassa navigation, kort och avstånd med media queries. Kontrollera innehållet med smal och bred förhandsvisning.",
+          "files": ["css/style.css"],
+          "commitSubject": "v3-02: Anpassa layouten för mobil och surfplatta"
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "week": 4,
+      "title": "JavaScript och lokal data",
+      "description": "Beskriv maskiner som data och introducera JavaScript utan att ännu ersätta de statiska korten.",
+      "steps": [
+        {
+          "id": "v4-01",
+          "title": "Maskiner som objekt",
+          "description": "Samla lokal testdata i en array med maskinobjekt. Förklara variabler, egenskaper och hur skript kopplas till HTML.",
+          "files": ["index.html", "js/machines.js"],
+          "commitSubject": "v4-01: Beskriv maskiner med arrayer och objekt"
+        },
+        {
+          "id": "v4-02",
+          "title": "Bearbeta data",
+          "description": "Använd funktioner, villkor och loopar för att räkna och beskriva maskiner. Resultatet undersöks i webbläsarens konsol; korten är fortfarande statiska.",
+          "files": ["js/app.js"],
+          "commitSubject": "v4-02: Bearbeta lokal data med funktioner och villkor"
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "week": 5,
+      "title": "DOM och händelser",
+      "description": "Bygg maskinkorten från lokal data och låt användaren ändra maskinstatus.",
+      "steps": [
+        {
+          "id": "v5-01",
+          "title": "Rendera maskinkort",
+          "description": "Ersätt upprepad statisk HTML med DOM-element som skapas från maskinernas data. Uppdatera även översiktens antal.",
+          "files": ["index.html", "js/app.js"],
+          "commitSubject": "v5-01: Rendera maskinkorten med DOM"
+        },
+        {
+          "id": "v5-02",
+          "title": "Knappar och maskinstatus",
+          "description": "Koppla event listeners till knappar. Ändra maskinens status i minnet och rendera det nya resultatet.",
+          "files": ["js/app.js", "css/style.css"],
+          "commitSubject": "v5-02: Ändra maskinstatus med händelser"
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "week": 6,
+      "title": "Interaktivitet och moduler",
+      "description": "Dela upp JavaScript och bygg sökning, filtrering och ett formulär med lokal data.",
+      "steps": [
+        {
+          "id": "v6-01",
+          "title": "Moduler, sökning och filter",
+          "description": "Använd import och export för att dela data och beteende mellan filer. Kombinera sökning och filter och visa ett begripligt tomt resultat.",
+          "files": [
+            "index.html",
+            "js/machines.js",
+            "js/app.js",
+            "css/style.css"
+          ],
+          "commitSubject": "v6-01: Dela koden i moduler och filtrera maskiner"
+        },
+        {
+          "id": "v6-02",
+          "title": "Lägg till lokalt",
+          "description": "Läs användarinmatning från ett formulär och lägg till en maskin i den lokala listan. Ändringar i denna version gäller tills sidan laddas om.",
+          "files": ["index.html", "js/app.js", "css/style.css"],
+          "commitSubject": "v6-02: Lägg till maskiner med ett lokalt formulär"
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "week": 7,
+      "title": "REST API",
+      "description": "Ersätt lokal testdata med maskiner från utbildarens färdigkonfigurerade mock-API.",
+      "steps": [
+        {
+          "id": "v7-01",
+          "title": "Starta det färdiga API:t",
+          "description": "Starta utbildarens mock-API och undersök JSON, GET och HTTP-statuskoder. Serverkoden tillhandahålls färdig och är inte en backenduppgift för studenterna.",
+          "files": ["mock-api/db.json", "mock-api/server.js", "package.json"],
+          "commitSubject": "v7-01: Starta utbildarens färdiga mock-API"
+        },
+        {
+          "id": "v7-02",
+          "title": "Hämta och visa maskiner",
+          "description": "Samla API-anrop i api.js och hämta maskiner med fetch och async/await. Visa laddning och fel samt kontrollera response.ok innan data används.",
+          "files": ["js/api.js", "js/app.js", "index.html"],
+          "commitSubject": "v7-02: Hämta maskiner med fetch och async await"
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "week": 8,
+      "title": "CRUD och felhantering",
+      "description": "Låt maskinregistret uppdateras via API med validering och begripliga felmeddelanden.",
+      "steps": [
+        {
+          "id": "v8-01",
+          "title": "Skapa och redigera",
+          "description": "Skicka nya maskiner med POST och ersätt redigerade maskinuppgifter med PUT. Validera formulär och behåll användarens inmatning om sparandet misslyckas.",
+          "files": ["js/api.js", "js/app.js", "index.html"],
+          "commitSubject": "v8-01: Skapa och redigera maskiner via API"
+        },
+        {
+          "id": "v8-02",
+          "title": "Status, borttagning och fel",
+          "description": "Ändra enstaka statusfält med PATCH och ta bort med DELETE. Hantera väntan, misslyckade anrop och situationer där en maskin inte längre finns.",
+          "files": ["js/api.js", "js/app.js", "index.html", "css/style.css"],
+          "commitSubject": "v8-02: Uppdatera status ta bort och hantera fel"
+        }
+      ]
+    },
+    {
+      "id": "v9",
+      "week": 9,
+      "title": "Säkerhet och kvalitet",
+      "description": "Färdigställ en trygg och tillgänglig frontend, testa viktiga flöden och granska AI:s förbättringsförslag kritiskt.",
+      "steps": [
+        {
+          "id": "v9-01",
+          "title": "Säker och tillgänglig presentation",
+          "description": "Granska hur extern data blir text, bildadresser och DOM. Förbättra tangentbordsstöd, fokus, etiketter och återkoppling och kontrollera att inmatad HTML visas som text.",
+          "files": [
+            "js/app.js",
+            "js/machines.js",
+            "js/api.js",
+            "index.html",
+            "css/style.css"
+          ],
+          "commitSubject": "v9-01: Säkra presentationen och förbättra tillgängligheten"
+        },
+        {
+          "id": "v9-02",
+          "title": "Testa och granska förbättringar",
+          "description": "Testa sökning, filter, CRUD, validering och nätverksfel. Bedöm ett AI-förslag genom att förstå ändringen, kontrollera mot kraven och prova resultatet. Orientera om frontendramverk utan att byta teknik i projektet.",
+          "files": [
+            "tests/ui.test.cjs",
+            "tests/course.test.cjs",
+            "mock-api/server.test.js",
+            "docs/KODSTEG.md"
+          ],
+          "commitSubject": "v9-02: Testa funktionerna och granska AI-förslag"
+        }
+      ]
+    }
+  ]
+}
