@@ -42,6 +42,17 @@ function createMachineCard(machine) {
   const price = element('p', 'price', `${machine.price.toLocaleString('sv-SE')} `);
   price.append(element('span', '', 'kr / dag'));
   bottom.append(price);
+  const statusButton = element('button', 'text-button', 'Byt status ↻');
+  statusButton.type = 'button';
+  statusButton.setAttribute('aria-label', `Byt status för ${machine.name}`);
+  statusButton.addEventListener('click', () => {
+    const statuses = Object.keys(statusLabels);
+    const nextIndex = (statuses.indexOf(machine.status) + 1) % statuses.length;
+    machine.status = statuses[nextIndex];
+    renderMachines();
+    document.querySelector('#feedback').textContent = `${machine.name}: ${statusLabels[machine.status]}.`;
+  });
+  bottom.append(statusButton);
   body.append(element('p', 'machine-type', machine.type.toLocaleUpperCase('sv-SE')), heading, specs, bottom);
   card.append(picture, body);
   return card;
