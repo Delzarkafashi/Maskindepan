@@ -158,7 +158,7 @@ function createServer({ dataFile = LOCAL_FILE } = {}) {
       const match = pathname.match(/^\/api\/machines(?:\/([^/]+))?\/?$/);
       if (!match) throw fail(404, 'API-adressen hittades inte.');
       const id = match[1];
-      const index = id ? machines.findIndex(machine => machine.id === id) : -1;
+      let index = id ? machines.findIndex(machine => machine.id === id) : -1;
       if (id && index === -1) throw fail(404, 'Maskinen hittades inte.');
 
       if (request.method === 'GET') {
@@ -172,6 +172,9 @@ function createServer({ dataFile = LOCAL_FILE } = {}) {
         json(response, 201, machine);
       } else if (['PUT', 'PATCH'].includes(request.method) && id) {
         const values = validate(await readBody(request), request.method === 'PATCH');
+        // Listan kan ha ändrats medan förfrågans body lästes.
+        index = machines.findIndex(machine => machine.id === id);
+        if (index === -1) throw fail(404, 'Maskinen hittades inte.');
         const machine = { ...machines[index], ...values };
         machine.image = IMAGES[machine.type];
         machines[index] = machine;
