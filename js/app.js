@@ -112,4 +112,40 @@ document.querySelector('#reset-filters').addEventListener('click', () => {
   renderMachines();
 });
 
+const dialog = document.querySelector('#machine-dialog');
+const form = document.querySelector('#machine-form');
+document.querySelector('#machine-year').max = new Date().getFullYear() + 1;
+
+document.querySelector('#add-machine').addEventListener('click', () => {
+  form.reset();
+  document.querySelector('#form-error').textContent = '';
+  dialog.showModal();
+  document.querySelector('#machine-name').focus();
+});
+document.querySelector('#close-dialog').addEventListener('click', () => dialog.close());
+document.querySelector('#cancel-dialog').addEventListener('click', () => dialog.close());
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  if (!form.reportValidity()) return;
+  const data = new FormData(form);
+  const machine = {
+    id: crypto.randomUUID(),
+    name: data.get('name').trim(),
+    type: data.get('type'),
+    status: data.get('status'),
+    weight: data.get('weight').trim(),
+    year: Number(data.get('year')),
+    price: Number(data.get('price')),
+    image: machineImages[data.get('type')],
+  };
+  if (machine.name.length < 2 || !machine.weight) {
+    document.querySelector('#form-error').textContent = 'Ange ett namn med minst två tecken och en vikt.';
+    return;
+  }
+  machines.push(machine);
+  renderMachines();
+  dialog.close();
+  document.querySelector('#feedback').textContent = `${machine.name} har lagts till. Ändringen sparas tills sidan laddas om.`;
+});
+
 renderMachines();

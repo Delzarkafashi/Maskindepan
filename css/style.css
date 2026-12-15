@@ -131,6 +131,25 @@ footer a { font-weight: 650; }
 .empty-state h3 { margin: 10px 0; }
 .empty-state p { color: var(--muted); font-size: 12px; }
 [hidden] { display: none !important; }
+dialog { width: min(540px, calc(100% - 32px)); max-height: calc(100dvh - 40px); overflow-y: auto; padding: 28px; color: var(--ink); background: white; border: 1px solid var(--line); border-radius: 17px; box-shadow: 0 24px 100px #14211430; }
+dialog::backdrop { background: #18271c77; backdrop-filter: blur(3px); }
+.dialog-heading { display: flex; justify-content: space-between; gap: 20px; align-items: flex-start; }
+.dialog-heading .small-label { color: var(--muted); margin: 0 0 6px; }
+.dialog-heading h2 { font-size: 25px; letter-spacing: -.8px; margin: 0; }
+.icon-button { min-width: 34px; min-height: 34px; background: #f3f5ef; border: 0; border-radius: 7px; font-size: 23px; line-height: 1; }
+.dialog-intro { margin: 12px 0 22px; color: var(--muted); font-size: 12px; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px 14px; }
+.field { display: flex; flex-direction: column; min-width: 0; gap: 6px; }
+.full-width { grid-column: 1 / -1; }
+.field label { font-size: 11px; font-weight: 650; }
+.field input, .field select { min-width: 0; width: 100%; padding: 10px 12px; min-height: 43px; border: 1px solid #dce1d8; background: #fbfcfa; border-radius: 7px; color: var(--ink); font-size: 12px; }
+.dialog-actions { display: flex; justify-content: flex-end; gap: 10px; padding-top: 21px; margin-top: 20px; border-top: 1px solid var(--line); }
+.form-error { color: #a52c1e; font-size: 12px; margin: 13px 0 0; }
+.form-error:empty { display: none; }
+@media (max-width: 400px) {
+  dialog { padding: 22px 18px; }
+  .form-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+}
 @media (max-width: 650px) {
   .toolbar { flex-wrap: wrap; gap: 8px; padding: 10px; }
   .search-field { flex-basis: 100%; }
