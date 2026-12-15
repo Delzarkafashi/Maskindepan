@@ -29,3 +29,15 @@ export async function updateMachine(id, machine) {
     body: JSON.stringify(machine),
   });
 }
+
+export async function changeMachineStatus(id, status) {
+  return request(API_URL + '/' + encodeURIComponent(id), {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ status }),
+  });
+}
+
+export async function deleteMachine(id) {
+  return request(API_URL + '/' + encodeURIComponent(id), { method: 'DELETE' });
+}

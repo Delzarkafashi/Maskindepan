@@ -1,5 +1,5 @@
 import { statusLabels, machineImages } from './machines.js';
-import { getMachines, createMachine, updateMachine } from './api.js';
+import { getMachines, createMachine, updateMachine, changeMachineStatus, deleteMachine } from './api.js';
 
 let machines = [];
 let editingId = null;
@@ -73,10 +73,36 @@ function renderMachines() {
       cancelButton.hidden = false;
       nameInput.focus();
     });
-    addButton(card, 'Byt status lokalt', () => {
-      machine.status = nextStatus(machine.status);
-      renderMachines();
-      message.textContent = 'Status ändrad lokalt. API-kopplingen kommer i nästa steg.';
+    addButton(card, 'Byt status', async () => {
+      if (busy) return;
+      setBusy(true);
+      message.textContent = 'Sparar status...';
+      try {
+        const updated = await changeMachineStatus(machine.id, nextStatus(machine.status));
+        machines = machines.map(item => item.id === machine.id ? updated : item);
+        renderMachines();
+        message.textContent = 'Status sparad.';
+      } catch (error) {
+        message.textContent = error.message;
+      } finally {
+        setBusy(false);
+      }
+    });
+    addButton(card, 'Ta bort', async () => {
+      if (busy || !confirm('Ta bort ' + machine.name + '?')) return;
+      setBusy(true);
+      message.textContent = 'Tar bort maskinen...';
+      try {
+        await deleteMachine(machine.id);
+        machines = machines.filter(item => item.id !== machine.id);
+        if (editingId === machine.id) resetForm();
+        renderMachines();
+        message.textContent = 'Maskinen är borttagen.';
+      } catch (error) {
+        message.textContent = error.message;
+      } finally {
+        setBusy(false);
+      }
     });
     list.append(card);
   }
