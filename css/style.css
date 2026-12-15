@@ -111,3 +111,8 @@ footer a { font-weight: 650; }
 .price { font-size: 17px; font-weight: 750; letter-spacing: -.4px; margin: 0; }
 .price span { font-size: 9px; letter-spacing: 0; font-weight: 500; color: var(--muted); }
 .card-arrow { font-size: 21px; color: #70796a; }
+
+/* Vecka 3, steg 1: Grid för kolumner som anpassas till utrymmet. */
+.machine-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 20px; }
+.stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.machine-card { min-width: 0; }
