@@ -17,6 +17,7 @@ h1 {
 
 nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
 }
 
@@ -26,7 +27,7 @@ a {
 
 .machine-list {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr;
   gap: 20px;
 }
 
@@ -54,4 +55,16 @@ img {
 
 .service {
   color: #a12622;
+}
+
+@media (min-width: 600px) {
+  .machine-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .machine-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
