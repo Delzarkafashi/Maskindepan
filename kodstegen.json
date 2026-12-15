@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "title": "Maskindepån",
+  "language": "sv",
+  "weeks": [
+    {
+      "id": "v1",
+      "week": 1,
+      "title": "HTML",
+      "description": "En enkel nybörjardemo: html.",
+      "steps": [
+        {
+          "id": "v1-01",
+          "title": "Börja med rubrik och text",
+          "description": "Börja med rubrik och text.",
+          "files": [
+            "index.html"
+          ],
+          "commitSubject": "v1-01: Börja med rubrik och text"
+        },
+        {
+          "id": "v1-02",
+          "title": "Lägg till en lista bild och kontaktlänk",
+          "description": "Lägg till en lista bild och kontaktlänk.",
+          "files": [
+            "index.html"
+          ],
+          "commitSubject": "v1-02: Lägg till en lista bild och kontaktlänk"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "week": 2,
+      "title": "CSS",
+      "description": "En enkel nybörjardemo: css.",
+      "steps": [
+        {
+          "id": "v2-01",
+          "title": "Lägg till enkel CSS och navigation",
+          "description": "Lägg till enkel CSS och navigation.",
+          "files": [
+            "css/style.css",
+            "index.html",
+            "assets/images/loader.svg",
+            "assets/images/dumper.svg"
+          ],
+          "commitSubject": "v2-01: Lägg till enkel CSS och navigation"
+        },
+        {
+          "id": "v2-02",
+          "title": "Styla tre enkla maskinkort",
+          "description": "Styla tre enkla maskinkort.",
+          "files": [
+            "css/style.css"
+          ],
+          "commitSubject": "v2-02: Styla tre enkla maskinkort"
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "week": 3,
+      "title": "Responsiv design",
+      "description": "En enkel nybörjardemo: responsiv design.",
+      "steps": [
+        {
+          "id": "v3-01",
+          "title": "Placera maskinerna med Grid",
+          "description": "Placera maskinerna med Grid.",
+          "files": [
+            "css/style.css"
+          ],
+          "commitSubject": "v3-01: Placera maskinerna med Grid"
+        },
+        {
+          "id": "v3-02",
+          "title": "Ändra antal kolumner med media queries",
+          "description": "Ändra antal kolumner med media queries.",
+          "files": [
+            "css/style.css"
+          ],
+          "commitSubject": "v3-02: Ändra antal kolumner med media queries"
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "week": 4,
+      "title": "JavaScript och lokal data",
+      "description": "En enkel nybörjardemo: javascript och lokal data.",
+      "steps": [
+        {
+          "id": "v4-01",
+          "title": "Samla tre maskiner som JavaScript-data",
+          "description": "Samla tre maskiner som JavaScript-data.",
+          "files": [
+            "index.html",
+            "js/app.js",
+            "js/machines.js"
+          ],
+          "commitSubject": "v4-01: Samla tre maskiner som JavaScript-data"
+        },
+        {
+          "id": "v4-02",
+          "title": "Räkna tillgängliga maskiner i konsolen",
+          "description": "Räkna tillgängliga maskiner i konsolen.",
+          "files": [
+            "js/app.js"
+          ],
+          "commitSubject": "v4-02: Räkna tillgängliga maskiner i konsolen"
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "week": 5,
+      "title": "DOM och händelser",
+      "description": "En enkel nybörjardemo: dom och händelser.",
+      "steps": [
+        {
+          "id": "v5-01",
+          "title": "Skapa enkla maskinkort med DOM",
+          "description": "Skapa enkla maskinkort med DOM.",
+          "files": [
+            "index.html",
+            "js/app.js",
+            "js/machines.js"
+          ],
+          "commitSubject": "v5-01: Skapa enkla maskinkort med DOM"
+        },
+        {
+          "id": "v5-02",
+          "title": "Byt status med en knapp",
+          "description": "Byt status med en knapp.",
+          "files": [
+            "js/app.js",
+            "css/style.css"
+          ],
+          "commitSubject": "v5-02: Byt status med en knapp"
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "week": 6,
+      "title": "Interaktivitet och moduler",
+      "description": "En enkel nybörjardemo: interaktivitet och moduler.",
+      "steps": [
+        {
+          "id": "v6-01",
+          "title": "Sök och filtrera med JavaScript-moduler",
+          "description": "Sök och filtrera med JavaScript-moduler.",
+          "files": [
+            "index.html",
+            "js/app.js",
+            "js/machines.js"
+          ],
+          "commitSubject": "v6-01: Sök och filtrera med JavaScript-moduler"
+        },
+        {
+          "id": "v6-02",
+          "title": "Lägg till en maskin i den lokala listan",
+          "description": "Lägg till en maskin i den lokala listan.",
+          "files": [
+            "index.html",
+            "js/app.js"
+          ],
+          "commitSubject": "v6-02: Lägg till en maskin i den lokala listan"
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "week": 7,
+      "title": "REST API",
+      "description": "En enkel nybörjardemo: rest api.",
+      "steps": [
+        {
+          "id": "v7-01",
+          "title": "Lägg till utbildarens enkla mock-API",
+          "description": "Lägg till utbildarens enkla mock-API.",
+          "files": [
+            ".vscode/settings.json",
+            "docs/API.md",
+            "docs/LIVE-SERVER.md",
+            "mock-api/db.json",
+            "mock-api/server.js",
+            "package.json"
+          ],
+          "commitSubject": "v7-01: Lägg till utbildarens enkla mock-API"
+        },
+        {
+          "id": "v7-02",
+          "title": "Hämta maskiner från API med fetch",
+          "description": "Hämta maskiner från API med fetch.",
+          "files": [
+            "index.html",
+            "js/api.js",
+            "js/app.js",
+            "js/machines.js"
+          ],
+          "commitSubject": "v7-02: Hämta maskiner från API med fetch"
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "week": 8,
+      "title": "CRUD och felhantering",
+      "description": "En enkel nybörjardemo: crud och felhantering.",
+      "steps": [
+        {
+          "id": "v8-01",
+          "title": "Spara och redigera med POST och PUT",
+          "description": "Spara och redigera med POST och PUT.",
+          "files": [
+            "index.html",
+            "js/api.js",
+            "js/app.js"
+          ],
+          "commitSubject": "v8-01: Spara och redigera med POST och PUT"
+        },
+        {
+          "id": "v8-02",
+          "title": "Ändra status och ta bort via API",
+          "description": "Ändra status och ta bort via API.",
+          "files": [
+            "js/api.js",
+            "js/app.js"
+          ],
+          "commitSubject": "v8-02: Ändra status och ta bort via API"
+        }
+      ]
+    },
+    {
+      "id": "v9",
+      "week": 9,
+      "title": "Säkerhet och kvalitet",
+      "description": "En enkel nybörjardemo: säkerhet och kvalitet.",
+      "steps": [
+        {
+          "id": "v9-01",
+          "title": "Kontrollera API-data och visa säker text",
+          "description": "Kontrollera API-data och visa säker text.",
+          "files": [
+            "index.html",
+            "js/app.js",
+            "js/machines.js"
+          ],
+          "commitSubject": "v9-01: Kontrollera API-data och visa säker text"
+        },
+        {
+          "id": "v9-02",
+          "title": "Prova flöden och granska förbättringsförslag",
+          "description": "Prova flöden och granska förbättringsförslag.",
+          "files": [
+            "docs/KVALITET.md",
+            "mock-api/server.test.js",
+            "package-lock.json",
+            "package.json",
+            "tests/course.test.cjs",
+            "tests/ui.test.cjs"
+          ],
+          "commitSubject": "v9-02: Prova flöden och granska förbättringsförslag"
+        }
+      ]
+    }
+  ]
+}
