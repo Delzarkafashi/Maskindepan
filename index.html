@@ -6,8 +6,7 @@
   <meta name="description" content="Maskindepån – överblick över grävmaskiner, hjullastare och andra maskiner. Ett kursprojekt i HTML, CSS och JavaScript.">
   <title>Maskinöversikt | Maskindepån</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/machines.js" defer></script>
-  <script src="js/app.js" defer></script>
+  <script type="module" src="js/app.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Hoppa till innehållet</a>
@@ -34,7 +33,10 @@
           <div class="stat-card"><span><i class="status-dot service" aria-hidden="true"></i> På service</span><strong id="stat-service">1</strong><span class="stat-foot">Snart tillbaka i arbete</span></div>
         </section>
         <div class="section-heading"><h2>Våra maskiner <span class="count-badge" id="machine-count">6</span></h2><span class="section-caption">Kraft för alla typer av projekt</span></div>
+        <div class="toolbar"><div class="search-field"><span aria-hidden="true">⌕</span><label class="visually-hidden" for="search">Sök maskin</label><input id="search" type="search" placeholder="Sök på maskin eller modell…" autocomplete="off"></div><div class="filter-field"><label class="visually-hidden" for="type-filter">Maskintyp</label><select id="type-filter"><option value="all">Alla maskintyper</option><option>Grävmaskin</option><option>Hjullastare</option><option>Dumper</option><option>Teleskoplastare</option></select></div><div class="filter-field"><label class="visually-hidden" for="sort">Sortera maskiner</label><select id="sort"><option value="name">Namn A–Ö</option><option value="price">Lägst dagspris</option></select></div></div>
+        <div class="filter-row"><div class="status-filters" role="group" aria-label="Filtrera efter status"><button type="button" data-status="all" aria-pressed="true">Alla maskiner</button><button type="button" data-status="available" aria-pressed="false">Tillgängliga</button><button type="button" data-status="rented" aria-pressed="false">Uthyrda</button><button type="button" data-status="service" aria-pressed="false">På service</button></div><p id="result-summary" class="result-summary" aria-live="polite">Visar 6 av 6 maskiner</p></div>
         <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+        <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>Inga maskiner hittades</h3><p>Prova ett annat sökord eller justera dina filter.</p><button class="button" id="reset-filters" type="button">Rensa filter</button></div>
         <div id="machine-grid" class="machine-grid">
           <article class="machine-card"><div class="machine-image"><span class="status-badge available">Tillgänglig</span><img src="assets/images/excavator.svg" alt="Gul grävmaskin med skopa och larvband" width="640" height="400"><span class="machine-id">MD-001</span></div><div class="machine-body"><p class="machine-type">GRÄVMASKIN</p><h3>Volvo EC220 E</h3><dl class="machine-specs"><div><dt>Vikt</dt><dd>22 ton</dd></div><div><dt>Årsmodell</dt><dd>2022</dd></div></dl><div class="machine-bottom"><p class="price">2 400 <span>kr / dag</span></p><span class="card-arrow" aria-hidden="true">↗</span></div></div></article>
           <article class="machine-card"><div class="machine-image"><span class="status-badge rented">Uthyrd</span><img src="assets/images/excavator.svg" alt="Gul grävmaskin med skopa och larvband" width="640" height="400" loading="lazy"><span class="machine-id">MD-002</span></div><div class="machine-body"><p class="machine-type">GRÄVMASKIN</p><h3>Caterpillar 320</h3><dl class="machine-specs"><div><dt>Vikt</dt><dd>21 ton</dd></div><div><dt>Årsmodell</dt><dd>2021</dd></div></dl><div class="machine-bottom"><p class="price">2 200 <span>kr / dag</span></p><span class="card-arrow" aria-hidden="true">↗</span></div></div></article>

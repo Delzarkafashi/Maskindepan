@@ -1,4 +1,9 @@
-// Vecka 4: öppna webbläsarens konsol och följ hur datan bearbetas.
+import { machines as initialMachines, statusLabels, machineImages } from './machines.js';
+
+let machines = [...initialMachines];
+const filters = { search: '', type: 'all', status: 'all', sort: 'name' };
+
+// Vecka 4: bearbeta en array med funktioner, loopar och villkor.
 function countByStatus(machineList, status) {
   let count = 0;
   for (const machine of machineList) {
@@ -60,12 +65,51 @@ function createMachineCard(machine) {
 
 function renderMachines() {
   const grid = document.querySelector('#machine-grid');
-  grid.replaceChildren(...machines.map(createMachineCard));
+  const visible = machines.filter(machine => {
+    const matchesSearch = `${machine.name} ${machine.type}`.toLocaleLowerCase('sv-SE').includes(filters.search);
+    return matchesSearch && (filters.type === 'all' || machine.type === filters.type)
+      && (filters.status === 'all' || machine.status === filters.status);
+  });
+  visible.sort((a, b) => filters.sort === 'price' ? a.price - b.price : a.name.localeCompare(b.name, 'sv'));
+  grid.replaceChildren(...visible.map(createMachineCard));
+  document.querySelector('#empty-state').hidden = visible.length > 0;
+  document.querySelector('#result-summary').textContent = `Visar ${visible.length} av ${machines.length} maskiner`;
   document.querySelector('#stat-total').textContent = machines.length;
-  document.querySelector('#machine-count').textContent = machines.length;
+  document.querySelector('#machine-count').textContent = visible.length;
   for (const status of Object.keys(statusLabels)) {
     document.querySelector(`#stat-${status}`).textContent = countByStatus(machines, status);
   }
 }
+
+document.querySelector('#search').addEventListener('input', event => {
+  filters.search = event.target.value.trim().toLocaleLowerCase('sv-SE');
+  renderMachines();
+});
+document.querySelector('#type-filter').addEventListener('change', event => {
+  filters.type = event.target.value;
+  renderMachines();
+});
+document.querySelector('#sort').addEventListener('change', event => {
+  filters.sort = event.target.value;
+  renderMachines();
+});
+document.querySelectorAll('[data-status]').forEach(button => {
+  button.addEventListener('click', () => {
+    filters.status = button.dataset.status;
+    document.querySelectorAll('[data-status]').forEach(tab => tab.setAttribute('aria-pressed', String(tab === button)));
+    renderMachines();
+  });
+});
+document.querySelector('#reset-filters').addEventListener('click', () => {
+  filters.search = '';
+  filters.type = 'all';
+  filters.status = 'all';
+  filters.sort = 'name';
+  document.querySelector('#search').value = '';
+  document.querySelector('#type-filter').value = 'all';
+  document.querySelector('#sort').value = 'name';
+  document.querySelectorAll('[data-status]').forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.status === 'all')));
+  renderMachines();
+});
 
 renderMachines();
