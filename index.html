@@ -25,7 +25,7 @@
     <header class="topbar"><span class="breadcrumb">Depån <span aria-hidden="true">/</span> <strong>Maskinöversikt</strong></span><span class="topbar-note"><span class="online-dot" aria-hidden="true"></span> Koll på maskinparken</span></header>
     <main id="main">
       <section id="maskiner" aria-labelledby="page-title">
-        <div class="page-heading"><div><p class="eyebrow"><span aria-hidden="true"></span> MASKINPARKEN</p><h1 id="page-title">Redo för nästa <em>stora jobb.</em></h1><p class="intro">Alla dina maskiner. En tydlig överblick.</p></div><button class="button primary" id="add-machine" type="button"><span aria-hidden="true">+</span> Lägg till maskin</button></div>
+        <div class="page-heading"><div><p class="eyebrow"><span aria-hidden="true"></span> MASKINPARKEN</p><h1 id="page-title">Redo för nästa <em>stora jobb.</em></h1><p class="intro">Alla dina maskiner. En tydlig överblick.</p></div><button class="button primary" id="add-machine" type="button" hidden><span aria-hidden="true">+</span> Lägg till maskin</button></div>
         <section class="stats-grid" aria-label="Maskinparkens status">
           <div class="stat-card"><span>Totalt i maskinparken</span><strong id="stat-total">6</strong><span class="stat-foot">Maskiner för varje uppdrag <span aria-hidden="true">↗</span></span></div>
           <div class="stat-card"><span><i class="status-dot available" aria-hidden="true"></i> Tillgängliga</span><strong id="stat-available">3</strong><span class="stat-foot">Redo att rulla ut</span></div>
@@ -36,6 +36,7 @@
         <div class="toolbar"><div class="search-field"><span aria-hidden="true">⌕</span><label class="visually-hidden" for="search">Sök maskin</label><input id="search" type="search" placeholder="Sök på maskin eller modell…" autocomplete="off"></div><div class="filter-field"><label class="visually-hidden" for="type-filter">Maskintyp</label><select id="type-filter"><option value="all">Alla maskintyper</option><option>Grävmaskin</option><option>Hjullastare</option><option>Dumper</option><option>Teleskoplastare</option></select></div><div class="filter-field"><label class="visually-hidden" for="sort">Sortera maskiner</label><select id="sort"><option value="name">Namn A–Ö</option><option value="price">Lägst dagspris</option></select></div></div>
         <div class="filter-row"><div class="status-filters" role="group" aria-label="Filtrera efter status"><button type="button" data-status="all" aria-pressed="true">Alla maskiner</button><button type="button" data-status="available" aria-pressed="false">Tillgängliga</button><button type="button" data-status="rented" aria-pressed="false">Uthyrda</button><button type="button" data-status="service" aria-pressed="false">På service</button></div><p id="result-summary" class="result-summary" aria-live="polite">Visar 6 av 6 maskiner</p></div>
         <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+        <button id="retry-load" class="button retry-button" type="button" hidden>Försök igen</button>
         <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">⌕</span><h3>Inga maskiner hittades</h3><p>Prova ett annat sökord eller justera dina filter.</p><button class="button" id="reset-filters" type="button">Rensa filter</button></div>
         <div id="machine-grid" class="machine-grid">
           <article class="machine-card"><div class="machine-image"><span class="status-badge available">Tillgänglig</span><img src="assets/images/excavator.svg" alt="Gul grävmaskin med skopa och larvband" width="640" height="400"><span class="machine-id">MD-001</span></div><div class="machine-body"><p class="machine-type">GRÄVMASKIN</p><h3>Volvo EC220 E</h3><dl class="machine-specs"><div><dt>Vikt</dt><dd>22 ton</dd></div><div><dt>Årsmodell</dt><dd>2022</dd></div></dl><div class="machine-bottom"><p class="price">2 400 <span>kr / dag</span></p><span class="card-arrow" aria-hidden="true">↗</span></div></div></article>
@@ -50,6 +51,7 @@
       <footer id="kontakt"><p><strong>Maskindepån</strong> <span>· Ett kursprojekt som växer, steg för steg.</span></p><a href="mailto:kontakt@example.com">Kontakta depån ↗</a><p class="demo-note">Demoprojekt för undervisning. Maskiner och kontaktuppgifter är exempel.</p></footer>
     </main>
   </div>
+  <noscript><p class="noscript-note">Aktivera JavaScript för att hämta den aktuella maskinparken och använda sökning och filter.</p></noscript>
   <dialog id="machine-dialog" aria-labelledby="dialog-title">
     <form id="machine-form">
       <div class="dialog-heading"><div><p class="small-label">MASKINPARKEN</p><h2 id="dialog-title">Lägg till maskin</h2></div><button type="button" class="icon-button" id="close-dialog" aria-label="Stäng formuläret">×</button></div>

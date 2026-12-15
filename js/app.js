@@ -1,6 +1,7 @@
-import { machines as initialMachines, statusLabels, machineImages } from './machines.js';
+import { statusLabels, machineImages } from './machines.js';
+import { getMachines } from './api.js';
 
-let machines = [...initialMachines];
+let machines = [];
 const filters = { search: '', type: 'all', status: 'all', sort: 'name' };
 
 // Vecka 4: bearbeta en array med funktioner, loopar och villkor.
@@ -49,6 +50,7 @@ function createMachineCard(machine) {
   bottom.append(price);
   const statusButton = element('button', 'text-button', 'Byt status ↻');
   statusButton.type = 'button';
+  statusButton.hidden = true;
   statusButton.setAttribute('aria-label', `Byt status för ${machine.name}`);
   statusButton.addEventListener('click', () => {
     const statuses = Object.keys(statusLabels);
@@ -148,4 +150,30 @@ form.addEventListener('submit', event => {
   document.querySelector('#feedback').textContent = `${machine.name} har lagts till. Ändringen sparas tills sidan laddas om.`;
 });
 
-renderMachines();
+async function loadMachines() {
+  const feedback = document.querySelector('#feedback');
+  const retry = document.querySelector('#retry-load');
+  document.querySelector('#machine-grid').replaceChildren();
+  document.querySelector('#empty-state').hidden = true;
+  document.querySelector('#machine-grid').setAttribute('aria-busy', 'true');
+  document.querySelector('#result-summary').textContent = 'Hämtar maskinparken…';
+  document.querySelectorAll('.stat-card > strong, #machine-count').forEach(node => { node.textContent = '–'; });
+  retry.hidden = true;
+  feedback.textContent = 'Hämtar maskiner…';
+  feedback.dataset.kind = 'info';
+  try {
+    machines = await getMachines();
+    renderMachines();
+    feedback.textContent = '';
+  } catch (error) {
+    feedback.textContent = `${error.message} Kontrollera att övningsservern körs och försök igen.`;
+    feedback.dataset.kind = 'error';
+    retry.hidden = false;
+    document.querySelector('#result-summary').textContent = 'Maskinparken kunde inte hämtas';
+  } finally {
+    document.querySelector('#machine-grid').setAttribute('aria-busy', 'false');
+  }
+}
+
+document.querySelector('#retry-load').addEventListener('click', loadMachines);
+loadMachines();
