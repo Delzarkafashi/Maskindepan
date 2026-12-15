@@ -4,21 +4,16 @@ Detta repo ska innehålla kursprojektet **Maskindepån**, en webbplats med gräv
 
 Det här dokumentet är den sparade planen som vi utgår från när projektet byggs och återanvänds.
 
-## Starta projektet
+Detta är en demo för nybörjare. Vi använder få exempel och tydlig kod. Varje vecka bygger vidare med just veckans moment.
 
-**Vecka 7 och framåt:** installera Node.js 22 eller senare och kör:
+## Den här grenen: v7 – REST API
 
-```sh
-npm start
-```
+Kör `npm start` och öppna http://localhost:3000. Maskinerna hämtas från API:t. Egna ändringar gäller ännu bara tills sidan laddas om. Servern är färdig och tillhandahålls av utbildaren.
 
-Öppna **http://localhost:3000**. Samma färdigkonfigurerade server levererar webbsidan och API:t på `/api/machines`. Inga npm-paket behövs för att köra projektet. Om porten är upptagen kan utbildaren ange en annan port med miljövariabeln `PORT`.
+Vi bygger i två små steg:
 
-Utbildaren tillhandahåller `mock-api/` färdigt. Studenterna arbetar med frontend och anropar API:t. Egna ändringar sparas lokalt i `mock-api/.local-db.json`, som inte skickas till GitHub. För att återställa övningsdatan: stoppa servern, radera just den lokala filen och starta igen. `mock-api/db.json` är oförändrad startdata.
-
-**Vecka 1–6:** kör en vanlig statisk HTTP-server i repots rot, exempelvis `python -m http.server 5500`, och öppna http://localhost:5500. Vecka 1–3 fungerar även genom att öppna `index.html` direkt. ES-moduler från vecka 6 behöver HTTP. I vecka 4 visas JavaScript-resultaten i webbläsarens konsol, medan sidan fortfarande visar statiska kort. Ändringar vecka 5–6 finns bara i minnet och återställs vid omladdning.
-
-Byt vecka med exempelvis `git switch v3`. Varje `vN` innehåller föregående veckas kod och nästa veckas förbättringar. `main` ska innehålla slutversionen.
+1. Lägg till utbildarens enkla mock-API.
+2. Hämta maskiner från API med fetch.
 
 ## Veckoplanering
 
