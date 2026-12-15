@@ -4,6 +4,17 @@ Detta repo ska innehålla kursprojektet **Maskindepån**, en webbplats med gräv
 
 Det här dokumentet är den sparade planen som vi utgår från när projektet byggs och återanvänds.
 
+Detta är en demo för nybörjare. Vi använder få exempel och tydlig kod. Varje vecka bygger vidare med just veckans moment.
+
+## Den här grenen: v4 – JavaScript och lokal data
+
+Öppna sidan och webbläsarens konsol (F12). JavaScript-resultatet visas i konsolen; korten är fortfarande vanlig HTML.
+
+Vi bygger i två små steg:
+
+1. Samla tre maskiner som JavaScript-data.
+2. Räkna tillgängliga maskiner i konsolen.
+
 ## Veckoplanering
 
 | Vecka | Tekniskt innehåll | Vad vi bygger i Maskindepån |
