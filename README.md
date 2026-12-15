@@ -4,6 +4,17 @@ Detta repo ska innehålla kursprojektet **Maskindepån**, en webbplats med gräv
 
 Det här dokumentet är den sparade planen som vi utgår från när projektet byggs och återanvänds.
 
+Detta är en demo för nybörjare. Vi använder få exempel och tydlig kod. Varje vecka bygger vidare med just veckans moment.
+
+## Den här grenen: v5 – DOM och händelser
+
+Öppna sidan och prova knappen Byt status. Ändringar gäller tills sidan laddas om.
+
+Vi bygger i två små steg:
+
+1. Skapa enkla maskinkort med DOM.
+2. Byt status med en knapp.
+
 ## Veckoplanering
 
 | Vecka | Tekniskt innehåll | Vad vi bygger i Maskindepån |
