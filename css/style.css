@@ -87,3 +87,27 @@ footer p { margin: 0; }
 footer strong { color: var(--ink); }
 footer a { font-weight: 650; }
 .demo-note { flex-basis: 100%; font-size: 9px; }
+
+/* Vecka 2, steg 2: kortens boxmodell, bilder och status. */
+.machine-card { overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 2px 3px #20272202; }
+.machine-image { position: relative; background: #f5f1e8; overflow: hidden; }
+.machine-image img { display: block; width: 100%; height: auto; aspect-ratio: 1.85; object-fit: cover; transition: transform .2s ease; }
+.machine-card:hover .machine-image img { transform: scale(1.035); }
+.status-badge { display: inline-flex; align-items: center; gap: 5px; padding: 4px 8px; border-radius: 5px; font-size: 9px; font-weight: 650; }
+.machine-image > .status-badge { position: absolute; z-index: 1; top: 14px; left: 14px; }
+.status-badge::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.status-badge.available { background: #e5f1e6; color: #2f7045; }
+.status-badge.rented { background: #fff0c8; color: #765807; }
+.status-badge.service { background: #f7e5d9; color: #914826; }
+.machine-id { position: absolute; right: 12px; bottom: 10px; font-size: 8px; font-weight: 700; color: #6b7066; letter-spacing: .8px; }
+.machine-body { padding: 18px 20px 17px; }
+.machine-type { font-size: 8px; letter-spacing: 1.7px; color: var(--muted); margin: 0 0 4px; font-weight: 650; }
+.machine-body h3 { margin: 0 0 13px; font-size: 19px; line-height: 1.4; letter-spacing: -.6px; overflow-wrap: anywhere; }
+.machine-specs { display: flex; margin: 0; padding-bottom: 15px; border-bottom: 1px solid #eef0ec; gap: 20px; }
+.machine-specs > div { display: flex; gap: 6px; font-size: 10px; }
+.machine-specs dt { color: var(--muted); }
+.machine-specs dd { margin: 0; font-weight: 650; }
+.machine-bottom { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 13px; }
+.price { font-size: 17px; font-weight: 750; letter-spacing: -.4px; margin: 0; }
+.price span { font-size: 9px; letter-spacing: 0; font-weight: 500; color: var(--muted); }
+.card-arrow { font-size: 21px; color: #70796a; }
