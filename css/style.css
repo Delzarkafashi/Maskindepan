@@ -116,3 +116,57 @@ footer a { font-weight: 650; }
 .machine-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 20px; }
 .stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .machine-card { min-width: 0; }
+
+/* Vecka 3, steg 2: surfplatta och mobil. */
+@media (min-width: 1600px) {
+  main { padding-left: 60px; padding-right: 60px; }
+  .machine-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 1150px) {
+  .sidebar { width: 215px; padding-left: 16px; padding-right: 16px; }
+  .workspace { margin-left: 215px; }
+  main { padding: 30px 26px 0; }
+  .topbar { padding: 0 26px; }
+  h1 { font-size: 30px; }
+  .stat-card { padding: 16px; }
+  .stat-foot { font-size: 8px; }
+  .depot-banner { padding: 28px; }
+}
+@media (max-width: 850px) {
+  .sidebar { position: static; width: auto; padding: 18px 24px; flex-direction: row; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--line); border-right: 0; }
+  .brand { font-size: 18px; }
+  .brand-caption { font-size: 7px; }
+  .nav-label, .sidebar-note, .sidebar-footer { display: none; }
+  nav { flex-direction: row; gap: 4px; }
+  .nav-item { padding: 9px; font-size: 11px; }
+  .nav-item > span { display: none; }
+  .workspace { margin-left: 0; }
+  .topbar { height: 54px; }
+  .page-heading { margin-top: 5px; }
+  .depot-banner { gap: 24px; }
+}
+@media (max-width: 560px) {
+  .sidebar { padding: 16px 18px; flex-wrap: wrap; gap: 16px; }
+  nav { width: 100%; }
+  .nav-item { flex: 1; justify-content: center; }
+  .topbar { padding: 0 20px; }
+  .topbar-note { display: none; }
+  main { padding: 27px 18px 0; }
+  .page-heading { flex-wrap: wrap; gap: 20px; }
+  h1 { font-size: 31px; max-width: 310px; }
+  .page-heading .button { width: 100%; }
+  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 28px; }
+  .stat-card { padding: 16px; }
+  .stat-card > strong { font-size: 29px; }
+  .stat-foot { font-size: 8px; }
+  .machine-grid { grid-template-columns: minmax(0, 1fr); gap: 17px; }
+  .machine-image img { aspect-ratio: 1.8; }
+  .section-caption { display: none; }
+  .depot-banner { flex-direction: column; align-items: flex-start; padding: 27px 24px; }
+  footer { padding-top: 22px; }
+  footer p > span { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
