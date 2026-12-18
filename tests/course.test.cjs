@@ -101,15 +101,15 @@ test("Kursmanifestet innehåller nio ordnade veckor och arton unika steg", () =>
   assert.equal(subjects.size, 18);
 });
 
-test("v1–v9 bygger vidare i ordning och ingår i main", () => {
-  const main = branchRef("main");
+test("v1–v9 bygger vidare i ordning och ingår i slutversionen", () => {
+  const finalWeek = branchRef("v9");
   let previous;
 
   for (const week of manifest.weeks) {
     const current = branchRef(week.id);
     assert.doesNotThrow(
-      () => git("merge-base", "--is-ancestor", current, main),
-      `${week.id} måste ingå i main`,
+      () => git("merge-base", "--is-ancestor", current, finalWeek),
+      `${week.id} måste ingå i v9`,
     );
     if (previous) {
       assert.notEqual(
@@ -129,7 +129,7 @@ test("v1–v9 bygger vidare i ordning och ingår i main", () => {
 for (const week of manifest.weeks) {
   test(`${week.id}: varje steg hittar en unik commit och dess filer`, () => {
     const history = commits(branchRef(week.id));
-    const mainHistory = commits(branchRef("main"));
+    const finalHistory = commits(branchRef("v9"));
     let previous;
 
     for (const step of week.steps) {
@@ -142,10 +142,10 @@ for (const week of manifest.weeks) {
         `${step.id}: förväntade en exakt subject-match i ${week.id}`,
       );
       assert.equal(
-        mainHistory.filter((commit) => commit.subject === step.commitSubject)
+        finalHistory.filter((commit) => commit.subject === step.commitSubject)
           .length,
         1,
-        `${step.id}: subject måste vara entydigt även på main`,
+        `${step.id}: subject måste vara entydigt även på v9`,
       );
       const { hash } = matches[0];
 

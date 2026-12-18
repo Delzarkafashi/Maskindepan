@@ -43,24 +43,21 @@ const values = {
   name: "Testmaskin",
   type: "Grävmaskin",
   status: "available",
-  weight: "18 ton",
-  year: 2024,
-  price: 1800,
 };
 
-test("GET läser sex maskiner och enskild maskin utan att ändra frödata", async () => {
+test("GET läser tre maskiner och enskild maskin utan att ändra frödata", async () => {
   const list = await fetch(base + "/api/machines");
   assert.equal(list.status, 200);
   assert.equal(list.headers.get("cache-control"), "no-store");
   const machines = await list.json();
-  assert.equal(machines.length, 6);
+  assert.equal(machines.length, 3);
   assert.equal(machines[0].name, "Volvo EC220 E");
   const item = await fetch(base + "/api/machines/m1");
   assert.equal((await item.json()).id, "m1");
   assert.equal(
     JSON.parse(fs.readFileSync(path.join(__dirname, "db.json"))).machines
       .length,
-    6,
+    3,
   );
 });
 
@@ -214,10 +211,6 @@ test("validering avvisar tomma och felaktiga fält samt ofullständig PUT", asyn
     { ...values, name: " " },
     { ...values, type: "__proto__" },
     { ...values, status: "unknown" },
-    { ...values, price: -1 },
-    { ...values, price: "1200" },
-    { ...values, year: 1800 },
-    { ...values, weight: "" },
   ]) {
     const response = await send("/api/machines", "POST", invalid);
     assert.equal(response.status, 400);
