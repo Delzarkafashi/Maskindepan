@@ -2,15 +2,26 @@
 
 Varje veckogren `v1`–`v9` slutar med en enkel version för veckans lärandemål. Varje vecka har två små kodsteg. HTML, CSS och JavaScript byggs tillsammans från början, med samma få maskiner genom hela kursen.
 
-Sidans visuella delar kommer stegvis under de första fyra veckorna. Vi börjar med text och status, lägger till bilder och kort, bygger navigation och rutnät och lägger sedan till synliga sökfält. Varje vecka visar en tydlig förändring på sidan.
+Vi börjar med filerna och en tom sidstomme. `<head>` innehåller sidinformation. I `<body>` förbereds tre synliga områden: `<header>`, `<main>` och `<footer>`. Först märker vi ut områdena med rubriker och enkel CSS. Sedan fyller vi dem med innehåll och funktion.
+
+```plaintext
+Maskindepan/
+├── index.html
+├── css/
+│   └── style.css
+└── js/
+    └── app.js
+```
+
+Alla tre filer skapas och kopplas i `v1-01`. JavaScript-filen innehåller först en förberedande kommentar och får sin första funktion, en statusknapp, i `v2-02`.
 
 `kodstegen.json` beskriver stegen. Varje `commitSubject` pekar på en egen commit. Visa filerna från den committen och jämför med föregående steg för att följa hur koden och sidan växer.
 
 | Vecka | Det vi bygger vidare med |
 | --- | --- |
-| 1 | En enkel textsida med grundläggande stil och en statusknapp. |
-| 2 | Bilder och tre staplade kort i HTML, sedan en räknare för tillgängliga maskiner. |
-| 3 | Navigation och responsivt rutnät, sedan samma maskiner i en array och kort som skapas med DOM. |
+| 1 | Filer och tom semantisk stomme, sedan rubriker för de tre områdena och små CSS-avstånd och kanter. |
+| 2 | Beskrivning och navigation i header, kontakt i footer och ett hårdkodat bildkort i main, sedan en statusknapp. |
+| 3 | Tre kort, räknare, responsivt rutnät och statusloop, sedan samma maskiner i en array och kort som skapas med DOM. |
 | 4 | Synligt sökfält och statusfilter, sedan moduler och `fetch` av samma exempeldata från en JSON-fil. |
 | 5 | Läs från utbildarens färdiga mock-API med GET och spara status med PATCH. |
 | 6 | Bygg formuläret och spara nya maskiner med POST. |
