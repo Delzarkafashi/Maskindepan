@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Fyll sidans områden med navigation kontakt och bildkort** – Fyll header med beskrivning och navigation, footer med kontakt och main med ett hårdkodat maskinkort med bild.
 2. **Ge det första maskinkortet en statusknapp** – Lägg till en knapp och JavaScript-filens första funktion: växla maskinens statustext och färg vid klick.
 
-Aktuellt kodsteg: **v2-01**.
+Aktuellt kodsteg: **v2-02**.
 
 ## Veckoplanering
 

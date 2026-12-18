@@ -33,3 +33,17 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+.available {
+  color: #246d31;
+}
+
+.rented {
+  color: #795300;
+}
+
+button {
+  font: inherit;
+  padding: 8px;
+  cursor: pointer;
+}
