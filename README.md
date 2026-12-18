@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Bygg en enkel maskinsida med HTML och CSS** – Lägg till rubrik, bild och kontakt. Koppla en enkel stilmall.
 2. **Koppla en statusknapp till den första maskinen** – Läs ett element och ändra text och färg när användaren klickar.
 
-Aktuellt kodsteg: **v1-01**.
+Aktuellt kodsteg: **v1-02**.
 
 ## Veckoplanering
 
