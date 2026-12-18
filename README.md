@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` skapas stommen och områdenas rubriker. I `v1-02` fylls header med beskrivning, main med en textmaskin och footer med e-post. Sedan lägger vi till bild och navigation i vecka 2 och utvecklar sidan lite i taget.
 
-## Den här grenen: v8 – Spara status och ta bort
+## Den här grenen: v9 – Säkerhet och kvalitet
 
-Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`.
+Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`. Följ `docs/KVALITET.md` i veckans slutläge. Utbildaren kan då köra `npm ci` och sedan `npm test`.
 
 Två små steg denna vecka:
 
-1. **Ersätt lokala statusbyten med PATCH till API** – Låt den befintliga statusknappen skicka PATCH. Uppdatera listan när svaret kommer och behåll tidigare data vid fel.
-2. **Radera maskiner via DELETE efter bekräftelse** – Bekräfta borttagning och skicka DELETE. Hantera ett tomt 204-svar och uppdatera lista, räknare och eventuell redigering efter lyckat anrop.
+1. **Avvisa ogiltiga maskindata och välj säkra bildkällor** – Validera API-listan före visning och välj bilder från den egna listan. Visa inmatad och extern text med textContent.
+2. **Kvalitetskontrollera slutflödet och värdera AI-förslag** – Prova hela sidan och granska ett litet AI-förslag. Utbildaren kör tester för API, veckogrenar och webbläsare.
 
-Aktuellt kodsteg: **v8-02**.
+Aktuellt kodsteg: **v9-01**.
 
 ## Veckoplanering
 
