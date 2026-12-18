@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Lägg till maskiner med ett enkelt POST-formulär** – Bygg ett litet formulär och spara nya maskiner via samma mock-API.
 2. **Visa sparresultat och behåll inmatning vid fel** – Visa tydlig återkoppling. Töm formuläret och filtren först när maskinen är sparad.
 
-Aktuellt kodsteg: **v6-01**.
+Aktuellt kodsteg: **v6-02**.
 
 ## Veckoplanering
 
