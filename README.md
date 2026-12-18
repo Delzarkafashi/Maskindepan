@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` är områdena tomma. I `v1-02` får de rubriker och lite CSS. Därefter fylls de gradvis: beskrivning och navigation i header, ett maskinkort i main och kontakt i footer.
 
-## Den här grenen: v8 – Validering och felhantering
+## Den här grenen: v9 – Säkerhet och kvalitet
 
-Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`.
+Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`. Följ `docs/KVALITET.md` i veckans slutläge. Utbildaren kan då köra `npm ci` och sedan `npm test`.
 
 Två små steg denna vecka:
 
-1. **Validera trimmade namn före POST och PUT** – Ta bort omgivande blanksteg och använd webbläsarens formulärvalidering innan något sparas.
-2. **Inaktivera formulärfält under väntande API-anrop** – Spärra även formulärfälten under väntan. Prova dubbelklick, laddfel och att inmatning behålls vid sparfel.
+1. **Granska API-listans fält före säker visning** – Validera API-listan före visning och välj bilder från den egna listan. Visa inmatad och extern text med textContent.
+2. **Verifiera kursens flöden och granska ett avgränsat AI-förslag** – Prova hela sidan och granska ett litet AI-förslag. Utbildaren kör tester för API, veckogrenar och webbläsare.
 
-Aktuellt kodsteg: **v8-02**.
+Aktuellt kodsteg: **v9-01**.
 
 ## Veckoplanering
 
