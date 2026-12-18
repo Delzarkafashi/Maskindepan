@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Ge den första maskinen en bild och kortstil** – Lägg till bild, kontaktlänk och enkel kortstil. Behåll den befintliga statusknappen.
 2. **Visa tre kort i en kolumn och räkna tillgängliga** – Utöka HTML till tre staplade maskinkort. Räkna tillgängliga maskiner och uppdatera räknaren vid statusbyte.
 
-Aktuellt kodsteg: **v2-01**.
+Aktuellt kodsteg: **v2-02**.
 
 ## Veckoplanering
 
