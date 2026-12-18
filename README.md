@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` skapas stommen och områdenas rubriker. I `v1-02` fylls header med beskrivning, main med en textmaskin och footer med e-post. Sedan lägger vi till bild och navigation i vecka 2 och utvecklar sidan lite i taget.
 
-## Den här grenen: v4 – Sökning, filtrering och moduler
+## Den här grenen: v5 – Mock-API, JSON och GET
 
-Öppna projektet med Live Server. Först i detta steg används JavaScript-moduler; datan är fortfarande hårdkodad. Listan, sökfältet och statusfiltret behålls. Statusändringar gäller tills sidan laddas om.
+Kör `npm start` och öppna http://localhost:3000. Öppna också http://localhost:3000/api/machines för att läsa JSON-svaret. I steg 1 använder frontend fortsatt den lokala datan; i steg 2 kopplas fetch och GET till listan. Statusknappen ändrar ännu bara den lokala listan. Servern är utbildarens färdiga verktyg.
 
 Två små steg denna vecka:
 
-1. **Filtrera maskiner med sökning och statusval** – Lägg till synligt sökfält och statusval, enkel CSS och händelser som filtrerar den lokala listan.
-2. **Dela lokal maskindata och rendering mellan moduler** – Flytta den hårdkodade datan och gemensamma värden till en modul. Behåll samma funktion och öppna sidan med Live Server.
+1. **Utforska GET och JSON på den färdiga API-servern** – Starta utbildarens färdiga server och öppna /api/machines i webbläsaren. Läs JSON-svaret och HTTP-status; frontend använder ännu den lokala datan.
+2. **Låt frontend läsa API-listan med fetch** – Koppla GET till listan med fetch, async/await och startfunktion. Visa ett begripligt laddfel med try/catch.
 
-Aktuellt kodsteg: **v4-02**.
+Aktuellt kodsteg: **v5-01**.
 
 ## Veckoplanering
 
