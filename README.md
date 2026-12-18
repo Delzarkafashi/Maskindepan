@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Vi behåller samma tre exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v6 – Lägga till med formulär
+## Den här grenen: v7 – Redigera och ta bort
 
 Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`.
 
 Två små steg denna vecka:
 
-1. **Lägg till maskiner med ett enkelt POST-formulär** – Bygg ett litet formulär och spara nya maskiner via samma mock-API.
-2. **Visa sparresultat och behåll inmatning vid fel** – Visa tydlig återkoppling. Töm formuläret och filtren först när maskinen är sparad.
+1. **Återanvänd formuläret för PUT och avbryt** – Fyll samma formulär när en maskin ska redigeras. Spara med PUT eller avbryt.
+2. **Bekräfta borttagning och skicka DELETE** – Ta bort en maskin efter bekräftelse och uppdatera listan när API:t svarat.
 
-Aktuellt kodsteg: **v6-02**.
+Aktuellt kodsteg: **v7-01**.
 
 ## Veckoplanering
 
