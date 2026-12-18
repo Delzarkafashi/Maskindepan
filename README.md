@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Börja med maskinens namn och enkel textstil** – Skriv rubriker, beskrivning och status i HTML och koppla en liten stilmall.
 2. **Låt ett första klick växla maskinens status** – Lägg till en knapp och ändra statustext och färg med ett vanligt JavaScript-script.
 
-Aktuellt kodsteg: **v1-01**.
+Aktuellt kodsteg: **v1-02**.
 
 ## Veckoplanering
 

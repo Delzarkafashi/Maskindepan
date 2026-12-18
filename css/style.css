@@ -9,3 +9,17 @@ body {
 h1 {
   color: #755000;
 }
+
+.available {
+  color: #246d31;
+}
+
+.rented {
+  color: #795300;
+}
+
+button {
+  font: inherit;
+  padding: 8px;
+  cursor: pointer;
+}
