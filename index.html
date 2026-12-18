@@ -8,7 +8,6 @@
 </head>
 <body>
   <header>
-    <!-- Sidans huvud -->
     <h1>Maskindepån</h1>
     <p>Här kan du hyra maskiner för stora och små jobb.</p>
     <nav>
@@ -18,7 +17,6 @@
   </header>
 
   <main id="maskiner">
-    <!-- Sidans innehåll -->
     <h2>Våra maskiner</h2>
     <div class="filters">
       <label for="search">Sök efter namn</label>
@@ -34,12 +32,23 @@
     </div>
 
     <p>Tillgängliga i listan: <span id="available-count">0</span></p>
+    <h2 id="form-title">Lägg till maskin</h2>
+    <form id="machine-form">
+      <label for="machine-name">Namn</label>
+      <input id="machine-name" required minlength="2" maxlength="80">
+      <label for="machine-type">Typ</label>
+      <select id="machine-type">
+        <option>Grävmaskin</option>
+        <option>Hjullastare</option>
+        <option>Dumper</option>
+      </select>
+      <button id="save-machine" type="submit">Lägg till maskin</button>
+    </form>
     <p id="message" role="status" aria-live="polite">Hämtar maskiner...</p>
     <div id="machine-list" class="machine-list"></div>
   </main>
 
   <footer id="kontakt">
-    <!-- Kontaktuppgifter -->
     <h2>Kontakt</h2>
     <a href="mailto:kontakt@example.com">kontakt@example.com</a>
   </footer>
