@@ -1,29 +1,81 @@
-const status = document.querySelector('#machine-status');
-const button = document.querySelector('#status-button');
+const machines = [
+  {
+    id: 'm1',
+    name: 'Volvo EC220 E',
+    type: 'Grävmaskin',
+    status: 'available',
+    image: 'assets/images/excavator.svg',
+  },
+  {
+    id: 'm2',
+    name: 'Volvo L120H',
+    type: 'Hjullastare',
+    status: 'rented',
+    image: 'assets/images/loader.svg',
+  },
+  {
+    id: 'm3',
+    name: 'Volvo A30G',
+    type: 'Dumper',
+    status: 'service',
+    image: 'assets/images/dumper.svg',
+  },
+];
+
+const statusLabels = {
+  available: 'Tillgänglig',
+  rented: 'Uthyrd',
+  service: 'På service',
+};
+
+const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
-let available = true;
 
-button.addEventListener('click', () => {
-  if (available) {
-    status.textContent = 'Uthyrd';
-    status.className = 'rented';
-  } else {
-    status.textContent = 'Tillgänglig';
-    status.className = 'available';
-  }
-  available = !available;
-  updateCount();
-});
+function nextStatus(status) {
+  if (status === 'available') return 'rented';
+  if (status === 'rented') return 'service';
+  return 'available';
+}
 
-function updateCount() {
+function renderMachines() {
+  list.replaceChildren();
   let count = 0;
-  const cards = document.querySelectorAll('.machine-card');
-  for (const card of cards) {
-    if (card.querySelector('.available')) {
+
+  for (const machine of machines) {
+    const card = document.createElement('article');
+    card.className = 'machine-card';
+
+    const heading = document.createElement('h3');
+    heading.textContent = machine.name;
+
+    const image = document.createElement('img');
+    image.src = machine.image;
+    image.alt = machine.type;
+    image.width = 300;
+
+    const type = document.createElement('p');
+    type.textContent = machine.type;
+
+    const status = document.createElement('p');
+    status.textContent = statusLabels[machine.status];
+    status.className = machine.status;
+
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = 'Byt status';
+    button.addEventListener('click', () => {
+      machine.status = nextStatus(machine.status);
+      renderMachines();
+    });
+
+    card.append(heading, image, type, status, button);
+    list.append(card);
+
+    if (machine.status === 'available') {
       count = count + 1;
     }
   }
   countElement.textContent = count;
 }
 
-updateCount();
+renderMachines();

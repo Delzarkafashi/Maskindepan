@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Utöka sidan till tre maskiner och räkna status** – Återanvänd kortet och räkna tillgängliga maskiner med en loop och ett villkor.
 2. **Rita maskinkorten från hårdkodade objekt** – Samla samma tre maskiner i en array och skapa kort med DOM. Behåll statusknappen.
 
-Aktuellt kodsteg: **v2-01**.
+Aktuellt kodsteg: **v2-02**.
 
 ## Veckoplanering
 
