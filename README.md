@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Lägg grunden med filer head och tre sidområden** – Skapa och koppla index.html, css/style.css och js/app.js. Lägg sidinformation i head och rubriker i header, main och footer.
 2. **Fyll första textsidan och koppla ett statusklick** – Fyll header med en beskrivning, main med en textmaskin och footer med e-post. Lägg till grundstil och ett enkelt klick som växlar maskinens status.
 
-Aktuellt kodsteg: **v1-01**.
+Aktuellt kodsteg: **v1-02**.
 
 ## Veckoplanering
 

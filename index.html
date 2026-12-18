@@ -10,16 +10,26 @@
   <header>
     <!-- Sidans huvud -->
     <h1>Maskindepån</h1>
+    <p>Här kan du hyra maskiner för stora och små jobb.</p>
   </header>
 
   <main id="maskiner">
     <!-- Sidans innehåll -->
     <h2>Våra maskiner</h2>
+    <div id="machine-list" class="machine-list">
+      <article class="machine-card">
+        <h3>Volvo EC220 E</h3>
+        <p>Grävmaskin</p>
+        <p id="machine-status" class="available">Tillgänglig</p>
+        <button type="button" id="status-button">Byt status</button>
+      </article>
+    </div>
   </main>
 
   <footer id="kontakt">
     <!-- Kontaktuppgifter -->
     <h2>Kontakt</h2>
+    <a href="mailto:kontakt@example.com">kontakt@example.com</a>
   </footer>
   <script src="js/app.js"></script>
 </body>
