@@ -1,26 +1,23 @@
 # Öppna veckans version
 
-## Vecka 1–3
+## Vecka 1–3 och steg v4-01
 
-Öppna `index.html` i webbläsaren eller använd Live Server. Dessa veckor använder vanliga script. Från vecka 2 finns en statusknapp; lokala statusändringar försvinner när sidan laddas om.
+Öppna `index.html` i webbläsaren eller använd Live Server. Dessa steg använder vanliga script och lokal data. Lokala statusändringar gäller tills sidan laddas om.
 
-HTML, CSS och JavaScript byggs gradvis tillsammans. I vecka 1 skapas och kopplas `index.html`, `css/style.css` och `js/app.js`. `<head>` innehåller sidinformation, medan header, main och footer förbereds som synliga områden och sedan får rubriker och lite CSS. JavaScript-filen innehåller först en kommentar.
+I `v1-01` skapas och kopplas HTML-, CSS- och JavaScript-filerna. Head innehåller sidinformation; header, main och footer är de synliga områden som fylls gradvis. I `v1-02` kommer verkligt textinnehåll, grundstil och det första statusklicket. Bilder och navigation tillkommer i vecka 2, layout och DOM i vecka 3 och sökning och statusfilter i `v4-01`.
 
-I vecka 2 fylls områdena med beskrivning och navigation, kontakt och ett bildkort. JavaScript får sin första funktion i `v2-02`. Vecka 3 lägger till tre kort, räknare och responsivt rutnät och flyttar därefter maskinerna till en array som skapar kort med DOM.
+## Steg v4-02
 
-## Vecka 4
-
-Steg `v4-01` lägger till synligt sökfält och statusfilter. Det använder ett vanligt script och kan fortfarande öppnas direkt i webbläsaren.
-
-Från steg `v4-02` öppnar du projektet med Live Server. JavaScript använder nu moduler och `fetch` för att läsa `assets/data/machines.json`, så sidan behöver visas via HTTP. Den visuella listan och filtren behålls när datakällan byts.
+Öppna projektet med Live Server. JavaScript använder nu moduler och behöver visas via HTTP. Datan är fortfarande hårdkodad och listan fungerar som tidigare.
 
 ## Vecka 5–9
 
-1. Kör `npm start` i projektmappen med Node.js 22 eller senare.
-2. Öppna http://localhost:3000 i webbläsaren.
+1. Kör `npm start` med Node.js 22 eller senare.
+2. Öppna http://localhost:3000 för sidan.
+3. Öppna http://localhost:3000/api/machines för att läsa JSON.
 
-Servern är utbildarens färdiga verktyg och visar både sidan och API:t. Inga npm-paket behöver installeras för att starta den. Eleverna behöver inte bygga backend eller installera något frontendramverk.
+I `v5-01` undersöker vi API-svaret i webbläsaren medan frontend använder lokal data. I `v5-02` hämtar frontend listan med fetch/GET. Nya maskiner sparas från vecka 6 och redigering från vecka 7. Statusknappen blir ett PATCH-anrop i `v8-01`; DELETE tillkommer i `v8-02`.
+
+Servern är utbildarens färdiga verktyg och visar både sidan och API:t. Inga npm-paket behöver installeras för att starta den. Eleverna bygger ingen backend och behöver inget frontendramverk.
 
 Använder du Live Server i VS Code behöver övningsservern fortfarande köras. Projektets inställning skickar `/api` vidare till port 3000. Starta om Live Server efter byte till `v5`.
-
-JSON-filen från `v4-02` tas bort i vecka 5. Frontend hämtar nu maskiner från API:t. Status sparas från vecka 5, nya maskiner från vecka 6 och redigering och borttagning från vecka 7.

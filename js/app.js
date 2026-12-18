@@ -140,7 +140,10 @@ function renderMachines() {
 
 search.addEventListener('input', renderMachines);
 statusFilter.addEventListener('change', renderMachines);
-cancelButton.addEventListener('click', resetForm);
+cancelButton.addEventListener('click', () => {
+  resetForm();
+  nameInput.focus();
+});
 
 form.addEventListener('submit', async event => {
   event.preventDefault();
