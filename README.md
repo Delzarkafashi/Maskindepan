@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Gör samma maskinformulär redigerbart med PUT** – Visa vald maskin i samma formulär, spara med PUT eller avbryt. Behåll maskinens aktuella status.
 2. **Bekräfta och radera en maskin genom DELETE** – Bekräfta borttagning och uppdatera listan först när DELETE lyckas. Återställ eventuell redigering av maskinen.
 
-Aktuellt kodsteg: **v7-01**.
+Aktuellt kodsteg: **v7-02**.
 
 ## Veckoplanering
 
