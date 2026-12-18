@@ -1,13 +1,22 @@
 import { statusLabels } from './machines.js';
-import { getMachines } from './api.js';
+import { getMachines, changeMachineStatus } from './api.js';
 
 let machines = [];
+let busy = false;
+let loaded = false;
 const message = document.querySelector('#message');
 
 const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
 const search = document.querySelector('#search');
 const statusFilter = document.querySelector('#status-filter');
+
+function setBusy(value) {
+  busy = value;
+  for (const control of document.querySelectorAll('button')) {
+    control.disabled = busy || !loaded;
+  }
+}
 
 function nextStatus(status) {
   if (status === 'available') return 'rented';
@@ -48,9 +57,21 @@ function renderMachines() {
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = 'Byt status';
-    button.addEventListener('click', () => {
-      machine.status = nextStatus(machine.status);
-      renderMachines();
+    button.disabled = busy || !loaded;
+    button.addEventListener('click', async () => {
+      if (busy) return;
+      setBusy(true);
+      message.textContent = 'Sparar status...';
+      try {
+        const updated = await changeMachineStatus(machine.id, nextStatus(machine.status));
+        machines = machines.map(item => item.id === machine.id ? updated : item);
+        renderMachines();
+        message.textContent = 'Status sparad.';
+      } catch (error) {
+        message.textContent = error.message;
+      } finally {
+        setBusy(false);
+      }
     });
 
     card.append(heading, image, type, status, button);
@@ -70,12 +91,16 @@ search.addEventListener('input', renderMachines);
 statusFilter.addEventListener('change', renderMachines);
 
 async function start() {
+  setBusy(true);
   try {
     machines = await getMachines();
+    loaded = true;
     renderMachines();
     message.textContent = '';
   } catch (error) {
     message.textContent = 'Kunde inte hämta maskiner. ' + error.message + ' Ladda om sidan för att försöka igen.';
+  } finally {
+    setBusy(false);
   }
 }
 

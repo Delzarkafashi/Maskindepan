@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Byt JSON-filen mot GET från övningsservern** – Starta utbildarens färdiga API och hämta listan med GET /api/machines. Status ändras ännu lokalt.
 2. **Låt statusknapparna spara ändringar med PATCH** – Spara status via samma API och uppdatera listan när anropet lyckas. Visa återkoppling och vänta på svar.
 
-Aktuellt kodsteg: **v5-01**.
+Aktuellt kodsteg: **v5-02**.
 
 ## Veckoplanering
 
