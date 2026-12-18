@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Anpassa maskinlistan till mobil och dator** – Behåll samma kort och ändra antal kolumner med Grid och media queries.
 2. **Koppla sökfält och statusval till listan** – Lägg till inmatningsfält i HTML, enkel CSS och händelser som filtrerar den lokala listan.
 
-Aktuellt kodsteg: **v3-01**.
+Aktuellt kodsteg: **v3-02**.
 
 ## Veckoplanering
 

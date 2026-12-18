@@ -70,3 +70,15 @@ button {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input, select {
+  font: inherit;
+  padding: 8px;
+  max-width: 100%;
+  box-sizing: border-box;
+}

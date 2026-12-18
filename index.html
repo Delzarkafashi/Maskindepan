@@ -18,6 +18,17 @@
 
   <main id="maskiner">
     <h2>Våra maskiner</h2>
+    <label for="search">Sök efter namn</label>
+    <input type="search" id="search">
+
+    <label for="status-filter">Status</label>
+    <select id="status-filter">
+      <option value="all">Alla statusar</option>
+      <option value="available">Tillgänglig</option>
+      <option value="rented">Uthyrd</option>
+      <option value="service">På service</option>
+    </select>
+
     <p>Tillgängliga i listan: <span id="available-count">0</span></p>
     <div id="machine-list" class="machine-list"></div>
   </main>

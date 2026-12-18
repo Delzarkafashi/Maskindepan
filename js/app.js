@@ -30,6 +30,8 @@ const statusLabels = {
 
 const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
+const search = document.querySelector('#search');
+const statusFilter = document.querySelector('#status-filter');
 
 function nextStatus(status) {
   if (status === 'available') return 'rented';
@@ -40,8 +42,15 @@ function nextStatus(status) {
 function renderMachines() {
   list.replaceChildren();
   let count = 0;
+  const searchText = search.value.toLowerCase();
+  const selectedStatus = statusFilter.value;
+  const filteredMachines = machines.filter((machine) => {
+    const matchesName = machine.name.toLowerCase().includes(searchText);
+    const matchesStatus = selectedStatus === 'all' || machine.status === selectedStatus;
+    return matchesName && matchesStatus;
+  });
 
-  for (const machine of machines) {
+  for (const machine of filteredMachines) {
     const card = document.createElement('article');
     card.className = 'machine-card';
 
@@ -76,6 +85,12 @@ function renderMachines() {
     }
   }
   countElement.textContent = count;
+  if (filteredMachines.length === 0) {
+    list.textContent = 'Inga maskiner matchar din sökning.';
+  }
 }
+
+search.addEventListener('input', renderMachines);
+statusFilter.addEventListener('change', renderMachines);
 
 renderMachines();
