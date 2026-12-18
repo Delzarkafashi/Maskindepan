@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Kontrollera maskinnamn före sparning** – Ta bort omgivande blanksteg och använd webbläsarens formulärvalidering.
 2. **Skydda formuläret medan API-anrop pågår** – Spärra fälten under sparning och kontrollera att dubbelklick eller laddfel inte ger fler ändringar.
 
-Aktuellt kodsteg: **v8-01**.
+Aktuellt kodsteg: **v8-02**.
 
 ## Veckoplanering
 
