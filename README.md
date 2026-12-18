@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` skapas stommen och områdenas rubriker. I `v1-02` fylls header med beskrivning, main med en textmaskin och footer med e-post. Sedan lägger vi till bild och navigation i vecka 2 och utvecklar sidan lite i taget.
 
-## Den här grenen: v2 – Bildkort och tre maskiner
+## Den här grenen: v3 – Responsivt rutnät och lokal data
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. JavaScript använder vanliga script. Lokala statusändringar gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
-1. **Utforma bildkort och navigationslänkar** – Lägg till maskinbild, kortstil och navigation till den befintliga textsidan. Behåll statusknappen och kontakten.
-2. **Utöka de staplade korten och räkna deras status** – Utöka HTML till tre kort i en kolumn. Koppla deras knappar med en loop och visa hur många maskiner som är tillgängliga.
+1. **Anpassa kortens rutnät och navigation till skärmstorleken** – Anpassa de befintliga kortens kolumner med Grid och media queries och förbättra navigationens layout.
+2. **Bygg de befintliga korten från JavaScript-objekt** – Samla samma tre maskiner som hårdkodade objekt i en array och skapa kort med DOM. Behåll utseendet, räknaren och knapparna.
 
-Aktuellt kodsteg: **v2-02**.
+Aktuellt kodsteg: **v3-01**.
 
 ## Veckoplanering
 
