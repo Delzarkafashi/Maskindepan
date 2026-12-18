@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Sidans visuella uppbyggnad fördelas över de första fyra veckorna. Vi behåller samma exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v7 – Redigera och ta bort
+## Den här grenen: v8 – Validering och felhantering
 
 Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`.
 
 Två små steg denna vecka:
 
-1. **Fyll formuläret för redigering och skicka PUT** – Visa vald maskin i samma formulär, spara med PUT eller avbryt. Behåll maskinens aktuella status.
-2. **Ta bort vald maskin med bekräftelse och DELETE** – Bekräfta borttagning och uppdatera listan först när DELETE lyckas. Återställ eventuell redigering av maskinen.
+1. **Avvisa tomma maskinnamn innan API-anropet** – Ta bort omgivande blanksteg och använd webbläsarens formulärvalidering innan något sparas.
+2. **Lås formulärfälten tills API-anropet är klart** – Spärra även formulärfälten under väntan. Prova dubbelklick, laddfel och att inmatning behålls vid sparfel.
 
-Aktuellt kodsteg: **v7-02**.
+Aktuellt kodsteg: **v8-01**.
 
 ## Veckoplanering
 
