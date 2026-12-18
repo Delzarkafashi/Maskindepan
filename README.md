@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` skapas stommen och områdenas rubriker. I `v1-02` fylls header med beskrivning, main med en textmaskin och footer med e-post. Sedan lägger vi till bild och navigation i vecka 2 och utvecklar sidan lite i taget.
 
-## Den här grenen: v6 – Lägga till med formulär
+## Den här grenen: v7 – Redigera med samma formulär
 
 Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`. POST sparar nya maskiner från vecka 6 och PUT sparar redigering från vecka 7. Statusknappen ändrar fortfarande den lokala listan; PATCH kommer i vecka 8.
 
 Två små steg denna vecka:
 
-1. **Koppla maskinformuläret till POST med grundskydd** – Bygg formuläret för namn och typ och skapa en maskin via POST. Skydda mot sparning före laddning och medan ett anrop pågår.
-2. **Validera inmatning och återkoppla säkert vid sparning** – Trimma och validera namn, visa väntan och API-fel och återställ formulär och filter först efter lyckat sparande.
+1. **Spara redigerade maskinuppgifter med PUT** – Fyll det befintliga formuläret med vald maskin och spara ändringar med PUT. Bygg vidare direkt på POST-formulärets kod.
+2. **Återställ redigering och fokus med en avbrytknapp** – Lägg till Avbryt och återställ redigeringsläge, fält, rubrik, knapptext och fokus så formuläret kan användas för nästa maskin.
 
-Aktuellt kodsteg: **v6-02**.
+Aktuellt kodsteg: **v7-01**.
 
 ## Veckoplanering
 

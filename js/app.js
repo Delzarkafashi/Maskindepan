@@ -1,13 +1,16 @@
 import { statusLabels } from './machines.js';
-import { getMachines, createMachine } from './api.js';
+import { getMachines, createMachine, updateMachine } from './api.js';
 
 let machines = [];
+let editingId = null;
 let busy = false;
 let loaded = false;
 const message = document.querySelector('#message');
 const form = document.querySelector('#machine-form');
 const nameInput = document.querySelector('#machine-name');
 const typeInput = document.querySelector('#machine-type');
+const formTitle = document.querySelector('#form-title');
+const saveButton = document.querySelector('#save-machine');
 
 const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
@@ -19,6 +22,13 @@ function setBusy(value) {
   for (const control of document.querySelectorAll('button, #machine-name, #machine-type')) {
     control.disabled = busy || !loaded;
   }
+}
+
+function resetForm() {
+  editingId = null;
+  form.reset();
+  formTitle.textContent = 'Lägg till maskin';
+  saveButton.textContent = 'Lägg till maskin';
 }
 
 function nextStatus(status) {
@@ -57,6 +67,20 @@ function renderMachines() {
     status.textContent = statusLabels[machine.status];
     status.className = machine.status;
 
+    const editButton = document.createElement('button');
+    editButton.type = 'button';
+    editButton.textContent = 'Redigera';
+    editButton.disabled = busy || !loaded;
+    editButton.addEventListener('click', () => {
+      if (busy) return;
+      editingId = machine.id;
+      nameInput.value = machine.name;
+      typeInput.value = machine.type;
+      formTitle.textContent = 'Redigera maskin';
+      saveButton.textContent = 'Spara ändringar';
+      nameInput.focus();
+    });
+
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = 'Byt status';
@@ -67,7 +91,7 @@ function renderMachines() {
       renderMachines();
     });
 
-    card.append(heading, image, type, status, button);
+    card.append(heading, image, type, status, editButton, button);
     list.append(card);
 
     if (machine.status === 'available') {
@@ -88,17 +112,23 @@ form.addEventListener('submit', async event => {
   if (busy || !loaded) return;
   nameInput.value = nameInput.value.trim();
   if (!form.reportValidity()) return;
+  const original = machines.find(machine => machine.id === editingId);
   const values = {
     name: nameInput.value,
     type: typeInput.value,
-    status: 'available',
+    status: original ? original.status : 'available',
   };
   setBusy(true);
   message.textContent = 'Sparar maskinen...';
   try {
-    const created = await createMachine(values);
-    machines.push(created);
-    form.reset();
+    if (editingId) {
+      const updated = await updateMachine(editingId, values);
+      machines = machines.map(machine => machine.id === editingId ? updated : machine);
+    } else {
+      const created = await createMachine(values);
+      machines.push(created);
+    }
+    resetForm();
     search.value = '';
     statusFilter.value = 'all';
     renderMachines();
