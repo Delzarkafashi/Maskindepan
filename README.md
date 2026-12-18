@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Utforma bildkort och navigationslänkar** – Lägg till maskinbild, kortstil och navigation till den befintliga textsidan. Behåll statusknappen och kontakten.
 2. **Utöka de staplade korten och räkna deras status** – Utöka HTML till tre kort i en kolumn. Koppla deras knappar med en loop och visa hur många maskiner som är tillgängliga.
 
-Aktuellt kodsteg: **v2-01**.
+Aktuellt kodsteg: **v2-02**.
 
 ## Veckoplanering
 
