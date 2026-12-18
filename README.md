@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Vi behåller samma tre exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v3 – Responsivitet och sökning
+## Den här grenen: v4 – Från hårdkodad data till JSON
 
-Öppna `index.html` direkt i webbläsaren eller med Live Server. Ändringar av status gäller tills sidan laddas om.
+Öppna projektet med Live Server. JavaScript använder moduler. I steg 2 hämtas den statiska filen `assets/data/machines.json` med fetch. Statusändringar gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
-1. **Anpassa maskinlistan till mobil och dator** – Behåll samma kort och ändra antal kolumner med Grid och media queries.
-2. **Koppla sökfält och statusval till listan** – Lägg till inmatningsfält i HTML, enkel CSS och händelser som filtrerar den lokala listan.
+1. **Dela upp den lokala datan med JavaScript-moduler** – Flytta data och gemensamma värden till machines.js. Sidan fungerar likadant.
+2. **Läs mockad JSON med fetch och visa laddfel** – Flytta de tre maskinerna till en JSON-fil. Hämta dem och visa ett begripligt meddelande vid fel.
 
-Aktuellt kodsteg: **v3-02**.
+Aktuellt kodsteg: **v4-01**.
 
 ## Veckoplanering
 

@@ -1,32 +1,4 @@
-const machines = [
-  {
-    id: 'm1',
-    name: 'Volvo EC220 E',
-    type: 'Grävmaskin',
-    status: 'available',
-    image: 'assets/images/excavator.svg',
-  },
-  {
-    id: 'm2',
-    name: 'Volvo L120H',
-    type: 'Hjullastare',
-    status: 'rented',
-    image: 'assets/images/loader.svg',
-  },
-  {
-    id: 'm3',
-    name: 'Volvo A30G',
-    type: 'Dumper',
-    status: 'service',
-    image: 'assets/images/dumper.svg',
-  },
-];
-
-const statusLabels = {
-  available: 'Tillgänglig',
-  rented: 'Uthyrd',
-  service: 'På service',
-};
+import { machines, statusLabels } from './machines.js';
 
 const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
