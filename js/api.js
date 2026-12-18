@@ -20,3 +20,11 @@ export async function changeMachineStatus(id, status) {
     body: JSON.stringify({ status }),
   });
 }
+
+export async function createMachine(machine) {
+  return request(API_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(machine),
+  });
+}

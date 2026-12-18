@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Sidans visuella uppbyggnad fördelas över de första fyra veckorna. Vi behåller samma exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v5 – Mock-API och status
+## Den här grenen: v6 – Lägga till med formulär
 
-Kör `npm start` och öppna http://localhost:3000. I steg 1 hämtas maskiner med GET och status ändras fortfarande lokalt. I steg 2 sparas status med PATCH i `mock-api/.local-db.json`. Servern är utbildarens färdiga verktyg.
+Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`.
 
 Två små steg denna vecka:
 
-1. **Byt JSON-filen mot GET från övningsservern** – Starta utbildarens färdiga API och hämta listan med GET /api/machines. Status ändras ännu lokalt.
-2. **Låt statusknapparna spara ändringar med PATCH** – Spara status via samma API och uppdatera listan när anropet lyckas. Visa återkoppling och vänta på svar.
+1. **Spara formulärets nya maskin med POST** – Bygg ett enkelt formulär för namn och typ och lägg till en maskin via API:t.
+2. **Bekräfta sparning och låt misslyckad inmatning vara kvar** – Visa sparresultat. Töm formuläret och filtren först när maskinen är sparad; behåll inmatningen vid fel.
 
-Aktuellt kodsteg: **v5-02**.
+Aktuellt kodsteg: **v6-01**.
 
 ## Veckoplanering
 
