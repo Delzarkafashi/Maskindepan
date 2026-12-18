@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Sidans visuella uppbyggnad fördelas över de första fyra veckorna. Vi behåller samma exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v2 – Bilder och tre staplade kort
+## Den här grenen: v3 – Navigation, rutnät och lokal data
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. JavaScript använder vanliga script. Lokala statusändringar gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
-1. **Ge den första maskinen en bild och kortstil** – Lägg till bild, kontaktlänk och enkel kortstil. Behåll den befintliga statusknappen.
-2. **Visa tre kort i en kolumn och räkna tillgängliga** – Utöka HTML till tre staplade maskinkort. Räkna tillgängliga maskiner och uppdatera räknaren vid statusbyte.
+1. **Lägg navigation och responsivt rutnät till sidan** – Bygg navigation och anpassa de befintliga kortens kolumner till mobil, surfplatta och dator.
+2. **Låt en lokal array skapa samma maskinkort** – Samla samma tre maskiner som hårdkodade objekt och skapa kort med DOM. Behåll räknaren och statusknapparna.
 
-Aktuellt kodsteg: **v2-02**.
+Aktuellt kodsteg: **v3-01**.
 
 ## Veckoplanering
 
