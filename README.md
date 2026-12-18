@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Lägg navigation och responsivt rutnät till sidan** – Bygg navigation och anpassa de befintliga kortens kolumner till mobil, surfplatta och dator.
 2. **Låt en lokal array skapa samma maskinkort** – Samla samma tre maskiner som hårdkodade objekt och skapa kort med DOM. Behåll räknaren och statusknapparna.
 
-Aktuellt kodsteg: **v3-01**.
+Aktuellt kodsteg: **v3-02**.
 
 ## Veckoplanering
 
