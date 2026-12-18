@@ -1,32 +1,8 @@
-const machines = [
-  {
-    id: 'm1',
-    name: 'Volvo EC220 E',
-    type: 'Grävmaskin',
-    status: 'available',
-    image: 'assets/images/excavator.svg',
-  },
-  {
-    id: 'm2',
-    name: 'Volvo L120H',
-    type: 'Hjullastare',
-    status: 'rented',
-    image: 'assets/images/loader.svg',
-  },
-  {
-    id: 'm3',
-    name: 'Volvo A30G',
-    type: 'Dumper',
-    status: 'service',
-    image: 'assets/images/dumper.svg',
-  },
-];
+import { statusLabels } from './machines.js';
+import { getMachines } from './api.js';
 
-const statusLabels = {
-  available: 'Tillgänglig',
-  rented: 'Uthyrd',
-  service: 'På service',
-};
+let machines = [];
+const message = document.querySelector('#message');
 
 const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
@@ -93,4 +69,14 @@ function renderMachines() {
 search.addEventListener('input', renderMachines);
 statusFilter.addEventListener('change', renderMachines);
 
-renderMachines();
+async function start() {
+  try {
+    machines = await getMachines();
+    renderMachines();
+    message.textContent = '';
+  } catch (error) {
+    message.textContent = 'Kunde inte hämta maskiner. ' + error.message + ' Ladda om sidan för att försöka igen.';
+  }
+}
+
+start();

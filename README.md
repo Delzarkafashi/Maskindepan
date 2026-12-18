@@ -4,14 +4,14 @@ En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScrip
 
 ## Den här grenen: v4 – Sökfält, statusfilter och JSON
 
-Öppna `index.html` direkt i webbläsaren eller med Live Server. JavaScript använder vanliga script. Lokala statusändringar gäller tills sidan laddas om.
+Öppna projektet med Live Server. Först i detta steg används moduler och fetch av `assets/data/machines.json`. Listan, sökfältet och statusfiltret behålls. Statusändringar gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
 1. **Gör maskinlistan sökbar med fält och statusfilter** – Lägg till synligt sökfält och statusval, enkel CSS och händelser som filtrerar den lokala listan.
 2. **Flytta listan till JSON och hämta den med moduler** – Dela upp JavaScript och hämta samma tre maskiner från assets/data/machines.json. Visa ett begripligt laddfel.
 
-Aktuellt kodsteg: **v4-01**.
+Aktuellt kodsteg: **v4-02**.
 
 ## Veckoplanering
 
