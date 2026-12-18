@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Utforska GET och JSON på den färdiga API-servern** – Starta utbildarens färdiga server och öppna /api/machines i webbläsaren. Läs JSON-svaret och HTTP-status; frontend använder ännu den lokala datan.
 2. **Låt frontend läsa API-listan med fetch** – Koppla GET till listan med fetch, async/await och startfunktion. Visa ett begripligt laddfel med try/catch.
 
-Aktuellt kodsteg: **v5-01**.
+Aktuellt kodsteg: **v5-02**.
 
 ## Veckoplanering
 
