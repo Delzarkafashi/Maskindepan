@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Låt ett namnformulär skapa maskiner med POST** – Bygg ett enkelt formulär för namn och typ och lägg till en maskin via API:t.
 2. **Behåll formulärvärden när ett sparförsök misslyckas** – Visa sparresultat. Töm formuläret och filtren först när maskinen är sparad; behåll inmatningen vid fel.
 
-Aktuellt kodsteg: **v6-01**.
+Aktuellt kodsteg: **v6-02**.
 
 ## Veckoplanering
 
