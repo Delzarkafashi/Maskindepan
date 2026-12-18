@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Spara redigerade maskinuppgifter med PUT** – Fyll det befintliga formuläret med vald maskin och spara ändringar med PUT. Bygg vidare direkt på POST-formulärets kod.
 2. **Återställ redigering och fokus med en avbrytknapp** – Lägg till Avbryt och återställ redigeringsläge, fält, rubrik, knapptext och fokus så formuläret kan användas för nästa maskin.
 
-Aktuellt kodsteg: **v7-01**.
+Aktuellt kodsteg: **v7-02**.
 
 ## Veckoplanering
 

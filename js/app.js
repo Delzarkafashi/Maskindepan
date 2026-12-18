@@ -11,6 +11,7 @@ const nameInput = document.querySelector('#machine-name');
 const typeInput = document.querySelector('#machine-type');
 const formTitle = document.querySelector('#form-title');
 const saveButton = document.querySelector('#save-machine');
+const cancelButton = document.querySelector('#cancel-edit');
 
 const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
@@ -29,6 +30,7 @@ function resetForm() {
   form.reset();
   formTitle.textContent = 'Lägg till maskin';
   saveButton.textContent = 'Lägg till maskin';
+  cancelButton.hidden = true;
 }
 
 function nextStatus(status) {
@@ -78,6 +80,7 @@ function renderMachines() {
       typeInput.value = machine.type;
       formTitle.textContent = 'Redigera maskin';
       saveButton.textContent = 'Spara ändringar';
+      cancelButton.hidden = false;
       nameInput.focus();
     });
 
@@ -106,6 +109,10 @@ function renderMachines() {
 
 search.addEventListener('input', renderMachines);
 statusFilter.addEventListener('change', renderMachines);
+cancelButton.addEventListener('click', () => {
+  resetForm();
+  nameInput.focus();
+});
 
 form.addEventListener('submit', async event => {
   event.preventDefault();
