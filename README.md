@@ -21,14 +21,14 @@ I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>`
 
 ## Den här grenen: v4 – Sökning, filtrering och moduler
 
-Öppna `index.html` direkt i webbläsaren eller med Live Server. JavaScript använder vanliga script. Lokala statusändringar gäller tills sidan laddas om.
+Öppna projektet med Live Server. Först i detta steg används JavaScript-moduler; datan är fortfarande hårdkodad. Listan, sökfältet och statusfiltret behålls. Statusändringar gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
 1. **Filtrera maskiner med sökning och statusval** – Lägg till synligt sökfält och statusval, enkel CSS och händelser som filtrerar den lokala listan.
 2. **Dela lokal maskindata och rendering mellan moduler** – Flytta den hårdkodade datan och gemensamma värden till en modul. Behåll samma funktion och öppna sidan med Live Server.
 
-Aktuellt kodsteg: **v4-01**.
+Aktuellt kodsteg: **v4-02**.
 
 ## Veckoplanering
 
