@@ -20,7 +20,7 @@ const statusFilter = document.querySelector('#status-filter');
 
 function setBusy(value) {
   busy = value;
-  for (const control of document.querySelectorAll('button')) {
+  for (const control of document.querySelectorAll('button, #machine-name, #machine-type')) {
     control.disabled = busy || !loaded;
   }
 }

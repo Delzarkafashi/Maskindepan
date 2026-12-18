@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Avvisa tomma maskinnamn innan API-anropet** – Ta bort omgivande blanksteg och använd webbläsarens formulärvalidering innan något sparas.
 2. **Lås formulärfälten tills API-anropet är klart** – Spärra även formulärfälten under väntan. Prova dubbelklick, laddfel och att inmatning behålls vid sparfel.
 
-Aktuellt kodsteg: **v8-01**.
+Aktuellt kodsteg: **v8-02**.
 
 ## Veckoplanering
 
