@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Kontrollera hämtade maskiner och använd godkända bilder** – Validera API-listan före visning och välj bilder från den egna listan. Visa inmatad och extern text med textContent.
 2. **Gå igenom testflöden och bedöm en AI-förbättring** – Prova hela sidan och granska ett litet AI-förslag. Utbildaren kör tester för API, veckogrenar och webbläsare.
 
-Aktuellt kodsteg: **v9-01**.
+Aktuellt kodsteg: **v9-02**.
 
 ## Veckoplanering
 
