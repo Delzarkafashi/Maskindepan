@@ -4,3 +4,13 @@ body {
   margin: 0 auto;
   padding: 20px;
 }
+
+header, main, footer {
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid #ddd;
+}
+
+main {
+  min-height: 160px;
+}

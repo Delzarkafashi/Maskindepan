@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Skapa filerna och en tom semantisk sidstomme** – Skapa index.html, css/style.css och js/app.js. Koppla filerna, lägg sidinformation i head och förbered tomma header, main och footer.
 2. **Märk ut header main och footer med rubriker** – Lägg rubriker i de tre områdena och visa deras avstånd och kanter med lite CSS. JavaScript-filen är fortfarande förberedd med en kommentar.
 
-Aktuellt kodsteg: **v1-01**.
+Aktuellt kodsteg: **v1-02**.
 
 ## Veckoplanering
 
