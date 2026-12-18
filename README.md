@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Validera maskinlistan och välj lokala bilder** – Kontrollera API-data före visning. Visa text med textContent och välj bilder ur en egen lista.
 2. **Prova hela kursflödet och granska ett AI-förslag** – Använd den korta testlistan och bedöm en liten AI-förbättring. Utbildaren kör de automatiska kontrollerna.
 
-Aktuellt kodsteg: **v9-01**.
+Aktuellt kodsteg: **v9-02**.
 
 ## Veckoplanering
 
