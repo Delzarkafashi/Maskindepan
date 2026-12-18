@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Fyll formuläret för redigering och skicka PUT** – Visa vald maskin i samma formulär, spara med PUT eller avbryt. Behåll maskinens aktuella status.
 2. **Ta bort vald maskin med bekräftelse och DELETE** – Bekräfta borttagning och uppdatera listan först när DELETE lyckas. Återställ eventuell redigering av maskinen.
 
-Aktuellt kodsteg: **v7-01**.
+Aktuellt kodsteg: **v7-02**.
 
 ## Veckoplanering
 
