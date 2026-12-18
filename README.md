@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` skapas stommen och områdenas rubriker. I `v1-02` fylls header med beskrivning, main med en textmaskin och footer med e-post. Sedan lägger vi till bild och navigation i vecka 2 och utvecklar sidan lite i taget.
 
-## Den här grenen: v7 – Redigera med samma formulär
+## Den här grenen: v8 – Spara status och ta bort
 
-Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`. POST sparar nya maskiner från vecka 6 och PUT sparar redigering från vecka 7. Statusknappen ändrar fortfarande den lokala listan; PATCH kommer i vecka 8.
+Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`.
 
 Två små steg denna vecka:
 
-1. **Spara redigerade maskinuppgifter med PUT** – Fyll det befintliga formuläret med vald maskin och spara ändringar med PUT. Bygg vidare direkt på POST-formulärets kod.
-2. **Återställ redigering och fokus med en avbrytknapp** – Lägg till Avbryt och återställ redigeringsläge, fält, rubrik, knapptext och fokus så formuläret kan användas för nästa maskin.
+1. **Ersätt lokala statusbyten med PATCH till API** – Låt den befintliga statusknappen skicka PATCH. Uppdatera listan när svaret kommer och behåll tidigare data vid fel.
+2. **Radera maskiner via DELETE efter bekräftelse** – Bekräfta borttagning och skicka DELETE. Hantera ett tomt 204-svar och uppdatera lista, räknare och eventuell redigering efter lyckat anrop.
 
-Aktuellt kodsteg: **v7-02**.
+Aktuellt kodsteg: **v8-01**.
 
 ## Veckoplanering
 
