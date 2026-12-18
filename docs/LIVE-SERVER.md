@@ -6,7 +6,7 @@
 
 ## Vecka 4
 
-Öppna projektet med Live Server. JavaScript använder nu moduler, så sidan behöver visas via HTTP. Från steg `v4-02` används också `fetch` för att läsa `assets/data/machines.json`.
+Öppna projektet med Live Server. JavaScript använder nu moduler och `fetch` för att läsa `assets/data/machines.json`, så sidan behöver visas via HTTP.
 
 ## Vecka 5–9
 

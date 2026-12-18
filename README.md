@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Vi behåller samma tre exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v4 – Från hårdkodad data till JSON
+## Den här grenen: v5 – Mock-API och status
 
-Öppna projektet med Live Server. JavaScript använder moduler. I steg 2 hämtas den statiska filen `assets/data/machines.json` med fetch. Statusändringar gäller tills sidan laddas om.
+Kör `npm start` och öppna http://localhost:3000. I steg 1 hämtas maskiner med GET; status ändras fortfarande lokalt. I steg 2 sparas status med PATCH.
 
 Två små steg denna vecka:
 
-1. **Dela upp den lokala datan med JavaScript-moduler** – Flytta data och gemensamma värden till machines.js. Sidan fungerar likadant.
-2. **Läs mockad JSON med fetch och visa laddfel** – Flytta de tre maskinerna till en JSON-fil. Hämta dem och visa ett begripligt meddelande vid fel.
+1. **Anslut listan till utbildarens mock-API** – Starta det färdiga API:t och byt datakälla till GET /api/machines. Korten behålls.
+2. **Spara maskinstatus med PATCH** – Byt status via API:t och vänta på svaret innan listan ändras.
 
-Aktuellt kodsteg: **v4-02**.
+Aktuellt kodsteg: **v5-01**.
 
 ## Veckoplanering
 
