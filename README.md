@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` skapas stommen och områdenas rubriker. I `v1-02` fylls header med beskrivning, main med en textmaskin och footer med e-post. Sedan lägger vi till bild och navigation i vecka 2 och utvecklar sidan lite i taget.
 
-## Den här grenen: v1 – Stomme, innehåll och ett första klick
+## Den här grenen: v2 – Bildkort och tre maskiner
 
-Öppna `index.html` direkt i webbläsaren eller med Live Server. CSS och JavaScript kopplas i första steget. I steg 2 fylls sidan med textinnehåll och ett första statusklick. Lokala statusändringar gäller tills sidan laddas om.
+Öppna `index.html` direkt i webbläsaren eller med Live Server. JavaScript använder vanliga script. Lokala statusändringar gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
-1. **Lägg grunden med filer head och tre sidområden** – Skapa och koppla index.html, css/style.css och js/app.js. Lägg sidinformation i head och rubriker i header, main och footer.
-2. **Fyll första textsidan och koppla ett statusklick** – Fyll header med en beskrivning, main med en textmaskin och footer med e-post. Lägg till grundstil och ett enkelt klick som växlar maskinens status.
+1. **Utforma bildkort och navigationslänkar** – Lägg till maskinbild, kortstil och navigation till den befintliga textsidan. Behåll statusknappen och kontakten.
+2. **Utöka de staplade korten och räkna deras status** – Utöka HTML till tre kort i en kolumn. Koppla deras knappar med en loop och visa hur många maskiner som är tillgängliga.
 
-Aktuellt kodsteg: **v1-02**.
+Aktuellt kodsteg: **v2-01**.
 
 ## Veckoplanering
 
