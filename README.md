@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Validera trimmade namn före POST och PUT** – Ta bort omgivande blanksteg och använd webbläsarens formulärvalidering innan något sparas.
 2. **Inaktivera formulärfält under väntande API-anrop** – Spärra även formulärfälten under väntan. Prova dubbelklick, laddfel och att inmatning behålls vid sparfel.
 
-Aktuellt kodsteg: **v8-01**.
+Aktuellt kodsteg: **v8-02**.
 
 ## Veckoplanering
 
