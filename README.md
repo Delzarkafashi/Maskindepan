@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` är områdena tomma. I `v1-02` får de rubriker och lite CSS. Därefter fylls de gradvis: beskrivning och navigation i header, ett maskinkort i main och kontakt i footer.
 
-## Den här grenen: v1 – Filer och sidans stomme
+## Den här grenen: v2 – Fyll sidans delar
 
-Öppna `index.html` direkt i webbläsaren eller med Live Server. CSS och JavaScript är kopplade från början. JavaScript-filen innehåller en förberedande kommentar; dess första funktion kommer i `v2-02`. Börja med sidans stomme och märk sedan ut de tre synliga områdena.
+Öppna `index.html` direkt i webbläsaren eller med Live Server. JavaScript använder vanliga script. Lokala statusändringar gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
-1. **Skapa filerna och en tom semantisk sidstomme** – Skapa index.html, css/style.css och js/app.js. Koppla filerna, lägg sidinformation i head och förbered tomma header, main och footer.
-2. **Märk ut header main och footer med rubriker** – Lägg rubriker i de tre områdena och visa deras avstånd och kanter med lite CSS. JavaScript-filen är fortfarande förberedd med en kommentar.
+1. **Fyll sidans områden med navigation kontakt och bildkort** – Fyll header med beskrivning och navigation, footer med kontakt och main med ett hårdkodat maskinkort med bild.
+2. **Ge det första maskinkortet en statusknapp** – Lägg till en knapp och JavaScript-filens första funktion: växla maskinens statustext och färg vid klick.
 
-Aktuellt kodsteg: **v1-02**.
+Aktuellt kodsteg: **v2-01**.
 
 ## Veckoplanering
 
