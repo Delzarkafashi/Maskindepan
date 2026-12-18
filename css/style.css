@@ -20,7 +20,13 @@ nav {
   gap: 20px;
 }
 
+.machine-list {
+  display: flex;
+  gap: 20px;
+}
+
 .machine-card {
+  flex: 1;
   background-color: white;
   padding: 16px;
   border: 1px solid #ccc;
@@ -44,4 +50,8 @@ button {
   font: inherit;
   padding: 8px;
   cursor: pointer;
+}
+
+.service {
+  color: #a12622;
 }
