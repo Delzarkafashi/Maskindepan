@@ -1,5 +1,5 @@
 import { statusLabels } from './machines.js';
-import { getMachines, changeMachineStatus, createMachine, updateMachine } from './api.js';
+import { getMachines, changeMachineStatus, createMachine, updateMachine, deleteMachine } from './api.js';
 
 let machines = [];
 let editingId = null;
@@ -104,7 +104,28 @@ function renderMachines() {
       }
     });
 
-    card.append(heading, image, type, status, editButton, button);
+    const deleteButton = document.createElement('button');
+    deleteButton.type = 'button';
+    deleteButton.textContent = 'Ta bort';
+    deleteButton.disabled = busy || !loaded;
+    deleteButton.addEventListener('click', async () => {
+      if (busy || !confirm('Ta bort ' + machine.name + '?')) return;
+      setBusy(true);
+      message.textContent = 'Tar bort maskinen...';
+      try {
+        await deleteMachine(machine.id);
+        machines = machines.filter(item => item.id !== machine.id);
+        if (editingId === machine.id) resetForm();
+        renderMachines();
+        message.textContent = 'Maskinen är borttagen.';
+      } catch (error) {
+        message.textContent = error.message;
+      } finally {
+        setBusy(false);
+      }
+    });
+
+    card.append(heading, image, type, status, editButton, button, deleteButton);
     list.append(card);
 
     if (machine.status === 'available') {

@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Ersätt lokala statusbyten med PATCH till API** – Låt den befintliga statusknappen skicka PATCH. Uppdatera listan när svaret kommer och behåll tidigare data vid fel.
 2. **Radera maskiner via DELETE efter bekräftelse** – Bekräfta borttagning och skicka DELETE. Hantera ett tomt 204-svar och uppdatera lista, räknare och eventuell redigering efter lyckat anrop.
 
-Aktuellt kodsteg: **v8-01**.
+Aktuellt kodsteg: **v8-02**.
 
 ## Veckoplanering
 
