@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Koppla maskinformuläret till POST med grundskydd** – Bygg formuläret för namn och typ och skapa en maskin via POST. Skydda mot sparning före laddning och medan ett anrop pågår.
 2. **Validera inmatning och återkoppla säkert vid sparning** – Trimma och validera namn, visa väntan och API-fel och återställ formulär och filter först efter lyckat sparande.
 
-Aktuellt kodsteg: **v6-01**.
+Aktuellt kodsteg: **v6-02**.
 
 ## Veckoplanering
 
