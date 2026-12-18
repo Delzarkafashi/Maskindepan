@@ -1,6 +1,6 @@
 # Vecka 9: kontrollera det vi har byggt
 
-De visuella delarna byggdes stegvis under vecka 1–4: text och status, bilder och kort, navigation och rutnät samt sökfält och filter. Nu provar vi samma sida med API-funktionerna som har tillkommit sedan vecka 5.
+De visuella delarna byggdes stegvis under vecka 1–4: filer och tom sidstomme, rubriker för header/main/footer, innehåll och ett bildkort, en statusknapp, tre kort med räknare och rutnät samt sökfält och filter. JavaScript-filen kopplades redan i vecka 1 och fick sin första funktion i `v2-02`. Nu provar vi samma sida med API-funktionerna som har tillkommit sedan vecka 5.
 
 ## Prova sidan
 

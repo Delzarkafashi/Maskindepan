@@ -2,9 +2,11 @@
 
 ## Vecka 1–3
 
-Öppna `index.html` i webbläsaren eller använd Live Server. Dessa veckor använder vanliga script och lokal data. Lokala statusändringar försvinner när sidan laddas om.
+Öppna `index.html` i webbläsaren eller använd Live Server. Dessa veckor använder vanliga script. Från vecka 2 finns en statusknapp; lokala statusändringar försvinner när sidan laddas om.
 
-HTML, CSS och JavaScript byggs gradvis tillsammans: text och status i vecka 1, bilder och staplade kort i vecka 2, navigation och responsivt rutnät i vecka 3. Vecka 3 flyttar också maskinerna till en array och skapar kort med DOM.
+HTML, CSS och JavaScript byggs gradvis tillsammans. I vecka 1 skapas och kopplas `index.html`, `css/style.css` och `js/app.js`. `<head>` innehåller sidinformation, medan header, main och footer förbereds som synliga områden och sedan får rubriker och lite CSS. JavaScript-filen innehåller först en kommentar.
+
+I vecka 2 fylls områdena med beskrivning och navigation, kontakt och ett bildkort. JavaScript får sin första funktion i `v2-02`. Vecka 3 lägger till tre kort, räknare och responsivt rutnät och flyttar därefter maskinerna till en array som skapar kort med DOM.
 
 ## Vecka 4
 

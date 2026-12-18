@@ -7,25 +7,17 @@ body {
   padding: 20px;
 }
 
-h1 {
-  color: #755000;
+header, main, footer {
+  margin-bottom: 20px;
+  padding: 16px;
+  border: 1px solid #ddd;
 }
 
-.available {
-  color: #246d31;
+main {
+  min-height: 160px;
 }
 
-.rented {
-  color: #795300;
-}
-
-button {
-  font: inherit;
-  padding: 8px;
-  cursor: pointer;
-}
-
-a {
+h1, a {
   color: #755000;
 }
 
@@ -43,8 +35,18 @@ img {
   height: auto;
 }
 
-footer {
-  margin-top: 30px;
+.available {
+  color: #246d31;
+}
+
+.rented {
+  color: #795300;
+}
+
+button {
+  font: inherit;
+  padding: 8px;
+  cursor: pointer;
 }
 
 .service {

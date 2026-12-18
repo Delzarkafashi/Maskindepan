@@ -4,8 +4,9 @@ Serverkoden är ett färdigt hjälpmedel. Eleverna arbetar med HTML, CSS och Jav
 
 ## Från lokal data till API
 
-- Vecka 1 börjar med en enkel textsida, grundläggande stil och en statusknapp.
-- Vecka 2 lägger till bilder och tre staplade kort i HTML, sedan en räknare. Vecka 3 bygger navigation och responsivt rutnät och flyttar maskinerna till en array som visas med DOM.
+- Vecka 1 skapar `index.html`, `css/style.css` och `js/app.js`. Sidinformation finns i head och en tom semantisk stomme förbereder header, main och footer. Områdena får sedan rubriker, små avstånd och kanter.
+- Vecka 2 fyller header med beskrivning och navigation, footer med kontakt och main med ett bildkort. JavaScript-filen är kopplad sedan vecka 1 och får sin första funktion, en statusknapp, i `v2-02`.
+- Vecka 3 utökar sidan till tre kort med räknare, statusloop och responsivt rutnät. Därefter flyttas maskinerna till en array som visas med DOM.
 - Vecka 4 lägger först till ett synligt sökfält och statusfilter. Steg `v4-01` använder fortfarande ett vanligt script och kan öppnas direkt.
 - I `v4-02` introduceras moduler och `fetch`. Live Server visar sidan och `assets/data/machines.json` innehåller samma exempeldata som tidigare. Filen är statisk; statusändringar gäller tills sidan laddas om.
 - Vecka 5 ersätts JSON-filen med GET från `/api/machines`. `assets/data/machines.json` tas bort. Servern har sina exempeldata i `mock-api/db.json`. PATCH sparar maskinens status.
@@ -13,7 +14,7 @@ Serverkoden är ett färdigt hjälpmedel. Eleverna arbetar med HTML, CSS och Jav
 - Vecka 7 använder PUT för redigering och DELETE för borttagning.
 - Vecka 8 fördjupar validering, vänteläge och felhantering. Vecka 9 kontrollerar extern data och att text visas säkert.
 
-HTML, CSS och JavaScript byggs gradvis tillsammans. Sidans visuella delar fördelas över de första fyra veckorna innan vi kopplar in det färdiga API:t. Inget frontendramverk behövs.
+HTML, CSS och JavaScript byggs gradvis tillsammans. Först förbereder vi sidans delar och fyller dem stegvis med innehåll och funktion. De första fyra veckorna leder från tom stomme till sökbar maskinlista innan vi kopplar in det färdiga API:t. Inget frontendramverk behövs.
 
 ## Starta från vecka 5
 

@@ -1,6 +1,23 @@
 # Maskindepån – Veckoplanering (9 veckor)
 
-En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Sidans visuella uppbyggnad fördelas över de första fyra veckorna. Vi behåller samma exempelmaskiner och bygger bara det som behövs för kursens moment.
+En liten webbplats för maskiner, byggd för nybörjare. Vi börjar med filer och en tom semantisk sidstomme och fyller sedan sidans delar gradvis. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Vi bygger bara det som behövs för kursens moment.
+
+## Börja med filerna och sidans delar
+
+```plaintext
+Maskindepan/
+├── index.html
+├── css/
+│   └── style.css
+└── js/
+    └── app.js
+```
+
+`index.html` innehåller sidans struktur, `css/style.css` dess utseende och `js/app.js` dess funktioner. Alla tre filer skapas och kopplas i första steget. JavaScript-filen innehåller först en förberedande kommentar och får sin första funktion, en statusknapp, i `v2-02`.
+
+`<head>` innehåller sidinformation, till exempel teckenkodning, sidtitel och kopplingen till CSS. Det är en annan del än sidans synliga `<header>`.
+
+I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` är områdena tomma. I `v1-02` får de rubriker och lite CSS. Därefter fylls de gradvis: beskrivning och navigation i header, ett maskinkort i main och kontakt i footer.
 
 ## Den här grenen: main – Det färdiga kursprojektet
 
@@ -8,20 +25,20 @@ Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt 
 
 Två små steg denna vecka:
 
-1. **Kontrollera hämtade maskiner och använd godkända bilder** – Validera API-listan före visning och välj bilder från den egna listan. Visa inmatad och extern text med textContent.
-2. **Gå igenom testflöden och bedöm en AI-förbättring** – Prova hela sidan och granska ett litet AI-förslag. Utbildaren kör tester för API, veckogrenar och webbläsare.
+1. **Granska API-listans fält före säker visning** – Validera API-listan före visning och välj bilder från den egna listan. Visa inmatad och extern text med textContent.
+2. **Verifiera kursens flöden och granska ett avgränsat AI-förslag** – Prova hela sidan och granska ett litet AI-förslag. Utbildaren kör tester för API, veckogrenar och webbläsare.
 
 Aktuellt kodsteg: **v9-02**.
 
 ## Veckoplanering
 
-HTML, CSS och JavaScript byggs gradvis tillsammans. Sidans synliga delar fördelas över de första fyra veckorna: text, bildkort, navigation och rutnät samt sökfält och filter. Vi behåller samma exempelmaskiner och lägger till lite i taget. Filerna är separata, men undervisningen följer funktionerna på sidan.
+Vi börjar med filerna och sidans stomme. Sedan fyller vi header, main och footer gradvis med innehåll, stil och funktion. HTML, CSS och JavaScript utvecklas tillsammans, med en liten förändring i taget. Filerna är separata, men undervisningen följer funktionerna på sidan.
 
 | Vecka | Fokus | Synligt resultat |
 | --- | --- | --- |
-| **1 – Text och en första statusknapp** | HTML-struktur, enkel CSS, variabler, villkor och en klickhändelse. | En enkel textsida får en knapp som ändrar den första maskinens status och färg. |
-| **2 – Bilder och tre staplade kort** | Bilder, länkar, boxmodellen, HTML-kort, loopar och en enkel räknare. | Den första maskinen får bild och kortstil. Sedan visas tre staplade kort och en räknare. |
-| **3 – Navigation, rutnät och lokal data** | Navigation, Flexbox, Grid, media queries, arrayer, objekt, funktioner och DOM. | Navigationen och ett responsivt rutnät kommer till. Samma kort skapas sedan från en lokal array. |
+| **1 – Filer och sidans stomme** | Filstruktur, head, header, main, footer och grundläggande CSS. | Först skapas filerna och en tom sidstomme. Sedan får de tre synliga områdena rubriker, avstånd och kanter. |
+| **2 – Fyll sidans delar** | Beskrivning, navigation, kontakt, bilder, kortstil, variabler, villkor och en klickhändelse. | Sidhuvudet får beskrivning och navigation, sidfoten kontakt och main ett bildkort. Sedan kopplas den första statusknappen. |
+| **3 – Tre maskiner och lokal data** | Loopar, räknare, Grid, media queries, arrayer, objekt, funktioner och DOM. | Ett responsivt rutnät visar tre maskiner med statusknappar och en räknare. Samma kort skapas sedan från en lokal array. |
 | **4 – Sökfält, statusfilter och JSON** | Inmatningsfält, filtrering, JavaScript-moduler, JSON, fetch, async/await och laddfel. | Synliga sökfält och statusfilter tillkommer. Därefter behålls sidan när datan flyttas till JSON. |
 | **5 – Mock-API och status** | REST, GET, PATCH, HTTP-statuskoder och väntan på svar. | Listan hämtas från det färdiga mock-API:t och statusbyten sparas mellan omladdningar. |
 | **6 – Lägga till med formulär** | Formulär, användarinmatning, POST och återkoppling. | Ett litet formulär lägger till maskiner. Sparresultat visas och inmatningen finns kvar vid fel. |
@@ -33,7 +50,9 @@ HTML, CSS och JavaScript byggs gradvis tillsammans. Sidans synliga delar fördel
 
 - Två små kodsteg per vecka. Varje steg har en egen commit och en kort förklaring i `kodstegen.json`.
 - Samma enkla HTML, CSS och Vanilla JavaScript som tidigare. Lägg bara till det som behövs för kursens moment.
-- Vecka 1 börjar med text och status. Bilder och kort kommer i vecka 2, navigation och rutnät i vecka 3 och sökfält och filter i vecka 4.
+- Vecka 1 skapar filerna och märker ut sidans tre områden. Vecka 2 fyller dem med navigation, kontakt, ett bildkort och den första statusknappen.
+- Vecka 3 utökar listan till tre maskiner med räknare och responsivt rutnät. Vecka 4 lägger till sökfält och statusfilter.
+- JavaScript-filen kopplas redan i vecka 1 och innehåller först en förberedande kommentar. Den får sin första funktion i `v2-02`.
 - Vecka 1–3 och `v4-01` använder vanliga script och hårdkodad data. Moduler och fetch av JSON kommer först i `v4-02`.
 - Vecka 5 kopplar in utbildarens färdiga mock-API. Servern och testverktygen tillhandahålls av utbildaren; eleverna bygger ingen backend eller databas.
 - Inget frontendramverk behövs. Vecka 9 ger endast en kort orientering om ramverk.
@@ -43,7 +62,7 @@ HTML, CSS och JavaScript byggs gradvis tillsammans. Sidans synliga delar fördel
 
 `v1`–`v9` visar respektive veckas slutläge. Varje vecka bygger på föregående vecka, och `main` visar slutprojektet. Stegens exakta commitämnen finns i `kodstegen.json`.
 
-Versionerna före fördelningen över fyra veckor finns kvar i historiken och under taggarna `backup/2026-12-18/fore-fyra-veckor/main` samt `backup/2026-12-18/fore-fyra-veckor/v1` till `backup/2026-12-18/fore-fyra-veckor/v9`. Alla arton nya steg har egna, unika commitämnen.
+Versionerna före upplägget med en tom sidstomme finns kvar i historiken och under taggarna `backup/2026-12-18/fore-stomme/main` samt `backup/2026-12-18/fore-stomme/v1` till `backup/2026-12-18/fore-stomme/v9`. Alla arton nya steg har egna, unika commitämnen.
 
 ## Koppling till Kodstegen i Lärverket
 
