@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Sidans visuella uppbyggnad fördelas över de första fyra veckorna. Vi behåller samma exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v3 – Navigation, rutnät och lokal data
+## Den här grenen: v4 – Sökfält, statusfilter och JSON
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. JavaScript använder vanliga script. Lokala statusändringar gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
-1. **Lägg navigation och responsivt rutnät till sidan** – Bygg navigation och anpassa de befintliga kortens kolumner till mobil, surfplatta och dator.
-2. **Låt en lokal array skapa samma maskinkort** – Samla samma tre maskiner som hårdkodade objekt och skapa kort med DOM. Behåll räknaren och statusknapparna.
+1. **Gör maskinlistan sökbar med fält och statusfilter** – Lägg till synligt sökfält och statusval, enkel CSS och händelser som filtrerar den lokala listan.
+2. **Flytta listan till JSON och hämta den med moduler** – Dela upp JavaScript och hämta samma tre maskiner från assets/data/machines.json. Visa ett begripligt laddfel.
 
-Aktuellt kodsteg: **v3-02**.
+Aktuellt kodsteg: **v4-01**.
 
 ## Veckoplanering
 
