@@ -102,11 +102,15 @@ form.addEventListener('submit', async event => {
     status: 'available',
   };
   setBusy(true);
+  message.textContent = 'Sparar maskinen...';
   try {
     const created = await createMachine(values);
     machines.push(created);
     form.reset();
+    search.value = '';
+    statusFilter.value = 'all';
     renderMachines();
+    message.textContent = 'Maskinen är sparad.';
   } catch (error) {
     message.textContent = error.message;
   } finally {
