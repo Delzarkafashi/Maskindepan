@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Granska API-listans fält före säker visning** – Validera API-listan före visning och välj bilder från den egna listan. Visa inmatad och extern text med textContent.
 2. **Verifiera kursens flöden och granska ett avgränsat AI-förslag** – Prova hela sidan och granska ett litet AI-förslag. Utbildaren kör tester för API, veckogrenar och webbläsare.
 
-Aktuellt kodsteg: **v9-01**.
+Aktuellt kodsteg: **v9-02**.
 
 ## Veckoplanering
 
