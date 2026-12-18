@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Återanvänd formuläret för PUT och avbryt** – Fyll samma formulär när en maskin ska redigeras. Spara med PUT eller avbryt.
 2. **Bekräfta borttagning och skicka DELETE** – Ta bort en maskin efter bekräftelse och uppdatera listan när API:t svarat.
 
-Aktuellt kodsteg: **v7-01**.
+Aktuellt kodsteg: **v7-02**.
 
 ## Veckoplanering
 
