@@ -145,6 +145,7 @@ cancelButton.addEventListener('click', resetForm);
 form.addEventListener('submit', async event => {
   event.preventDefault();
   if (busy || !loaded) return;
+  nameInput.value = nameInput.value.trim();
   if (!form.reportValidity()) return;
   const original = machines.find(machine => machine.id === editingId);
   const values = {

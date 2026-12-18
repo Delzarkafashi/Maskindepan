@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` är områdena tomma. I `v1-02` får de rubriker och lite CSS. Därefter fylls de gradvis: beskrivning och navigation i header, ett maskinkort i main och kontakt i footer.
 
-## Den här grenen: v7 – Redigera och ta bort
+## Den här grenen: v8 – Validering och felhantering
 
 Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`.
 
 Två små steg denna vecka:
 
-1. **Gör samma maskinformulär redigerbart med PUT** – Visa vald maskin i samma formulär, spara med PUT eller avbryt. Behåll maskinens aktuella status.
-2. **Bekräfta och radera en maskin genom DELETE** – Bekräfta borttagning och uppdatera listan först när DELETE lyckas. Återställ eventuell redigering av maskinen.
+1. **Validera trimmade namn före POST och PUT** – Ta bort omgivande blanksteg och använd webbläsarens formulärvalidering innan något sparas.
+2. **Inaktivera formulärfält under väntande API-anrop** – Spärra även formulärfälten under väntan. Prova dubbelklick, laddfel och att inmatning behålls vid sparfel.
 
-Aktuellt kodsteg: **v7-02**.
+Aktuellt kodsteg: **v8-01**.
 
 ## Veckoplanering
 
