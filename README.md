@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Vi behåller samma tre exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v8 – Validering och felhantering
+## Den här grenen: v9 – Säkerhet och kvalitet
 
-Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`.
+Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`. Följ `docs/KVALITET.md`. Utbildaren kan köra `npm ci` och sedan `npm test` i veckans slutläge.
 
 Två små steg denna vecka:
 
-1. **Kontrollera maskinnamn före sparning** – Ta bort omgivande blanksteg och använd webbläsarens formulärvalidering.
-2. **Skydda formuläret medan API-anrop pågår** – Spärra fälten under sparning och kontrollera att dubbelklick eller laddfel inte ger fler ändringar.
+1. **Validera maskinlistan och välj lokala bilder** – Kontrollera API-data före visning. Visa text med textContent och välj bilder ur en egen lista.
+2. **Prova hela kursflödet och granska ett AI-förslag** – Använd den korta testlistan och bedöm en liten AI-förbättring. Utbildaren kör de automatiska kontrollerna.
 
-Aktuellt kodsteg: **v8-02**.
+Aktuellt kodsteg: **v9-01**.
 
 ## Veckoplanering
 
