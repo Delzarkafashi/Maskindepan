@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Ordna tre statuskort i ett responsivt rutnät** – Utöka HTML till tre kort med statusknappar. Lägg till en räknare, en statusloop och ett rutnät som anpassas med media queries.
 2. **Ersätt upprepade HTML-kort med array och DOM** – Samla samma tre maskiner som hårdkodade objekt och skapa kort med DOM. Behåll utseendet, räknaren och statusknapparna.
 
-Aktuellt kodsteg: **v3-01**.
+Aktuellt kodsteg: **v3-02**.
 
 ## Veckoplanering
 
