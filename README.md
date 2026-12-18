@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Anslut listan till utbildarens mock-API** – Starta det färdiga API:t och byt datakälla till GET /api/machines. Korten behålls.
 2. **Spara maskinstatus med PATCH** – Byt status via API:t och vänta på svaret innan listan ändras.
 
-Aktuellt kodsteg: **v5-01**.
+Aktuellt kodsteg: **v5-02**.
 
 ## Veckoplanering
 

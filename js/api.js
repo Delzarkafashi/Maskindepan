@@ -1,7 +1,22 @@
 const API_URL = '/api/machines';
 
+async function request(url, options = {}) {
+  const response = await fetch(url, options);
+  const data = await response.json();
+  if (!response.ok) {
+    throw new Error(data.message || 'API-fel (HTTP ' + response.status + ').');
+  }
+  return data;
+}
+
 export async function getMachines() {
-  const response = await fetch(API_URL);
-  if (!response.ok) throw new Error('Kunde inte hämta maskiner (HTTP ' + response.status + ').');
-  return response.json();
+  return request(API_URL);
+}
+
+export async function changeMachineStatus(id, status) {
+  return request(API_URL + '/' + encodeURIComponent(id), {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ status }),
+  });
 }
