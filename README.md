@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Sidans visuella uppbyggnad fördelas över de första fyra veckorna. Vi behåller samma exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v4 – Sökfält, statusfilter och JSON
+## Den här grenen: v5 – Mock-API och status
 
-Öppna projektet med Live Server. Först i detta steg används moduler och fetch av `assets/data/machines.json`. Listan, sökfältet och statusfiltret behålls. Statusändringar gäller tills sidan laddas om.
+Kör `npm start` och öppna http://localhost:3000. I steg 1 hämtas maskiner med GET och status ändras fortfarande lokalt. I steg 2 sparas status med PATCH i `mock-api/.local-db.json`. Servern är utbildarens färdiga verktyg.
 
 Två små steg denna vecka:
 
-1. **Gör maskinlistan sökbar med fält och statusfilter** – Lägg till synligt sökfält och statusval, enkel CSS och händelser som filtrerar den lokala listan.
-2. **Flytta listan till JSON och hämta den med moduler** – Dela upp JavaScript och hämta samma tre maskiner från assets/data/machines.json. Visa ett begripligt laddfel.
+1. **Byt JSON-filen mot GET från övningsservern** – Starta utbildarens färdiga API och hämta listan med GET /api/machines. Status ändras ännu lokalt.
+2. **Låt statusknapparna spara ändringar med PATCH** – Spara status via samma API och uppdatera listan när anropet lyckas. Visa återkoppling och vänta på svar.
 
-Aktuellt kodsteg: **v4-02**.
+Aktuellt kodsteg: **v5-01**.
 
 ## Veckoplanering
 
