@@ -1,10 +1,13 @@
 import { statusLabels } from './machines.js';
-import { getMachines, changeMachineStatus } from './api.js';
+import { getMachines, changeMachineStatus, createMachine } from './api.js';
 
 let machines = [];
 let busy = false;
 let loaded = false;
 const message = document.querySelector('#message');
+const form = document.querySelector('#machine-form');
+const nameInput = document.querySelector('#machine-name');
+const typeInput = document.querySelector('#machine-type');
 
 const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
@@ -89,6 +92,27 @@ function renderMachines() {
 
 search.addEventListener('input', renderMachines);
 statusFilter.addEventListener('change', renderMachines);
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (busy || !loaded || !form.reportValidity()) return;
+  const values = {
+    name: nameInput.value,
+    type: typeInput.value,
+    status: 'available',
+  };
+  setBusy(true);
+  try {
+    const created = await createMachine(values);
+    machines.push(created);
+    form.reset();
+    renderMachines();
+  } catch (error) {
+    message.textContent = error.message;
+  } finally {
+    setBusy(false);
+  }
+});
 
 async function start() {
   setBusy(true);

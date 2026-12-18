@@ -82,3 +82,7 @@ input, select {
   max-width: 100%;
   box-sizing: border-box;
 }
+
+form {
+  margin: 20px 0;
+}
