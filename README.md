@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Anpassa kortens rutnät och navigation till skärmstorleken** – Anpassa de befintliga kortens kolumner med Grid och media queries och förbättra navigationens layout.
 2. **Bygg de befintliga korten från JavaScript-objekt** – Samla samma tre maskiner som hårdkodade objekt i en array och skapa kort med DOM. Behåll utseendet, räknaren och knapparna.
 
-Aktuellt kodsteg: **v3-01**.
+Aktuellt kodsteg: **v3-02**.
 
 ## Veckoplanering
 
