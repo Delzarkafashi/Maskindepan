@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` är områdena tomma. I `v1-02` får de rubriker och lite CSS. Därefter fylls de gradvis: beskrivning och navigation i header, ett maskinkort i main och kontakt i footer.
 
-## Den här grenen: v4 – Sökfält, statusfilter och JSON
+## Den här grenen: v5 – Mock-API och status
 
-Öppna projektet med Live Server. Först i detta steg används moduler och fetch av `assets/data/machines.json`. Listan, sökfältet och statusfiltret behålls. Statusändringar gäller tills sidan laddas om.
+Kör `npm start` och öppna http://localhost:3000. I steg 1 hämtas maskiner med GET och status ändras fortfarande lokalt. I steg 2 sparas status med PATCH i `mock-api/.local-db.json`. Servern är utbildarens färdiga verktyg.
 
 Två små steg denna vecka:
 
-1. **Lägg sökning och statusval ovanför maskinkorten** – Lägg till synligt sökfält och statusval, enkel CSS och händelser som filtrerar den lokala listan.
-2. **Samla dataläsningen i moduler och en JSON-fil** – Dela upp JavaScript och hämta samma tre maskiner från assets/data/machines.json. Visa ett begripligt laddfel.
+1. **Använd GET för att läsa övningsserverns maskiner** – Starta utbildarens färdiga API och hämta listan med GET /api/machines. Status ändras ännu lokalt.
+2. **Spara statusbyten på övningsservern med PATCH** – Spara status via samma API och uppdatera listan när anropet lyckas. Visa återkoppling och vänta på svar.
 
-Aktuellt kodsteg: **v4-02**.
+Aktuellt kodsteg: **v5-01**.
 
 ## Veckoplanering
 
