@@ -7,38 +7,8 @@ body {
   padding: 20px;
 }
 
-header, main, footer {
-  margin-bottom: 30px;
-}
-
-h1, a {
+h1 {
   color: #755000;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-}
-
-.machine-list {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
-}
-
-.machine-card {
-  min-width: 0;
-  overflow-wrap: break-word;
-  background-color: white;
-  padding: 16px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
 }
 
 .available {
@@ -55,8 +25,48 @@ button {
   cursor: pointer;
 }
 
+a {
+  color: #755000;
+}
+
+.machine-card {
+  min-width: 0;
+  overflow-wrap: break-word;
+  background-color: white;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+footer {
+  margin-top: 30px;
+}
+
 .service {
   color: #a12622;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: #755000;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+}
+
+.machine-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
 }
 
 @media (min-width: 600px) {
@@ -69,6 +79,13 @@ button {
   .machine-list {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+.filters {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 16px;
+  margin: 20px 0;
 }
 
 label {

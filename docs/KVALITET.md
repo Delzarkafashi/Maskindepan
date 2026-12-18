@@ -1,5 +1,7 @@
 # Vecka 9: kontrollera det vi har byggt
 
+De visuella delarna byggdes stegvis under vecka 1–4: text och status, bilder och kort, navigation och rutnät samt sökfält och filter. Nu provar vi samma sida med API-funktionerna som har tillkommit sedan vecka 5.
+
 ## Prova sidan
 
 - Öppna på mobil och dator och prova att använda Tab och Enter.
@@ -17,7 +19,7 @@ Be AI föreslå en liten förbättring. Läs ändringen, förklara vad den gör 
 
 ## Vad kommer efter kursen?
 
-React och Vue är exempel på frontendramverk som hjälper till att strukturera större gränssnitt. Här har vi använt vanlig JavaScript för att lära oss grunderna som ramverken bygger vidare på. Inget frontendramverk behöver installeras eller byggas in i kursprojektet.
+React och Vue är exempel på frontendramverk som hjälper till att strukturera större gränssnitt. Här har vi använt vanlig JavaScript för att lära oss grunderna som ramverken bygger vidare på. Inget frontendramverk behöver installeras eller byggas in i kursprojektet. Backend och databas tillhandahålls av utbildarens färdiga mock-API.
 
 ## Utbildarens automatiska kontroller
 
