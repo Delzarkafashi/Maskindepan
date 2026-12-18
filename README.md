@@ -19,16 +19,16 @@ Maskindepan/
 
 I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` är områdena tomma. I `v1-02` får de rubriker och lite CSS. Därefter fylls de gradvis: beskrivning och navigation i header, ett maskinkort i main och kontakt i footer.
 
-## Den här grenen: v5 – Mock-API och status
+## Den här grenen: v6 – Lägga till med formulär
 
-Kör `npm start` och öppna http://localhost:3000. I steg 1 hämtas maskiner med GET och status ändras fortfarande lokalt. I steg 2 sparas status med PATCH i `mock-api/.local-db.json`. Servern är utbildarens färdiga verktyg.
+Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`.
 
 Två små steg denna vecka:
 
-1. **Använd GET för att läsa övningsserverns maskiner** – Starta utbildarens färdiga API och hämta listan med GET /api/machines. Status ändras ännu lokalt.
-2. **Spara statusbyten på övningsservern med PATCH** – Spara status via samma API och uppdatera listan när anropet lyckas. Visa återkoppling och vänta på svar.
+1. **Låt ett namnformulär skapa maskiner med POST** – Bygg ett enkelt formulär för namn och typ och lägg till en maskin via API:t.
+2. **Behåll formulärvärden när ett sparförsök misslyckas** – Visa sparresultat. Töm formuläret och filtren först när maskinen är sparad; behåll inmatningen vid fel.
 
-Aktuellt kodsteg: **v5-02**.
+Aktuellt kodsteg: **v6-01**.
 
 ## Veckoplanering
 
