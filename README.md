@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Sidans visuella uppbyggnad fördelas över de första fyra veckorna. Vi behåller samma exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v1 – Text och en första statusknapp
+## Den här grenen: v2 – Bilder och tre staplade kort
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. JavaScript använder vanliga script. Lokala statusändringar gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
-1. **Börja med maskinens namn och enkel textstil** – Skriv rubriker, beskrivning och status i HTML och koppla en liten stilmall.
-2. **Låt ett första klick växla maskinens status** – Lägg till en knapp och ändra statustext och färg med ett vanligt JavaScript-script.
+1. **Ge den första maskinen en bild och kortstil** – Lägg till bild, kontaktlänk och enkel kortstil. Behåll den befintliga statusknappen.
+2. **Visa tre kort i en kolumn och räkna tillgängliga** – Utöka HTML till tre staplade maskinkort. Räkna tillgängliga maskiner och uppdatera räknaren vid statusbyte.
 
-Aktuellt kodsteg: **v1-02**.
+Aktuellt kodsteg: **v2-01**.
 
 ## Veckoplanering
 
