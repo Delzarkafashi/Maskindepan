@@ -28,7 +28,7 @@ Två små steg denna vecka:
 1. **Avvisa ogiltiga maskindata och välj säkra bildkällor** – Validera API-listan före visning och välj bilder från den egna listan. Visa inmatad och extern text med textContent.
 2. **Kvalitetskontrollera slutflödet och värdera AI-förslag** – Prova hela sidan och granska ett litet AI-förslag. Utbildaren kör tester för API, veckogrenar och webbläsare.
 
-Aktuellt kodsteg: **v9-01**.
+Aktuellt kodsteg: **v9-02**.
 
 ## Veckoplanering
 
