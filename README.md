@@ -11,7 +11,7 @@ Två små steg denna vecka:
 1. **Dela upp den lokala datan med JavaScript-moduler** – Flytta data och gemensamma värden till machines.js. Sidan fungerar likadant.
 2. **Läs mockad JSON med fetch och visa laddfel** – Flytta de tre maskinerna till en JSON-fil. Hämta dem och visa ett begripligt meddelande vid fel.
 
-Aktuellt kodsteg: **v4-01**.
+Aktuellt kodsteg: **v4-02**.
 
 ## Veckoplanering
 
