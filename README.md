@@ -1,6 +1,6 @@
 # Maskindepån – Veckoplanering (9 veckor)
 
-En liten webbplats för maskiner, byggd för nybörjare. Vi börjar med filer och en tom semantisk sidstomme och fyller sedan sidans delar gradvis. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Vi bygger bara det som behövs för kursens moment.
+En liten webbplats för maskiner, byggd för nybörjare. Vi börjar med filer och sidans semantiska stomme och fyller sedan delarna gradvis. Redan första veckan får sidan verkligt textinnehåll, enkel stil och ett första klick. HTML, CSS och JavaScript utvecklas tillsammans i små steg med kursens nödvändiga moment.
 
 ## Börja med filerna och sidans delar
 
@@ -13,22 +13,22 @@ Maskindepan/
     └── app.js
 ```
 
-`index.html` innehåller sidans struktur, `css/style.css` dess utseende och `js/app.js` dess funktioner. Alla tre filer skapas och kopplas i första steget. JavaScript-filen innehåller först en förberedande kommentar och får sin första funktion, en statusknapp, i `v2-02`.
+`index.html` innehåller sidans struktur, `css/style.css` dess utseende och `js/app.js` dess funktioner. Alla tre filer skapas och kopplas i `v1-01`. JavaScript-filen får sitt första statusklick i `v1-02`.
 
 `<head>` innehåller sidinformation, till exempel teckenkodning, sidtitel och kopplingen till CSS. Det är en annan del än sidans synliga `<header>`.
 
-I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` är områdena tomma. I `v1-02` får de rubriker och lite CSS. Därefter fylls de gradvis: beskrivning och navigation i header, ett maskinkort i main och kontakt i footer.
+I `<body>` förbereds tre synliga områden: `<header>` för sidhuvudet, `<main>` för huvudinnehållet och `<footer>` för sidfoten. I `v1-01` skapas stommen och områdenas rubriker. I `v1-02` fylls header med beskrivning, main med en textmaskin och footer med e-post. Sedan lägger vi till bild och navigation i vecka 2 och utvecklar sidan lite i taget.
 
-## Den här grenen: v9 – Säkerhet och kvalitet
+## Den här grenen: v1 – Stomme, innehåll och ett första klick
 
-Kör `npm start` och öppna http://localhost:3000. API-ändringar sparas lokalt i `mock-api/.local-db.json`. Följ `docs/KVALITET.md` i veckans slutläge. Utbildaren kan då köra `npm ci` och sedan `npm test`.
+Öppna `index.html` direkt i webbläsaren eller med Live Server. CSS och JavaScript kopplas i första steget. I steg 2 fylls sidan med textinnehåll och ett första statusklick. Lokala statusändringar gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
-1. **Granska API-listans fält före säker visning** – Validera API-listan före visning och välj bilder från den egna listan. Visa inmatad och extern text med textContent.
-2. **Verifiera kursens flöden och granska ett avgränsat AI-förslag** – Prova hela sidan och granska ett litet AI-förslag. Utbildaren kör tester för API, veckogrenar och webbläsare.
+1. **Lägg grunden med filer head och tre sidområden** – Skapa och koppla index.html, css/style.css och js/app.js. Lägg sidinformation i head och rubriker i header, main och footer.
+2. **Fyll första textsidan och koppla ett statusklick** – Fyll header med en beskrivning, main med en textmaskin och footer med e-post. Lägg till grundstil och ett enkelt klick som växlar maskinens status.
 
-Aktuellt kodsteg: **v9-02**.
+Aktuellt kodsteg: **v1-01**.
 
 ## Veckoplanering
 
@@ -36,25 +36,28 @@ Vi börjar med filerna och sidans stomme. Sedan fyller vi header, main och foote
 
 | Vecka | Fokus | Synligt resultat |
 | --- | --- | --- |
-| **1 – Filer och sidans stomme** | Filstruktur, head, header, main, footer och grundläggande CSS. | Först skapas filerna och en tom sidstomme. Sedan får de tre synliga områdena rubriker, avstånd och kanter. |
-| **2 – Fyll sidans delar** | Beskrivning, navigation, kontakt, bilder, kortstil, variabler, villkor och en klickhändelse. | Sidhuvudet får beskrivning och navigation, sidfoten kontakt och main ett bildkort. Sedan kopplas den första statusknappen. |
-| **3 – Tre maskiner och lokal data** | Loopar, räknare, Grid, media queries, arrayer, objekt, funktioner och DOM. | Ett responsivt rutnät visar tre maskiner med statusknappar och en räknare. Samma kort skapas sedan från en lokal array. |
-| **4 – Sökfält, statusfilter och JSON** | Inmatningsfält, filtrering, JavaScript-moduler, JSON, fetch, async/await och laddfel. | Synliga sökfält och statusfilter tillkommer. Därefter behålls sidan när datan flyttas till JSON. |
-| **5 – Mock-API och status** | REST, GET, PATCH, HTTP-statuskoder och väntan på svar. | Listan hämtas från det färdiga mock-API:t och statusbyten sparas mellan omladdningar. |
-| **6 – Lägga till med formulär** | Formulär, användarinmatning, POST och återkoppling. | Ett litet formulär lägger till maskiner. Sparresultat visas och inmatningen finns kvar vid fel. |
-| **7 – Redigera och ta bort** | PUT, DELETE och återanvändning av formulär. | Korten får Redigera och Ta bort. Samma formulär kan spara en ändring eller avbryta redigering. |
-| **8 – Validering och felhantering** | Formulärvalidering, vänteläge och misslyckade API-anrop. | Felaktiga namn stoppas och formulärets fält spärras medan API-anrop pågår. |
+| **1 – Stomme, innehåll och ett första klick** | Filstruktur, head, header, main, footer, grundläggande CSS och en klickhändelse. | Filer och sidstomme kommer först. Veckan slutar med beskrivning, en maskin i text, kontakt och en fungerande statusknapp. |
+| **2 – Bildkort och tre maskiner** | Bilder, navigation, boxmodellen, HTML-kort, loopar och en räknare. | Maskinen får bild och kortstil, header får navigation och sedan visas tre staplade kort med statusknappar och räknare. |
+| **3 – Responsivt rutnät och lokal data** | Flexbox, Grid, media queries, arrayer, objekt, funktioner och DOM. | De tre korten får ett responsivt rutnät och en anpassad navigation. Samma kort skapas sedan från en lokal array. |
+| **4 – Sökning, filtrering och moduler** | Inmatningsfält, filtrering, händelser och JavaScript-moduler. | Synligt sökfält och statusfilter tillkommer. Därefter delas koden i moduler med fortsatt hårdkodad data. |
+| **5 – Mock-API, JSON och GET** | REST, HTTP, GET, JSON, fetch, async/await och laddfel. | Först läses API:ts JSON-svar i webbläsaren. Därefter hämtar frontend samma maskiner med fetch; statusknappen ändrar ännu bara den lokala listan. |
+| **6 – Lägga till med formulär** | Formulär, användarinmatning, POST, validering, vänteläge och återkoppling. | Ett litet formulär lägger till maskiner med POST. Namn kontrolleras, väntan visas och inmatningen finns kvar vid fel. |
+| **7 – Redigera med samma formulär** | PUT, redigeringstillstånd, återställning och fokus. | Korten får Redigera och samma formulär sparar ändringar. Sedan tillkommer Avbryt med tydlig återställning och fokus. |
+| **8 – Spara status och ta bort** | PATCH, DELETE, HTTP-svar och bekräftelse. | Statusknapparna sparar nu med PATCH. Sedan kan en maskin tas bort efter bekräftelse med DELETE. |
 | **9 – Säkerhet och kvalitet** | Kontroll av extern data, säker text, testning, AI-granskning och orientering om ramverk. | API-data kontrolleras, bilder väljs lokalt och hela sidans flöden granskas med en kort testlista. |
 
 ## Gemensamma principer
 
 - Två små kodsteg per vecka. Varje steg har en egen commit och en kort förklaring i `kodstegen.json`.
 - Samma enkla HTML, CSS och Vanilla JavaScript som tidigare. Lägg bara till det som behövs för kursens moment.
-- Vecka 1 skapar filerna och märker ut sidans tre områden. Vecka 2 fyller dem med navigation, kontakt, ett bildkort och den första statusknappen.
-- Vecka 3 utökar listan till tre maskiner med räknare och responsivt rutnät. Vecka 4 lägger till sökfält och statusfilter.
-- JavaScript-filen kopplas redan i vecka 1 och innehåller först en förberedande kommentar. Den får sin första funktion i `v2-02`.
-- Vecka 1–3 och `v4-01` använder vanliga script och hårdkodad data. Moduler och fetch av JSON kommer först i `v4-02`.
-- Vecka 5 kopplar in utbildarens färdiga mock-API. Servern och testverktygen tillhandahålls av utbildaren; eleverna bygger ingen backend eller databas.
+- Vecka 1 börjar med filer och sidstomme och slutar med verkligt textinnehåll, grundstil och ett litet JavaScript-klick.
+- Vecka 2 lägger till bild, navigation och tre staplade kort med räknare. Vecka 3 förbättrar layouten och skapar samma kort från en array.
+- Vecka 4 lägger till sökning och statusfilter och delar sedan koden i moduler. Datan är fortfarande hårdkodad.
+- JSON lärs med mock-API:ts svar i vecka 5. Först läser vi svaret i webbläsaren, sedan kopplar vi frontend med fetch och GET.
+- POST sparar nya maskiner från vecka 6 och PUT sparar redigering från vecka 7. Statusknappen ändrar listan lokalt fram till PATCH i vecka 8; DELETE kommer i veckans andra steg.
+- PUT skickar den aktuella maskinen och kan därför också spara dess status. Det är själva statusknappen som får ett eget API-anrop i vecka 8.
+- Validering, vänteläge och felåterkoppling följer formuläret från vecka 6. Vecka 9 kontrollerar extern data och kvaliteten i hela flödet.
+- Mockservern och testverktygen tillhandahålls av utbildaren; eleverna bygger ingen backend eller databas.
 - Inget frontendramverk behövs. Vecka 9 ger endast en kort orientering om ramverk.
 - Kursmål 17 följs upp i de praktiska momenten och studenternas presentationer. Inga separata reflektionsuppgifter behövs.
 
@@ -62,7 +65,7 @@ Vi börjar med filerna och sidans stomme. Sedan fyller vi header, main och foote
 
 `v1`–`v9` visar respektive veckas slutläge. Varje vecka bygger på föregående vecka, och `main` visar slutprojektet. Stegens exakta commitämnen finns i `kodstegen.json`.
 
-Versionerna före upplägget med en tom sidstomme finns kvar i historiken och under taggarna `backup/2026-12-18/fore-stomme/main` samt `backup/2026-12-18/fore-stomme/v1` till `backup/2026-12-18/fore-stomme/v9`. Alla arton nya steg har egna, unika commitämnen.
+Versionerna före den balanserade veckoplanen finns kvar i historiken och under taggarna `backup/2026-12-18/fore-balansering/main` samt `backup/2026-12-18/fore-balansering/v1` till `backup/2026-12-18/fore-balansering/v9`. Alla arton nya steg har egna, unika commitämnen.
 
 ## Koppling till Kodstegen i Lärverket
 
