@@ -17,16 +17,19 @@ h1, a {
 
 nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
 }
 
 .machine-list {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 20px;
 }
 
 .machine-card {
-  flex: 1;
+  min-width: 0;
+  overflow-wrap: break-word;
   background-color: white;
   padding: 16px;
   border: 1px solid #ccc;
@@ -54,4 +57,16 @@ button {
 
 .service {
   color: #a12622;
+}
+
+@media (min-width: 600px) {
+  .machine-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .machine-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }

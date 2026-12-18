@@ -2,16 +2,16 @@
 
 En liten webbplats för maskiner, byggd för nybörjare. HTML, CSS och JavaScript utvecklas tillsammans i små steg. Vi behåller samma tre exempelmaskiner och bygger bara det som behövs för kursens moment.
 
-## Den här grenen: v2 – Tre maskiner och lokal data
+## Den här grenen: v3 – Responsivitet och sökning
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. Ändringar av status gäller tills sidan laddas om.
 
 Två små steg denna vecka:
 
-1. **Utöka sidan till tre maskiner och räkna status** – Återanvänd kortet och räkna tillgängliga maskiner med en loop och ett villkor.
-2. **Rita maskinkorten från hårdkodade objekt** – Samla samma tre maskiner i en array och skapa kort med DOM. Behåll statusknappen.
+1. **Anpassa maskinlistan till mobil och dator** – Behåll samma kort och ändra antal kolumner med Grid och media queries.
+2. **Koppla sökfält och statusval till listan** – Lägg till inmatningsfält i HTML, enkel CSS och händelser som filtrerar den lokala listan.
 
-Aktuellt kodsteg: **v2-02**.
+Aktuellt kodsteg: **v3-01**.
 
 ## Veckoplanering
 
