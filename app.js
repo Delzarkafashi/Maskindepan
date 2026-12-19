@@ -16,7 +16,7 @@ const statusFilter = document.querySelector('#status-filter');
 
 function setBusy(value) {
   busy = value;
-  for (const control of document.querySelectorAll('button')) {
+  for (const control of document.querySelectorAll('button, #machine-name, #machine-type')) {
     control.disabled = busy || !loaded;
   }
 }
@@ -85,18 +85,24 @@ statusFilter.addEventListener('change', renderMachines);
 
 form.addEventListener('submit', async event => {
   event.preventDefault();
-  if (busy || !loaded || !form.reportValidity()) return;
+  if (busy || !loaded) return;
+  nameInput.value = nameInput.value.trim();
+  if (!form.reportValidity()) return;
   const values = {
     name: nameInput.value,
     type: typeInput.value,
     status: 'available',
   };
   setBusy(true);
+  message.textContent = 'Sparar maskinen...';
   try {
     const created = await createMachine(values);
     machines.push(created);
     form.reset();
+    search.value = '';
+    statusFilter.value = 'all';
     renderMachines();
+    message.textContent = 'Maskinen är sparad.';
   } catch (error) {
     message.textContent = error.message;
   } finally {
