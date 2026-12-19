@@ -1,0 +1,7 @@
+node_modules/
+mock-api/.local-db.json
+.local-tools/
+legacy/
+test-results/
+playwright-report/
+*.log
