@@ -1,5 +1,5 @@
 import { statusLabels } from './machines.js';
-import { getMachines, createMachine, updateMachine } from './api.js';
+import { getMachines, changeMachineStatus, createMachine, updateMachine } from './api.js';
 
 let machines = [];
 let editingId = null;
@@ -88,10 +88,20 @@ function renderMachines() {
     button.type = 'button';
     button.textContent = 'Byt status';
     button.disabled = busy || !loaded;
-    button.addEventListener('click', () => {
+    button.addEventListener('click', async () => {
       if (busy) return;
-      machine.status = nextStatus(machine.status);
-      renderMachines();
+      setBusy(true);
+      message.textContent = 'Sparar status...';
+      try {
+        const updated = await changeMachineStatus(machine.id, nextStatus(machine.status));
+        machines = machines.map(item => item.id === machine.id ? updated : item);
+        renderMachines();
+        message.textContent = 'Status sparad.';
+      } catch (error) {
+        message.textContent = error.message;
+      } finally {
+        setBusy(false);
+      }
     });
 
     card.append(heading, image, type, status, editButton, button);
