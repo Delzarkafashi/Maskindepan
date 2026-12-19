@@ -1,8 +1,0 @@
-node_modules/
-mock-api/.local-db.json
-.local-tools/
-test-results/
-playwright-report/
-*.log
-.DS_Store
-Thumbs.db
