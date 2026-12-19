@@ -101,3 +101,10 @@ a:focus-visible {
   outline: 3px solid #176a9b;
   outline-offset: 3px;
 }
+
+
+button {
+  font: inherit;
+  padding: 8px;
+  cursor: pointer;
+}
