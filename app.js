@@ -1,13 +1,25 @@
 import { statusLabels } from './machines.js';
-import { getMachines } from './api.js';
+import { getMachines, createMachine } from './api.js';
 
 let machines = [];
+let busy = false;
+let loaded = false;
 const message = document.querySelector('#message');
+const form = document.querySelector('#machine-form');
+const nameInput = document.querySelector('#machine-name');
+const typeInput = document.querySelector('#machine-type');
 
 const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
 const search = document.querySelector('#search');
 const statusFilter = document.querySelector('#status-filter');
+
+function setBusy(value) {
+  busy = value;
+  for (const control of document.querySelectorAll('button, #machine-name, #machine-type')) {
+    control.disabled = busy || !loaded;
+  }
+}
 
 function nextStatus(status) {
   if (status === 'available') return 'rented';
@@ -48,7 +60,9 @@ function renderMachines() {
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = 'Byt status';
+    button.disabled = busy || !loaded;
     button.addEventListener('click', () => {
+      if (busy) return;
       machine.status = nextStatus(machine.status);
       renderMachines();
     });
@@ -71,13 +85,38 @@ statusFilter.addEventListener('change', renderMachines);
 search.disabled = false;
 statusFilter.disabled = false;
 
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (busy || !loaded || !form.reportValidity()) return;
+  const values = {
+    name: nameInput.value,
+    type: typeInput.value,
+    status: 'available',
+  };
+  setBusy(true);
+  try {
+    const created = await createMachine(values);
+    machines.push(created);
+    form.reset();
+    renderMachines();
+  } catch (error) {
+    message.textContent = error.message;
+  } finally {
+    setBusy(false);
+  }
+});
+
 async function start() {
+  setBusy(true);
   try {
     machines = await getMachines();
+    loaded = true;
     renderMachines();
     message.textContent = '';
   } catch (error) {
     message.textContent = 'Kunde inte hämta maskiner. ' + error.message + ' Ladda om sidan för att försöka igen.';
+  } finally {
+    setBusy(false);
   }
 }
 
