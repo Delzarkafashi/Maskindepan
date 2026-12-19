@@ -23,6 +23,8 @@ h1, a {
 }
 
 nav {
+  display: flex;
+  gap: 20px;
   background-color: #755000;
   padding: 12px;
 }
@@ -30,7 +32,6 @@ nav {
 nav a {
   display: inline-block;
   color: white;
-  margin-right: 16px;
   padding: 4px 0;
 }
 
@@ -46,8 +47,10 @@ nav a[aria-current="page"] {
   line-height: 1.5;
 }
 
-.machine-card + .machine-card {
-  margin-top: 20px;
+.machine-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
 img {
