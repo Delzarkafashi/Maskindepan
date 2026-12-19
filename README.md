@@ -4,9 +4,9 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v3 – Layout med Flexbox Grid och mobilanpassning
 
-Aktuellt kodsteg: **v3-01 – Placera menyn med Flexbox och korten med Grid**.
+Aktuellt kodsteg: **v3-02 – Anpassa sidornas layout för mobil och dator**.
 
-Ändra layouten i CSS medan innehållet ligger kvar i HTML. Ordna navigation och maskinernas rutnät.
+Använd media queries och flexibla bilder. Prova menyn, korten och tangentbordsfokus på smala och breda skärmar.
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. Använd menyn för att öppna Maskiner och Kontakt.
 
