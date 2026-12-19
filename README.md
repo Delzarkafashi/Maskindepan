@@ -4,9 +4,9 @@ Elevens projekt är en ren, platt mapp. Lärarstöd, mock-API, dokumentation och
 
 | Vecka | Innehåll |
 | --- | --- |
-| **1 – Sidstruktur, innehåll och grundstil** | Tre sidor, header, navigation, main, footer, korta texter och enkel CSS. |
-| **2 – Bilder, maskinkort och formgivning** | Hårdkodade maskiner, lokala bilder, kort, kontaktformulär, färger och avstånd. |
-| **3 – Flexbox, Grid och mobilanpassning** | Navigationens layout, kortens rutnät, media queries och olika skärmbredder. |
+| **1 – Sidstruktur, text, bild och grundstil** | Tre sidor, navigation, header/main/footer, korta texter, en enkel bild med src och alt samt grundläggande CSS. |
+| **2 – Maskinkort, kontaktformulär och formgivning** | Använd bilder i hårdkodade maskinkort. Bygg kontaktformulärets HTML och CSS och utveckla färger, kanter och avstånd. |
+| **3 – Färdigt gränssnitt och responsiv layout** | Färdigställ maskinsidans statiska sökfält, filter, räknare, knappar och formulär. Arbeta med Flexbox, Grid och mobilanpassning. |
 | **4 – JavaScript och hela API-flödet** | Klick, DOM, array, sökning, moduler, JSON, GET, POST, PUT, PATCH, DELETE och kvalitet. |
 
 ## Elevens filer
@@ -16,10 +16,12 @@ Maskinportalen/
 ├── index.html
 ├── maskiner.html
 ├── kontakt.html
-└── style.css
+├── style.css
+└── bilder/
+    └── excavator.svg
 ```
 
-Vecka 1 slutar med verklig text på alla tre sidor, navigation, kontaktuppgifter och grundläggande färg, typsnitt och avstånd. Vecka 2 lägger till hårdkodade maskinkort, formgivning och `bilder/`. Vecka 3 utvecklar samma sidor med Flexbox, Grid och mobilanpassning. JavaScript-filer skapas först vecka 4: först `app.js`, sedan `machines.js` och `api.js` när de behövs.
+Vecka 1 slutar med verklig text, navigation, kontaktuppgifter, en enkel bild i `bilder/` och grundstil. Bilden introducerar `<img>`, `src` och `alt`. Vecka 2 använder bilderna i hårdkodade maskinkort och bygger kontaktformuläret. Vecka 3 färdigställer det statiska gränssnittet med sökning, filter, räknare, knappar och maskinformulär samt Flexbox, Grid och mobilanpassning. Kontrollerna är inaktiva tills JavaScript aktiverar dem i vecka 4. Inga nya CSS-regler behövs i vecka 4; samma `style.css` används som i slutet av vecka 3.
 
 ## Öppna och jämför veckorna
 

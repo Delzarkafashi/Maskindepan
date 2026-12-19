@@ -20,3 +20,5 @@ I `v4-04` läser vi API-svaret separat. Frontend kopplas till GET i `v4-05`. POS
 POST och PUT skickar `name`, `type` och `status` som JSON med `Content-Type: application/json`. PATCH kan exempelvis skicka `{ "status": "rented" }`. Svaret innehåller även unikt sträng-id och lokal bildsökväg under `bilder/`. Namn är 2–80 tecken; typerna är Grävmaskin, Hjullastare och Dumper; status är available, rented eller service. Fel har HTTP-felkod och `{ "message": "Beskrivning" }`.
 
 Exempeldata finns i `mock-api/db.json` här i lärarstödet. API-ändringar sparas i `mock-api/.local-db.json`. Stoppa servern och ta bort just den lokala datafilen för att börja om med exempeldata. Serverns filer exponeras aldrig som statiska webbplatsfiler. Ett eget API kan användas med samma kontrakt och samma ursprung/proxy som frontend.
+
+Bildgrunderna kommer i vecka 1. Slutet av vecka 3 har redan sökfält, statusfilter och maskinformulär som statisk HTML med inaktiva kontroller. Vecka 4 aktiverar dem med JavaScript och kopplar API-anropen.

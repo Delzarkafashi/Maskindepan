@@ -6,8 +6,8 @@
     {
       "id": "v1",
       "week": 1,
-      "title": "Sidstruktur, innehåll och grundstil",
-      "description": "Tre sidor, header, navigation, main, footer, korta texter och enkel CSS.",
+      "title": "Sidstruktur, text, bild och grundstil",
+      "description": "Tre sidor, navigation, header/main/footer, korta texter, en enkel bild med src och alt samt grundläggande CSS.",
       "steps": [
         {
           "id": "v1-01",
@@ -19,37 +19,38 @@
             "maskiner.html",
             "style.css"
           ],
-          "commitSubject": "v1-01: Skapa rena HTML-sidor med en gemensam CSS-fil"
+          "commitSubject": "v1-01: Skapa rena HTML-sidor med en gemensam CSS-fil (bild och veckofördelning)"
         },
         {
           "id": "v1-02",
-          "title": "Fyll sidstommen med meny text och grundstil",
-          "description": "Koppla ihop sidorna, fyll dem med rubriker och korta texter samt kontakt i footer. Börja med typsnitt, färg och avstånd.",
+          "title": "Fyll sidstommen med meny text bild och grundstil",
+          "description": "Koppla ihop sidorna, fyll dem med rubriker och korta texter samt kontakt i footer. Börja med typsnitt, färg och avstånd. Lägg en enkel lokal bild på startsidan och förklara img, src och alt samt hur bilden ryms på sidan.",
           "files": [
+            "bilder/excavator.svg",
             "index.html",
             "kontakt.html",
             "maskiner.html",
             "style.css"
           ],
-          "commitSubject": "v1-02: Fyll sidstommen med meny text och grundstil"
+          "commitSubject": "v1-02: Fyll sidstommen med meny text bild och grundstil (bild och veckofördelning)"
         }
       ]
     },
     {
       "id": "v2",
       "week": 2,
-      "title": "Bilder, maskinkort och formgivning",
-      "description": "Hårdkodade maskiner, lokala bilder, kort, status, färger och avstånd. Kontaktformulär med namn, e-post och meddelande.",
+      "title": "Maskinkort, kontaktformulär och formgivning",
+      "description": "Använd bilder i hårdkodade maskinkort. Bygg kontaktformulärets HTML och CSS och utveckla färger, kanter och avstånd.",
       "steps": [
         {
           "id": "v2-01",
           "title": "Ge maskinsidan ett bildkort och enkel kortstil",
-          "description": "Lägg en lokal bild i bilder/ och skriv första maskinens namn, typ och status direkt i HTML. Ge kortet enkel form.",
+          "description": "Bygg vidare på bildmomentet från vecka 1. Skriv första maskinens namn, typ och status i HTML och ge dess bildkort enkel form.",
           "files": [
             "maskiner.html",
             "style.css"
           ],
-          "commitSubject": "v2-01: Ge maskinsidan ett bildkort och enkel kortstil"
+          "commitSubject": "v2-01: Ge maskinsidan ett bildkort och enkel kortstil (bild och veckofördelning)"
         },
         {
           "id": "v2-02",
@@ -60,33 +61,35 @@
             "maskiner.html",
             "style.css"
           ],
-          "commitSubject": "v2-02: Fyll listan med tre bildkort och utveckla formgivningen (kontaktformulär)"
+          "commitSubject": "v2-02: Bygg tre maskinkort och kontaktformulärets HTML och CSS (bild och veckofördelning)"
         }
       ]
     },
     {
       "id": "v3",
       "week": 3,
-      "title": "Flexbox, Grid och mobilanpassning",
-      "description": "Navigationens layout, kortens rutnät, media queries och olika skärmbredder.",
+      "title": "Färdigt gränssnitt och responsiv layout",
+      "description": "Färdigställ maskinsidans statiska sökfält, filter, räknare, knappar och formulär. Arbeta med Flexbox, Grid och mobilanpassning.",
       "steps": [
         {
           "id": "v3-01",
-          "title": "Ordna sidhuvud meny och maskinkort med Flexbox och Grid",
-          "description": "Placera sidhuvud och navigation med Flexbox och korten med Grid. Behåll samma hårdkodade innehåll.",
+          "title": "Utforma navigation rutnät och maskinlistans kontroller",
+          "description": "Ordna navigation med Flexbox och kort med Grid. Lägg till statisk sökning, statusfilter, räknare och inaktiva kortknappar med grundstil.",
           "files": [
+            "maskiner.html",
             "style.css"
           ],
-          "commitSubject": "v3-01: Ordna sidhuvud meny och maskinkort med Flexbox och Grid (kontaktformulär)"
+          "commitSubject": "v3-01: Utforma navigation rutnät och maskinlistans kontroller (bild och veckofördelning)"
         },
         {
           "id": "v3-02",
-          "title": "Gör den statiska webbplatsen tydlig på mobil och dator",
-          "description": "Anpassa rutnät, meny, bilder och avstånd med media queries. Prova smal och bred skärm samt tangentbord. Anpassa kontaktformuläret till en kolumn på mobil och namn och e-post bredvid varandra på bredare skärmar.",
+          "title": "Färdigställ maskinformulär och mobilanpassa alla sidor",
+          "description": "Bygg det statiska maskinformuläret med samma formulärgrunder som i vecka 2. Anpassa meny, kort och båda formulärens layout för mobil och dator. Kontrollerna aktiveras med JavaScript i vecka 4.",
           "files": [
+            "maskiner.html",
             "style.css"
           ],
-          "commitSubject": "v3-02: Gör den statiska webbplatsen tydlig på mobil och dator (kontaktformulär)"
+          "commitSubject": "v3-02: Färdigställ maskinformulär och mobilanpassa alla sidor (bild och veckofördelning)"
         }
       ]
     },
@@ -99,15 +102,14 @@
         {
           "id": "v4-01",
           "title": "Aktivera statusknappar och räkna maskiner",
-          "description": "Skapa app.js och lägg till statusknappar och räknare på maskinsidan. Öva variabler, villkor, funktioner, loop och klickhändelser. Aktivera kontaktformuläret med separat kontakt.js, validera och visa lokal återkoppling utan att skicka meddelanden.",
+          "description": "Skapa app.js och aktivera de befintliga statusknapparna och räknaren. Öva variabler, villkor, funktioner, loop och klickhändelser. Aktivera kontaktformuläret med separat kontakt.js, validera och visa lokal återkoppling utan att skicka meddelanden.",
           "files": [
             "app.js",
             "kontakt.html",
             "kontakt.js",
-            "maskiner.html",
-            "style.css"
+            "maskiner.html"
           ],
-          "commitSubject": "v4-01: Aktivera statusknappar och räkna maskiner (kontaktformulär)"
+          "commitSubject": "v4-01: Aktivera statusknappar och räkna maskiner (bild och veckofördelning)"
         },
         {
           "id": "v4-02",
@@ -117,19 +119,18 @@
             "app.js",
             "maskiner.html"
           ],
-          "commitSubject": "v4-02: Bygg kort från objekt och en array (kontaktformulär)"
+          "commitSubject": "v4-02: Bygg kort från objekt och en array (bild och veckofördelning)"
         },
         {
           "id": "v4-03",
           "title": "Filtrera maskinlistan och dela JavaScript i moduler",
-          "description": "Lägg till sökning och statusfilter. Flytta gemensam data till machines.js och öppna med Live Server.",
+          "description": "Aktivera de befintliga sök- och statusfälten med JavaScript. Flytta gemensam data till machines.js och öppna med Live Server.",
           "files": [
             "app.js",
             "machines.js",
-            "maskiner.html",
-            "style.css"
+            "maskiner.html"
           ],
-          "commitSubject": "v4-03: Filtrera maskinlistan och dela JavaScript i moduler (kontaktformulär)"
+          "commitSubject": "v4-03: Filtrera maskinlistan och dela JavaScript i moduler (bild och veckofördelning)"
         },
         {
           "id": "v4-04",
@@ -140,7 +141,7 @@
             "machines.js",
             "maskiner.html"
           ],
-          "commitSubject": "v4-04: Undersök lärarens API och JSON-svar (kontaktformulär)",
+          "commitSubject": "v4-04: Undersök lärarens API och JSON-svar (bild och veckofördelning)",
           "teacherFiles": [
             "docs/API.md"
           ]
@@ -155,19 +156,18 @@
             "machines.js",
             "maskiner.html"
           ],
-          "commitSubject": "v4-05: Hämta maskiner med GET från det färdiga API:t (kontaktformulär)"
+          "commitSubject": "v4-05: Hämta maskiner med GET från det färdiga API:t (bild och veckofördelning)"
         },
         {
           "id": "v4-06",
           "title": "Spara nya maskiner med formulär och POST",
-          "description": "Bygg ett formulär med namn och typ och spara nya maskiner med POST. Skydda mot sparning före laddning och under väntan.",
+          "description": "Koppla det befintliga maskinformuläret till POST och spara nya maskiner. Skydda mot sparning före laddning och under väntan.",
           "files": [
             "api.js",
             "app.js",
-            "maskiner.html",
-            "style.css"
+            "maskiner.html"
           ],
-          "commitSubject": "v4-06: Spara nya maskiner med formulär och POST (kontaktformulär)"
+          "commitSubject": "v4-06: Spara nya maskiner med formulär och POST (bild och veckofördelning)"
         },
         {
           "id": "v4-07",
@@ -176,7 +176,7 @@
           "files": [
             "app.js"
           ],
-          "commitSubject": "v4-07: Visa validering väntan och sparfel (kontaktformulär)"
+          "commitSubject": "v4-07: Visa validering väntan och sparfel (bild och veckofördelning)"
         },
         {
           "id": "v4-08",
@@ -186,7 +186,7 @@
             "api.js",
             "app.js"
           ],
-          "commitSubject": "v4-08: Redigera maskiner via formuläret och PUT (kontaktformulär)"
+          "commitSubject": "v4-08: Redigera maskiner via formuläret och PUT (bild och veckofördelning)"
         },
         {
           "id": "v4-09",
@@ -196,7 +196,7 @@
             "app.js",
             "maskiner.html"
           ],
-          "commitSubject": "v4-09: Återställ redigeringsläget med Avbryt (kontaktformulär)"
+          "commitSubject": "v4-09: Återställ redigeringsläget med Avbryt (bild och veckofördelning)"
         },
         {
           "id": "v4-10",
@@ -206,7 +206,7 @@
             "api.js",
             "app.js"
           ],
-          "commitSubject": "v4-10: Spara maskinstatus med PATCH (kontaktformulär)"
+          "commitSubject": "v4-10: Spara maskinstatus med PATCH (bild och veckofördelning)"
         },
         {
           "id": "v4-11",
@@ -216,7 +216,7 @@
             "api.js",
             "app.js"
           ],
-          "commitSubject": "v4-11: Bekräfta och ta bort med DELETE (kontaktformulär)"
+          "commitSubject": "v4-11: Bekräfta och ta bort med DELETE (bild och veckofördelning)"
         },
         {
           "id": "v4-12",
@@ -226,7 +226,7 @@
             "app.js",
             "machines.js"
           ],
-          "commitSubject": "v4-12: Kontrollera hämtade uppgifter och säkra bildval (kontaktformulär)"
+          "commitSubject": "v4-12: Kontrollera hämtade uppgifter och säkra bildval (bild och veckofördelning)"
         },
         {
           "id": "v4-13",
@@ -237,7 +237,7 @@
             "app.js",
             "machines.js"
           ],
-          "commitSubject": "v4-13: Granska och prova hela projektets flöden (kontaktformulär)",
+          "commitSubject": "v4-13: Granska och prova hela projektets flöden (bild och veckofördelning)",
           "teacherFiles": [
             "docs/KVALITET.md",
             "tests/ui.test.cjs",

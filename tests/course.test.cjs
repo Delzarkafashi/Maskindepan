@@ -173,6 +173,43 @@ test('v1 innehåller första texterna och grundstil och v3 avslutar mobilanpassn
   assert.match(finalCss, /@media/);
 });
 
+test('v1 introducerar en lokal bild med beskrivande alternativtext', () => {
+  const ref = branchRef('v1');
+  const html = git('show', `${ref}:index.html`);
+  const image = (html.match(/<img\b[^>]*>/gi) || []).find(tag => /src="bilder\//.test(tag));
+  assert.ok(image, 'Vecka 1 ska visa en enkel lokal bild på startsidan');
+  assert.match(image, /alt="[^"\s][^"]*"/, 'Bilden behöver en beskrivande alt-text');
+  const source = image.match(/src="([^"]+)"/)[1];
+  assert.equal(git('cat-file', '-t', `${ref}:${source}`), 'blob', 'Bildfilen ska finnas i samma version');
+});
+
+test('v3 har färdig statisk HTML för maskinsidans kontroller före JavaScript', () => {
+  const html = git('show', `${branchRef('v3')}:maskiner.html`);
+  for (const id of ['search', 'status-filter', 'available-count', 'form-title', 'machine-form',
+                    'machine-name', 'machine-type', 'save-machine', 'cancel-edit', 'message']) {
+    assert.ok(html.includes(`id="${id}"`), `Vecka 3 ska förbereda ${id}`);
+  }
+  assert.match(html, /Byt status/, 'De statiska korten ska redan ha statusknappar');
+  for (const id of ['search', 'status-filter', 'machine-name', 'machine-type', 'save-machine']) {
+    const control = html.match(new RegExp(`<[^>]+\\bid="${id}"[^>]*>`));
+    assert.ok(control, `${id} saknas`);
+    assert.ok(/\bdisabled(?:\s|>|=)/.test(control[0]) || /<fieldset\b[^>]*\bdisabled/.test(html),
+      `${id} ska vara inaktiv innan dess JavaScript kopplas`);
+  }
+  assert.doesNotMatch(html, /<script\b/i, 'V3 visar gränssnittet utan JavaScript');
+});
+
+test('hela CSS-grunden är färdig i v3 och bevaras i alla v4-steg', () => {
+  const css = git('rev-parse', `${branchRef('v3')}:style.css`);
+  const history = commits(branchRef('v4'));
+  for (const step of manifest.weeks[3].steps) {
+    const match = history.find(commit => commit.subject === step.commitSubject);
+    assert.ok(match, `${step.id} saknar sin commit`);
+    assert.equal(git('rev-parse', `${match.hash}:style.css`), css,
+      `${step.id}: CSS ska vara färdig i vecka 3 så vecka 4 kan fokusera på JavaScript`);
+  }
+});
+
 test('v4 har API-anrop för att hämta, skapa, redigera, byta status och ta bort', () => {
   const ref = branchRef('v4');
   const api = git('show', `${ref}:api.js`);
