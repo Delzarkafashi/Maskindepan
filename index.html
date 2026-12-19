@@ -6,6 +6,7 @@
   <meta name="description" content="En övningswebbplats för att lära sig HTML, CSS och JavaScript.">
   <title>Hem | Maskindepån</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <a class="hoppa-till-innehall" href="#huvudinnehall">Hoppa till innehållet</a>
@@ -29,6 +30,8 @@
       <h1 id="startsida-rubrik">Rätt maskin för ditt bygge</h1>
       <p>Hos Maskindepån hittar du små maskiner för stora idéer.</p>
       <p>Den här webbplatsen är en kursövning. Inga riktiga bokningar görs.</p>
+      <p id="start-meddelande" role="status">Programmet visar snart ett enkelt hyresexempel här.</p>
+      <p id="lager-meddelande" role="status">Vi räknar de lediga exemplen med JavaScript.</p>
       <a class="knapp" href="maskiner.html">Se våra maskiner</a>
     </section>
 
@@ -57,6 +60,12 @@
         <li>Planera hur materialet ska flyttas.</li>
         <li>Läs alltid maskinens säkerhetsanvisningar vid riktig användning.</li>
       </ul>
+    </section>
+
+    <section class="ovningsruta" aria-labelledby="tips-rubrik">
+      <h2 id="tips-rubrik">Prova ett maskintips</h2>
+      <button class="knapp" id="tips-knapp" type="button">Visa dagens tips</button>
+      <p id="tips-text" role="status">Tryck på knappen för att visa ett lokalt tips.</p>
     </section>
   </main>
 

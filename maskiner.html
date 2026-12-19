@@ -6,6 +6,7 @@
   <meta name="description" content="En övningswebbplats för att lära sig HTML, CSS och JavaScript.">
   <title>Maskiner | Maskindepån</title>
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <a class="hoppa-till-innehall" href="#huvudinnehall">Hoppa till innehållet</a>
@@ -32,6 +33,7 @@
 
     <section aria-labelledby="maskinlista-rubrik">
       <h2 id="maskinlista-rubrik">Maskinlistan</h2>
+      <p id="antal-meddelande" role="status">Här finns tre maskiner att undersöka.</p>
 
       <ul class="maskinlista" id="maskinlista">
         <li class="maskinkort">
@@ -56,6 +58,7 @@
           <p class="status status-ledig">Ledig</p>
         </li>
       </ul>
+      <p class="information" id="resultat-meddelande" role="status">Välj en maskin i listan för att visa ett prisexempel.</p>
     </section>
 
     <section aria-labelledby="pris-information">

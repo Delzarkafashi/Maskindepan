@@ -1,6 +1,6 @@
 # Maskindepån – fyra veckor
 
-Vecka 2: CSS – formgivning och responsivitet.
+Vecka 3: JavaScript – grunder, DOM och händelser.
 
 Öppna index.html i webbläsaren. Alla exempel och bilder är lokala. Inga uppgifter skickas eller lagras. Den lokala datan återställs vid omladdning.
 
