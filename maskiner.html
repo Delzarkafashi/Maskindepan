@@ -33,6 +33,23 @@
 
     <section aria-labelledby="maskinlista-rubrik">
       <h2 id="maskinlista-rubrik">Maskinlistan</h2>
+
+      <div class="filterrad">
+        <div>
+          <label for="sokfalt">Sök efter namn eller typ</label>
+          <input id="sokfalt" type="search" placeholder="Till exempel grävmaskin">
+        </div>
+
+        <div>
+          <label for="statusfilter">Visa status</label>
+          <select id="statusfilter">
+            <option value="alla">Alla maskiner</option>
+            <option value="ledig">Lediga</option>
+            <option value="uthyrd">Uthyrda</option>
+          </select>
+        </div>
+        <button class="knapp" id="rensa-sokning" type="button">Rensa sökning</button>
+      </div>
       <p id="antal-meddelande" role="status">Här finns tre maskiner att undersöka.</p>
 
       <ul class="maskinlista" id="maskinlista">
@@ -58,7 +75,39 @@
           <p class="status status-ledig">Ledig</p>
         </li>
       </ul>
+      <p id="tom-lista" hidden>Inga maskiner matchar dina val.</p>
       <p class="information" id="resultat-meddelande" role="status">Välj en maskin i listan för att visa ett prisexempel.</p>
+    </section>
+
+    <section class="ovningsruta" aria-labelledby="ny-maskin-rubrik">
+      <h2 id="ny-maskin-rubrik">Lägg till en övningsmaskin</h2>
+      <p id="ny-maskin-hjalp">Maskinen läggs bara i sidans lokala lista. Den försvinner när sidan laddas om.</p>
+
+      <form class="formular" id="ny-maskin-formular" aria-describedby="ny-maskin-hjalp" novalidate>
+        <div class="formularfalt">
+          <label for="maskin-namn">Maskinens namn</label>
+          <input id="maskin-namn" name="maskinnamn" type="text" required minlength="2" maxlength="60">
+        </div>
+
+        <div class="formularfalt">
+          <label for="maskin-typ">Typ av maskin</label>
+          <select id="maskin-typ" name="maskintyp" required>
+            <option value="">Välj en typ</option>
+            <option value="Grävmaskin">Grävmaskin</option>
+            <option value="Hjullastare">Hjullastare</option>
+            <option value="Dumper">Dumper</option>
+          </select>
+        </div>
+
+        <div class="formularfalt">
+          <label for="maskin-pris">Pris per dag i kronor</label>
+          <input id="maskin-pris" name="maskinpris" type="number" min="1" step="1" required>
+        </div>
+
+        <button class="knapp" type="submit">Lägg till maskin</button>
+        <p id="ny-maskin-fel" role="alert"></p>
+        <p id="ny-maskin-meddelande" role="status"></p>
+      </form>
     </section>
 
     <section aria-labelledby="pris-information">

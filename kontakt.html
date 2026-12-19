@@ -35,9 +35,8 @@
     <section aria-labelledby="formular-rubrik">
       <h2 id="formular-rubrik">Din övningsförfrågan</h2>
       <p id="kontakt-hjalp">Använd påhittade uppgifter. Inget skickas eller sparas.</p>
-      <p>Skicka-knappen aktiveras när vi skriver formulärets JavaScript i vecka 4.</p>
 
-      <form class="formular" id="kontaktformular" aria-describedby="kontakt-hjalp">
+      <form class="formular" id="kontaktformular" aria-describedby="kontakt-hjalp" novalidate>
         <fieldset>
           <legend>Dina uppgifter</legend>
 
@@ -72,7 +71,8 @@
           </div>
         </fieldset>
 
-        <button class="knapp" type="submit" disabled>Prova förfrågan</button>
+        <button class="knapp" type="submit">Prova förfrågan</button>
+        <p id="kontakt-meddelande" role="status"></p>
       </form>
     </section>
   </main>

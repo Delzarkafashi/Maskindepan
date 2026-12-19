@@ -76,12 +76,32 @@ if (lagerMeddelande !== null) {
   lagerMeddelande.textContent = "Det finns " + raknaLediga(maskiner) + " lediga maskiner i vårt exempel.";
 }
 
+// Vecka 4: värdena beskriver användarens nuvarande urval.
+const valdaFilter = {
+  soktext: "",
+  status: "alla"
+};
+
 // Element kan saknas eftersom samma JavaScript används på tre sidor.
 const maskinLista = document.querySelector("#maskinlista");
 const antalMeddelande = document.querySelector("#antal-meddelande");
 const resultatMeddelande = document.querySelector("#resultat-meddelande");
 const tipsKnapp = document.querySelector("#tips-knapp");
 const tipsText = document.querySelector("#tips-text");
+
+
+const tomLista = document.querySelector("#tom-lista");
+const sokfalt = document.querySelector("#sokfalt");
+const rensaKnapp = document.querySelector("#rensa-sokning");
+const statusFilter = document.querySelector("#statusfilter");
+const nyMaskinFormular = document.querySelector("#ny-maskin-formular");
+const maskinNamn = document.querySelector("#maskin-namn");
+const maskinTyp = document.querySelector("#maskin-typ");
+const maskinPris = document.querySelector("#maskin-pris");
+const nyMaskinFel = document.querySelector("#ny-maskin-fel");
+const nyMaskinMeddelande = document.querySelector("#ny-maskin-meddelande");
+const kontaktFormular = document.querySelector("#kontaktformular");
+const kontaktMeddelande = document.querySelector("#kontakt-meddelande");
 
 // Ett klick ändrar texten på startsidan.
 if (tipsKnapp !== null && tipsText !== null) {
@@ -154,8 +174,154 @@ function visaMaskiner(lista) {
   if (antalMeddelande !== null) {
     antalMeddelande.textContent = "Visar " + lista.length + " maskiner.";
   }
+
+  if (tomLista !== null) {
+    tomLista.hidden = lista.length > 0;
+  }
+}
+
+// Två enkla villkor avgör om en maskin ska vara med i urvalet.
+function filtreraMaskiner() {
+  const soktext = valdaFilter.soktext.toLowerCase().trim();
+
+  return maskiner.filter(function (maskin) {
+    const beskrivning = (maskin.namn + " " + maskin.typ).toLowerCase();
+    const matcharText = beskrivning.includes(soktext);
+    const matcharStatus = valdaFilter.status === "alla" ||
+      maskin.status === valdaFilter.status;
+
+    return matcharText && matcharStatus;
+  });
+}
+
+// input körs när texten ändras, utan att formuläret behöver skickas.
+if (sokfalt !== null) {
+  sokfalt.addEventListener("input", function () {
+    valdaFilter.soktext = sokfalt.value;
+    visaMaskiner(filtreraMaskiner());
+  });
+}
+
+// Rensa bara söktexten. Det valda statusfiltret behålls.
+if (rensaKnapp !== null && sokfalt !== null) {
+  rensaKnapp.addEventListener("click", function () {
+    valdaFilter.soktext = "";
+    sokfalt.value = "";
+    visaMaskiner(filtreraMaskiner());
+  });
+}
+
+// change passar när användaren väljer ett nytt alternativ.
+if (statusFilter !== null) {
+  statusFilter.addEventListener("change", function () {
+    valdaFilter.status = statusFilter.value;
+    visaMaskiner(filtreraMaskiner());
+  });
+}
+
+function bildForTyp(typ) {
+  if (typ === "Grävmaskin") {
+    return "assets/images/gravmaskin.svg";
+  }
+
+  if (typ === "Dumper") {
+    return "assets/images/dumper.svg";
+  }
+
+  return "assets/images/hjullastare.svg";
+}
+
+// Validering lämnar ett komplett objekt eller null.
+function lasNyMaskin() {
+  if (nyMaskinFormular === null || maskinNamn === null ||
+      maskinTyp === null || maskinPris === null || nyMaskinFel === null) {
+    return null;
+  }
+
+  nyMaskinFel.textContent = "";
+
+  if (!nyMaskinFormular.checkValidity()) {
+    nyMaskinFel.textContent = "Kontrollera namn, maskintyp och pris.";
+    nyMaskinFormular.reportValidity();
+    return null;
+  }
+
+  const namn = maskinNamn.value.trim();
+  const typ = maskinTyp.value;
+  const pris = Number(maskinPris.value);
+
+  if (namn.length < 2) {
+    nyMaskinFel.textContent = "Namnet behöver minst två tecken som inte bara är blanksteg.";
+    maskinNamn.focus();
+    return null;
+  }
+
+  if (!Number.isFinite(pris) || pris < 1) {
+    nyMaskinFel.textContent = "Priset behöver vara ett positivt tal.";
+    maskinPris.focus();
+    return null;
+  }
+
+  return {
+    id: maskiner.length + 1,
+    namn: namn,
+    typ: typ,
+    prisPerDag: pris,
+    status: "ledig",
+    bild: bildForTyp(typ),
+    alt: "Illustration av en " + typ.toLowerCase() + "."
+  };
+}
+
+// Vi lägger bara till i sidans array. Omladdning återställer exemplen.
+if (nyMaskinFormular !== null) {
+  nyMaskinFormular.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const nyMaskin = lasNyMaskin();
+
+    if (nyMaskin === null) {
+      return;
+    }
+
+    maskiner.push(nyMaskin);
+    nyMaskinFormular.reset();
+
+    valdaFilter.soktext = "";
+    valdaFilter.status = "alla";
+
+    if (sokfalt !== null) {
+      sokfalt.value = "";
+    }
+
+    if (statusFilter !== null) {
+      statusFilter.value = "alla";
+    }
+
+    visaMaskiner(filtreraMaskiner());
+
+    if (nyMaskinMeddelande !== null) {
+      nyMaskinMeddelande.textContent = nyMaskin.namn +
+        " har lagts till. Nu visas alla maskiner. Listan återställs vid omladdning.";
+    }
+  });
+}
+
+// Kontaktövningen visar bara lokal återkoppling.
+if (kontaktFormular !== null && kontaktMeddelande !== null) {
+  kontaktFormular.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    if (!kontaktFormular.checkValidity()) {
+      kontaktMeddelande.textContent = "Kontrollera formulärets markerade fält.";
+      kontaktFormular.reportValidity();
+      return;
+    }
+
+    kontaktMeddelande.textContent = "Formuläret är korrekt ifyllt. Det här är en övning, så inget har skickats eller sparats.";
+  });
 }
 
 if (maskinLista !== null) {
-  visaMaskiner(maskiner);
+  visaMaskiner(filtreraMaskiner());
 }

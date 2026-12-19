@@ -1,6 +1,6 @@
 # Maskindepån – fyra veckor
 
-Vecka 3: JavaScript – grunder, DOM och händelser.
+Vecka 4: Lokal maskinlista – sökning, statusfilter och formulär.
 
 Öppna index.html i webbläsaren. Alla exempel och bilder är lokala. Inga uppgifter skickas eller lagras. Den lokala datan återställs vid omladdning.
 

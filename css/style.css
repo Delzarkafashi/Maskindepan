@@ -289,3 +289,26 @@ textarea:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+
+/* Vecka 4 återanvänder Grid för sök- och statusfälten. */
+.filterrad {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.filterrad label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.filterrad button {
+  justify-self: start;
+}
+
+@media (max-width: 560px) {
+  .filterrad {
+    grid-template-columns: 1fr;
+  }
+}
