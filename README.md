@@ -4,9 +4,9 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v1 – Struktur och navigation
 
-Aktuellt kodsteg: **v1-01 – Skapa tre sidstommar och koppla deras filer**.
+Aktuellt kodsteg: **v1-02 – Koppla ihop sidstommarna med en gemensam meny**.
 
-Skapa index.html, maskiner.html och kontakt.html med head, header, nav, main och footer. Koppla CSS och en ännu tom JavaScript-fil.
+Länka mellan Hem, Maskiner och Kontakt. Sidområdena kan vara tomma; prova att byta sida och hitta tillbaka.
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. Använd menyn för att öppna Maskiner och Kontakt.
 
