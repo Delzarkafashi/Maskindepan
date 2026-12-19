@@ -4,9 +4,9 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v4 – JavaScript och hela API-flödet
 
-Aktuellt kodsteg: **v4-01 – Aktivera maskinernas statusknappar med JavaScript**.
+Aktuellt kodsteg: **v4-02 – Skapa samma maskinkort från en lokal array**.
 
-Börja med variabler, villkor och klickhändelser. Koppla de befintliga HTML-korten med en loop och visa en räknare. Ändringar är lokala.
+Beskriv samma tre maskiner som objekt i en array och skapa kort med DOM. Behåll utseende, räknare och lokala statusknappar.
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. Använd menyn för att öppna Maskiner och Kontakt.
 
