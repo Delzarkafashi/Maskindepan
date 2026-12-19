@@ -4,11 +4,11 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v4 – JavaScript och hela API-flödet
 
-Aktuellt kodsteg: **v4-02 – Skapa samma maskinkort från en lokal array**.
+Aktuellt kodsteg: **v4-03 – Sök och filtrera lokal data i JavaScript-moduler**.
 
-Beskriv samma tre maskiner som objekt i en array och skapa kort med DOM. Behåll utseende, räknare och lokala statusknappar.
+Lägg till sökfält och statusval. Samla lokal data och gemensamma värden i en modul och öppna med Live Server.
 
-Öppna `index.html` direkt i webbläsaren eller med Live Server. Använd menyn för att öppna Maskiner och Kontakt.
+Öppna `index.html` med Live Server. Från detta steg använder JavaScript moduler och behöver HTTP. Maskinlistan är fortfarande lokal.
 
 ## Veckoplanering
 
