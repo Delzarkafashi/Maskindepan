@@ -109,6 +109,25 @@ button {
   cursor: pointer;
 }
 
+.filters {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 16px;
+  margin: 20px 0;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input, select {
+  font: inherit;
+  padding: 8px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
 
 /* Kontaktformuläret får innehåll och grundstil i vecka 2. */
 .contact-form {
