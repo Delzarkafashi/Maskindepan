@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Gul dumper</title>
+  <desc id="desc">En gul leddumper med stor tippflak, sex kraftiga hjul och en mörk förarhytt på en ljus arbetsplats.</desc>
+  <defs>
+    <linearGradient id="body" x2="0" y2="1"><stop stop-color="#f2c347"/><stop offset="1" stop-color="#d8a025"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#506d64"/><stop offset="1" stop-color="#243c36"/></linearGradient>
+  </defs>
+  <path fill="#f1efe8" d="M0 0h640v400H0z"/>
+  <circle cx="486" cy="126" r="72" fill="#e9e6db"/>
+  <path d="M0 291h640v109H0z" fill="#e8e5dd"/>
+  <path d="M35 291h571M464 307h122M44 325h65" stroke="#d7d4cb" stroke-width="2"/>
+  <ellipse cx="323" cy="331" rx="245" ry="17" fill="#d3d0c6"/>
+  <path d="M92 235q0-20 20-20h58l15-60h73l23 90h54v41H92z" fill="url(#body)"/>
+  <path d="m192 165-11 58h81l-17-58z" fill="url(#glass)"/>
+  <path d="m198 171-9 44h20v-44z" fill="#91a396" opacity=".5"/>
+  <path d="M219 163v62m-39 6h86" stroke="#2c4135" stroke-width="5"/>
+  <path d="M185 154h74" stroke="#424b35" stroke-width="7" stroke-linecap="round"/>
+  <rect x="211" y="142" width="13" height="9" rx="3" fill="#de8b28"/>
+  <path d="M98 258h213v28H98z" fill="#b78622"/>
+  <path d="M107 229h47v20h-47z" fill="#b38c35"/>
+  <path d="M114 232v14m9-14v14m9-14v14m9-14v14" stroke="#5b5536" stroke-width="3"/>
+  <path d="M273 234v-45h-9" fill="none" stroke="#374635" stroke-width="7"/>
+  <path d="m304 164 247-17-19 93-194 18z" fill="url(#body)"/>
+  <path d="m301 157 255-18 1 16-253 19z" fill="#f7cb56"/>
+  <path d="m313 176 20 57 194-18 13-54z" fill="#d69b24"/>
+  <path d="m334 258 198-18-6 20-189 20z" fill="#a47822"/>
+  <path d="m363 176 13 55m43-59 8 55m43-58 3 55m45-60-3 56" stroke="#edb53b" stroke-width="9"/>
+  <path d="M305 264h231v21H305z" fill="#514e36"/>
+  <path d="m301 258 35 14" stroke="#383f2f" stroke-width="15"/>
+  <g fill="#28352c" stroke="#1d2b22" stroke-width="3"><circle cx="158" cy="286" r="47"/><circle cx="386" cy="286" r="47"/><circle cx="493" cy="286" r="47"/></g>
+  <g fill="none" stroke="#485044" stroke-width="7" stroke-dasharray="10 9"><circle cx="158" cy="286" r="38"/><circle cx="386" cy="286" r="38"/><circle cx="493" cy="286" r="38"/></g>
+  <g fill="#d3a33c"><circle cx="158" cy="286" r="23"/><circle cx="386" cy="286" r="23"/><circle cx="493" cy="286" r="23"/></g>
+  <g fill="#8d7337"><circle cx="158" cy="286" r="9"/><circle cx="386" cy="286" r="9"/><circle cx="493" cy="286" r="9"/></g>
+  <path d="M111 249q48-35 95 0" fill="none" stroke="#e8b330" stroke-width="11"/>
+  <rect x="229" y="237" width="17" height="4" rx="2" fill="#4b5134"/>
+  <rect x="92" y="243" width="10" height="8" rx="2" fill="#e9ddab"/>
+</svg>
