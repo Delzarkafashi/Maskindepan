@@ -1,6 +1,6 @@
 # Maskindepån – fyra veckor
 
-Vecka 1: HTML – struktur och tillgängligt innehåll.
+Vecka 2: CSS – formgivning och responsivitet.
 
 Öppna index.html i webbläsaren. Alla exempel och bilder är lokala. Inga uppgifter skickas eller lagras. Den lokala datan återställs vid omladdning.
 
