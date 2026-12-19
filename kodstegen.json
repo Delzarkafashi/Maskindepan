@@ -6,254 +6,227 @@
     {
       "id": "v1",
       "week": 1,
-      "title": "Stomme, innehåll och ett första klick",
-      "description": "Filstruktur, head, header, main, footer, grundläggande CSS och en klickhändelse.",
+      "title": "Struktur och navigation",
+      "description": "Skapa sidor, koppla filer och länka mellan sidornas tomma områden.",
       "steps": [
         {
           "id": "v1-01",
-          "title": "Lägg grunden med filer head och tre sidområden",
-          "description": "Skapa och koppla index.html, css/style.css och js/app.js. Lägg sidinformation i head och rubriker i header, main och footer.",
+          "title": "Skapa tre sidstommar och koppla deras filer",
+          "description": "Skapa index.html, maskiner.html och kontakt.html med head, header, nav, main och footer. Koppla CSS och en ännu tom JavaScript-fil.",
           "files": [
             "css/style.css",
             "index.html",
-            "js/app.js"
+            "js/app.js",
+            "kontakt.html",
+            "maskiner.html"
           ],
-          "commitSubject": "v1-01: Lägg grunden med filer head och tre sidområden"
+          "commitSubject": "v1-01: Skapa tre sidstommar och koppla deras filer"
         },
         {
           "id": "v1-02",
-          "title": "Fyll första textsidan och koppla ett statusklick",
-          "description": "Fyll header med en beskrivning, main med en textmaskin och footer med e-post. Lägg till grundstil och ett enkelt klick som växlar maskinens status.",
+          "title": "Koppla ihop sidstommarna med en gemensam meny",
+          "description": "Länka mellan Hem, Maskiner och Kontakt. Sidområdena kan vara tomma; prova att byta sida och hitta tillbaka.",
           "files": [
-            "css/style.css",
             "index.html",
-            "js/app.js"
+            "kontakt.html",
+            "maskiner.html"
           ],
-          "commitSubject": "v1-02: Fyll första textsidan och koppla ett statusklick"
+          "commitSubject": "v1-02: Koppla ihop sidstommarna med en gemensam meny"
         }
       ]
     },
     {
       "id": "v2",
       "week": 2,
-      "title": "Bildkort och tre maskiner",
-      "description": "Bilder, navigation, boxmodellen, HTML-kort, loopar och en räknare.",
+      "title": "Hårdkodat innehåll och enkel CSS",
+      "description": "Rubriker, text, bilder, maskinkort, färger, typsnitt och avstånd.",
       "steps": [
         {
           "id": "v2-01",
-          "title": "Utforma bildkort och navigationslänkar",
-          "description": "Lägg till maskinbild, kortstil och navigation till den befintliga textsidan. Behåll statusknappen och kontakten.",
-          "files": [
-            "css/style.css",
-            "index.html"
-          ],
-          "commitSubject": "v2-01: Utforma bildkort och navigationslänkar"
-        },
-        {
-          "id": "v2-02",
-          "title": "Utöka de staplade korten och räkna deras status",
-          "description": "Utöka HTML till tre kort i en kolumn. Koppla deras knappar med en loop och visa hur många maskiner som är tillgängliga.",
+          "title": "Fyll sidorna med innehåll och ett hårdkodat bildkort",
+          "description": "Lägg namn och text i header och main, kontakt i footer samt en maskin med bild på maskinsidan. Börja med enkel CSS.",
           "files": [
             "css/style.css",
             "index.html",
-            "js/app.js"
+            "kontakt.html",
+            "maskiner.html"
           ],
-          "commitSubject": "v2-02: Utöka de staplade korten och räkna deras status"
+          "commitSubject": "v2-01: Fyll sidorna med innehåll och ett hårdkodat bildkort"
+        },
+        {
+          "id": "v2-02",
+          "title": "Utöka HTML-listan till tre statiska maskinkort",
+          "description": "Skriv ytterligare två maskiner direkt i HTML och utveckla kortens enkla stil. Statusknapparna är ännu inaktiva.",
+          "files": [
+            "maskiner.html"
+          ],
+          "commitSubject": "v2-02: Utöka HTML-listan till tre statiska maskinkort"
         }
       ]
     },
     {
       "id": "v3",
       "week": 3,
-      "title": "Responsivt rutnät och lokal data",
-      "description": "Flexbox, Grid, media queries, arrayer, objekt, funktioner och DOM.",
+      "title": "Layout med Flexbox Grid och mobilanpassning",
+      "description": "Placering, rutnät, flexibla bilder, media queries och olika skärmstorlekar.",
       "steps": [
         {
           "id": "v3-01",
-          "title": "Anpassa kortens rutnät och navigation till skärmstorleken",
-          "description": "Anpassa de befintliga kortens kolumner med Grid och media queries och förbättra navigationens layout.",
+          "title": "Placera menyn med Flexbox och korten med Grid",
+          "description": "Ändra layouten i CSS medan innehållet ligger kvar i HTML. Ordna navigation och maskinernas rutnät.",
           "files": [
             "css/style.css"
           ],
-          "commitSubject": "v3-01: Anpassa kortens rutnät och navigation till skärmstorleken"
+          "commitSubject": "v3-01: Placera menyn med Flexbox och korten med Grid"
         },
         {
           "id": "v3-02",
-          "title": "Bygg de befintliga korten från JavaScript-objekt",
-          "description": "Samla samma tre maskiner som hårdkodade objekt i en array och skapa kort med DOM. Behåll utseendet, räknaren och knapparna.",
+          "title": "Anpassa sidornas layout för mobil och dator",
+          "description": "Använd media queries och flexibla bilder. Prova menyn, korten och tangentbordsfokus på smala och breda skärmar.",
           "files": [
-            "index.html",
-            "js/app.js"
+            "css/style.css"
           ],
-          "commitSubject": "v3-02: Bygg de befintliga korten från JavaScript-objekt"
+          "commitSubject": "v3-02: Anpassa sidornas layout för mobil och dator"
         }
       ]
     },
     {
       "id": "v4",
       "week": 4,
-      "title": "Sökning, filtrering och moduler",
-      "description": "Inmatningsfält, filtrering, händelser och JavaScript-moduler.",
+      "title": "JavaScript och hela API-flödet",
+      "description": "DOM, händelser, lokal data, sökning, moduler, JSON, GET, POST, PUT, PATCH, DELETE och kvalitet.",
       "steps": [
         {
           "id": "v4-01",
-          "title": "Filtrera maskiner med sökning och statusval",
-          "description": "Lägg till synligt sökfält och statusval, enkel CSS och händelser som filtrerar den lokala listan.",
-          "files": [
-            "css/style.css",
-            "index.html",
-            "js/app.js"
-          ],
-          "commitSubject": "v4-01: Filtrera maskiner med sökning och statusval"
-        },
-        {
-          "id": "v4-02",
-          "title": "Dela lokal maskindata och rendering mellan moduler",
-          "description": "Flytta den hårdkodade datan och gemensamma värden till en modul. Behåll samma funktion och öppna sidan med Live Server.",
+          "title": "Aktivera maskinernas statusknappar med JavaScript",
+          "description": "Börja med variabler, villkor och klickhändelser. Koppla de befintliga HTML-korten med en loop och visa en räknare. Ändringar är lokala.",
           "files": [
             "index.html",
             "js/app.js",
-            "js/machines.js"
+            "kontakt.html",
+            "maskiner.html"
           ],
-          "commitSubject": "v4-02: Dela lokal maskindata och rendering mellan moduler"
-        }
-      ]
-    },
-    {
-      "id": "v5",
-      "week": 5,
-      "title": "Mock-API, JSON och GET",
-      "description": "REST, HTTP, GET, JSON, fetch, async/await och laddfel.",
-      "steps": [
+          "commitSubject": "v4-01: Aktivera maskinernas statusknappar med JavaScript"
+        },
         {
-          "id": "v5-01",
-          "title": "Utforska GET och JSON på den färdiga API-servern",
-          "description": "Starta utbildarens färdiga server och öppna /api/machines i webbläsaren. Läs JSON-svaret och HTTP-status; frontend använder ännu den lokala datan.",
+          "id": "v4-02",
+          "title": "Skapa samma maskinkort från en lokal array",
+          "description": "Beskriv samma tre maskiner som objekt i en array och skapa kort med DOM. Behåll utseende, räknare och lokala statusknappar.",
+          "files": [
+            "js/app.js",
+            "maskiner.html"
+          ],
+          "commitSubject": "v4-02: Skapa samma maskinkort från en lokal array"
+        },
+        {
+          "id": "v4-03",
+          "title": "Sök och filtrera lokal data i JavaScript-moduler",
+          "description": "Lägg till sökfält och statusval. Samla lokal data och gemensamma värden i en modul och öppna med Live Server.",
+          "files": [
+            "css/style.css",
+            "js/app.js",
+            "js/machines.js",
+            "maskiner.html"
+          ],
+          "commitSubject": "v4-03: Sök och filtrera lokal data i JavaScript-moduler"
+        },
+        {
+          "id": "v4-04",
+          "title": "Läs JSON från utbildarens färdiga mock-API",
+          "description": "Starta den förberedda servern och öppna /api/machines. Läs GET-svaret och dess JSON; frontend använder ännu lokal data.",
           "files": [
             "docs/API.md",
             "package.json"
           ],
-          "commitSubject": "v5-01: Utforska GET och JSON på den färdiga API-servern"
+          "commitSubject": "v4-04: Läs JSON från utbildarens färdiga mock-API"
         },
         {
-          "id": "v5-02",
-          "title": "Låt frontend läsa API-listan med fetch",
-          "description": "Koppla GET till listan med fetch, async/await och startfunktion. Visa ett begripligt laddfel med try/catch.",
+          "id": "v4-05",
+          "title": "Hämta maskiner från API med fetch och GET",
+          "description": "Ersätt den lokala maskinlistan med GET. Använd async/await och visa ett begripligt fel om listan inte kan hämtas.",
           "files": [
-            "index.html",
             "js/api.js",
             "js/app.js",
-            "js/machines.js"
+            "js/machines.js",
+            "maskiner.html"
           ],
-          "commitSubject": "v5-02: Låt frontend läsa API-listan med fetch"
-        }
-      ]
-    },
-    {
-      "id": "v6",
-      "week": 6,
-      "title": "Lägga till med formulär",
-      "description": "Formulär, användarinmatning, POST, validering, vänteläge och återkoppling.",
-      "steps": [
+          "commitSubject": "v4-05: Hämta maskiner från API med fetch och GET"
+        },
         {
-          "id": "v6-01",
-          "title": "Koppla maskinformuläret till POST med grundskydd",
-          "description": "Bygg formuläret för namn och typ och skapa en maskin via POST. Skydda mot sparning före laddning och medan ett anrop pågår.",
+          "id": "v4-06",
+          "title": "Lägg till maskiner med formulär och POST",
+          "description": "Bygg ett formulär med namn och typ. Spara med POST och skydda mot sparning före laddning och under väntande anrop.",
           "files": [
             "css/style.css",
-            "index.html",
             "js/api.js",
-            "js/app.js"
+            "js/app.js",
+            "maskiner.html"
           ],
-          "commitSubject": "v6-01: Koppla maskinformuläret till POST med grundskydd"
+          "commitSubject": "v4-06: Lägg till maskiner med formulär och POST"
         },
         {
-          "id": "v6-02",
-          "title": "Validera inmatning och återkoppla säkert vid sparning",
-          "description": "Trimma och validera namn, visa väntan och API-fel och återställ formulär och filter först efter lyckat sparande.",
+          "id": "v4-07",
+          "title": "Validera formuläret och behåll uppgifter vid fel",
+          "description": "Trimma namn, kontrollera inmatning och visa väntan och API-fel. Återställ formulär och filter först efter lyckat sparande.",
           "files": [
             "js/app.js"
           ],
-          "commitSubject": "v6-02: Validera inmatning och återkoppla säkert vid sparning"
-        }
-      ]
-    },
-    {
-      "id": "v7",
-      "week": 7,
-      "title": "Redigera med samma formulär",
-      "description": "PUT, redigeringstillstånd, återställning och fokus.",
-      "steps": [
-        {
-          "id": "v7-01",
-          "title": "Spara redigerade maskinuppgifter med PUT",
-          "description": "Fyll det befintliga formuläret med vald maskin och spara ändringar med PUT. Bygg vidare direkt på POST-formulärets kod.",
-          "files": [
-            "js/api.js",
-            "js/app.js"
-          ],
-          "commitSubject": "v7-01: Spara redigerade maskinuppgifter med PUT"
+          "commitSubject": "v4-07: Validera formuläret och behåll uppgifter vid fel"
         },
         {
-          "id": "v7-02",
-          "title": "Återställ redigering och fokus med en avbrytknapp",
-          "description": "Lägg till Avbryt och återställ redigeringsläge, fält, rubrik, knapptext och fokus så formuläret kan användas för nästa maskin.",
-          "files": [
-            "index.html",
-            "js/app.js"
-          ],
-          "commitSubject": "v7-02: Återställ redigering och fokus med en avbrytknapp"
-        }
-      ]
-    },
-    {
-      "id": "v8",
-      "week": 8,
-      "title": "Spara status och ta bort",
-      "description": "PATCH, DELETE, HTTP-svar och bekräftelse.",
-      "steps": [
-        {
-          "id": "v8-01",
-          "title": "Ersätt lokala statusbyten med PATCH till API",
-          "description": "Låt den befintliga statusknappen skicka PATCH. Uppdatera listan när svaret kommer och behåll tidigare data vid fel.",
+          "id": "v4-08",
+          "title": "Redigera maskiner med samma formulär och PUT",
+          "description": "Fyll formuläret med vald maskin och spara ändringar med PUT. Bygg vidare på det befintliga POST-formuläret.",
           "files": [
             "js/api.js",
             "js/app.js"
           ],
-          "commitSubject": "v8-01: Ersätt lokala statusbyten med PATCH till API"
+          "commitSubject": "v4-08: Redigera maskiner med samma formulär och PUT"
         },
         {
-          "id": "v8-02",
-          "title": "Radera maskiner via DELETE efter bekräftelse",
-          "description": "Bekräfta borttagning och skicka DELETE. Hantera ett tomt 204-svar och uppdatera lista, räknare och eventuell redigering efter lyckat anrop.",
+          "id": "v4-09",
+          "title": "Avbryt redigering och återställ formulärets fokus",
+          "description": "Lägg till Avbryt och återställ fält, rubrik, knapptext och redigeringsläge. Flytta fokus till namn-fältet.",
+          "files": [
+            "js/app.js",
+            "maskiner.html"
+          ],
+          "commitSubject": "v4-09: Avbryt redigering och återställ formulärets fokus"
+        },
+        {
+          "id": "v4-10",
+          "title": "Spara statusknappens ändringar med PATCH",
+          "description": "Ersätt lokala statusbyten med PATCH. Uppdatera listan efter lyckat svar och behåll tidigare status vid fel.",
           "files": [
             "js/api.js",
             "js/app.js"
           ],
-          "commitSubject": "v8-02: Radera maskiner via DELETE efter bekräftelse"
-        }
-      ]
-    },
-    {
-      "id": "v9",
-      "week": 9,
-      "title": "Säkerhet och kvalitet",
-      "description": "Kontroll av extern data, säker text, testning, AI-granskning och orientering om ramverk.",
-      "steps": [
+          "commitSubject": "v4-10: Spara statusknappens ändringar med PATCH"
+        },
         {
-          "id": "v9-01",
-          "title": "Avvisa ogiltiga maskindata och välj säkra bildkällor",
-          "description": "Validera API-listan före visning och välj bilder från den egna listan. Visa inmatad och extern text med textContent.",
+          "id": "v4-11",
+          "title": "Ta bort maskiner med bekräftelse och DELETE",
+          "description": "Bekräfta borttagning och hantera API:ts tomma 204-svar. Uppdatera lista, räknare och eventuell redigering.",
+          "files": [
+            "js/api.js",
+            "js/app.js"
+          ],
+          "commitSubject": "v4-11: Ta bort maskiner med bekräftelse och DELETE"
+        },
+        {
+          "id": "v4-12",
+          "title": "Kontrollera API-data och visa text och bilder säkert",
+          "description": "Validera hämtade maskiner, välj bilder från den egna listan och visa användarens och API:ts text med textContent.",
           "files": [
             "js/app.js",
             "js/machines.js"
           ],
-          "commitSubject": "v9-01: Avvisa ogiltiga maskindata och välj säkra bildkällor"
+          "commitSubject": "v4-12: Kontrollera API-data och visa text och bilder säkert"
         },
         {
-          "id": "v9-02",
-          "title": "Kvalitetskontrollera slutflödet och värdera AI-förslag",
-          "description": "Prova hela sidan och granska ett litet AI-förslag. Utbildaren kör tester för API, veckogrenar och webbläsare.",
+          "id": "v4-13",
+          "title": "Prova fyraveckorsprojektets flöden och granska kvalitet",
+          "description": "Prova navigation, mobil, formulär och hela API-flödet. Granska ett litet AI-förslag och kör utbildarens färdiga kontroller.",
           "files": [
             "docs/KVALITET.md",
             "mock-api/server.test.js",
@@ -262,7 +235,7 @@
             "tests/course.test.cjs",
             "tests/ui.test.cjs"
           ],
-          "commitSubject": "v9-02: Kvalitetskontrollera slutflödet och värdera AI-förslag"
+          "commitSubject": "v4-13: Prova fyraveckorsprojektets flöden och granska kvalitet"
         }
       ]
     }

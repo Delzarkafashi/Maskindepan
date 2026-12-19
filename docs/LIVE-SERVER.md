@@ -1,23 +1,21 @@
 # Öppna veckans version
 
-## Vecka 1–3 och steg v4-01
+## Vecka 1–3 och v4-01–v4-02
 
-Öppna `index.html` i webbläsaren eller använd Live Server. Dessa steg använder vanliga script och lokal data. Lokala statusändringar gäller tills sidan laddas om.
+Öppna `index.html` direkt eller med Live Server. Menyn länkar till `maskiner.html` och `kontakt.html`. Vecka 1 bygger sidstommen, vecka 2 fyller den med hårdkodat innehåll och vecka 3 utvecklar layouten. JavaScript börjar i `v4-01`. Lokala statusändringar gäller tills sidan laddas om.
 
-I `v1-01` skapas och kopplas HTML-, CSS- och JavaScript-filerna. Head innehåller sidinformation; header, main och footer är de synliga områden som fylls gradvis. I `v1-02` kommer verkligt textinnehåll, grundstil och det första statusklicket. Bilder och navigation tillkommer i vecka 2, layout och DOM i vecka 3 och sökning och statusfilter i `v4-01`.
+## v4-03: moduler med lokal data
 
-## Steg v4-02
+Öppna med Live Server. Moduler behöver HTTP. De tre maskinerna ligger fortfarande i en lokal JavaScript-array.
 
-Öppna projektet med Live Server. JavaScript använder nu moduler och behöver visas via HTTP. Datan är fortfarande hårdkodad och listan fungerar som tidigare.
+## Från v4-04: utbildarens mockserver
 
-## Vecka 5–9
+1. Kör `npm start` i projektmappen med Node.js 22 eller senare.
+2. Öppna http://localhost:3000 och navigera till Maskiner.
+3. Öppna http://localhost:3000/api/machines för JSON-svaret.
 
-1. Kör `npm start` med Node.js 22 eller senare.
-2. Öppna http://localhost:3000 för sidan.
-3. Öppna http://localhost:3000/api/machines för att läsa JSON.
+Servern visar både webbplatsens tre sidor och API:t. Inga npm-paket behöver installeras för att starta den. Den tillhandahålls av utbildaren; eleverna arbetar med frontend.
 
-I `v5-01` undersöker vi API-svaret i webbläsaren medan frontend använder lokal data. I `v5-02` hämtar frontend listan med fetch/GET. Nya maskiner sparas från vecka 6 och redigering från vecka 7. Statusknappen blir ett PATCH-anrop i `v8-01`; DELETE tillkommer i `v8-02`.
+I `v4-04` läser vi API-svaret separat. Från `v4-05` hämtas listan med GET. POST kommer i `v4-06`, PUT i `v4-08`, PATCH i `v4-10` och DELETE i `v4-11`.
 
-Servern är utbildarens färdiga verktyg och visar både sidan och API:t. Inga npm-paket behöver installeras för att starta den. Eleverna bygger ingen backend och behöver inget frontendramverk.
-
-Använder du Live Server i VS Code behöver övningsservern fortfarande köras. Projektets inställning skickar `/api` vidare till port 3000. Starta om Live Server efter byte till `v5`.
+Live Server kan också användas om mockservern körs. Projektets VS Code-inställning skickar `/api` vidare till port 3000. Starta om Live Server när inställningen tillkommer. Behåll API-adressen relativ till sidan för samma ursprung.
