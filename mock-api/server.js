@@ -9,7 +9,7 @@ const DEFAULT_FRONTEND_ROOT = path.resolve(
 );
 const PUBLIC_FILES = new Set([
   "index.html", "maskiner.html", "kontakt.html", "style.css",
-  "app.js", "api.js", "machines.js",
+  "app.js", "api.js", "machines.js", "kontakt.js",
 ]);
 
 function isPublicFile(relative) {

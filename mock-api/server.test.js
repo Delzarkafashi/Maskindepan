@@ -23,7 +23,7 @@ before(async () => {
   frontendRoot = path.join(temporaryDirectory, "frontend");
   fs.mkdirSync(frontendRoot);
   for (const name of ["index.html", "maskiner.html", "kontakt.html", "style.css",
-    "app.js", "api.js", "machines.js", "bilder"]) {
+    "app.js", "api.js", "machines.js", "kontakt.js", "bilder"]) {
     const filename = path.join(studentRoot, name);
     if (fs.existsSync(filename)) fs.cpSync(filename, path.join(frontendRoot, name), { recursive: true });
   }
@@ -317,6 +317,7 @@ test("elevens platta CSS JavaScript och bilder serveras från en separat mapp", 
     ['app.js', /text\/javascript/],
     ['api.js', /text\/javascript/],
     ['machines.js', /text\/javascript/],
+    ['kontakt.js', /text\/javascript/],
     ['bilder/excavator.svg', /image\/svg\+xml/],
   ]) {
     if (!fs.existsSync(path.join(frontendRoot, filename))) continue;

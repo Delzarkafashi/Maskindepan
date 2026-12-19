@@ -282,3 +282,102 @@ test('Avbryt återställer formuläret och misslyckade PUT, PATCH och DELETE beh
     await page.unroute('**/api/machines/m1');
   }
 });
+
+test('kontaktformuläret validerar och bevarar uppgifter utan att skicka meddelanden', async () => {
+  await page.goto(origin + '/kontakt.html');
+  const name = page.getByRole('textbox', { name: 'Namn', exact: true });
+  const email = page.getByRole('textbox', { name: 'E-post', exact: true });
+  const message = page.getByRole('textbox', { name: 'Meddelande', exact: true });
+  const button = page.getByRole('button', { name: 'Skicka', exact: true });
+  const feedback = page.locator('#contact-feedback');
+  await expect(button).toBeEnabled();
+  const submissions = [];
+  page.on('request', request => {
+    if (request.isNavigationRequest() || ['fetch', 'xhr'].includes(request.resourceType()) || request.method() !== 'GET') {
+      submissions.push(request.method() + ' ' + request.url());
+    }
+  });
+
+  await name.fill('   ');
+  await email.fill('anna@example.com');
+  await message.fill('Hej, jag vill hyra en maskin.');
+  await button.click();
+  assert.equal(await name.evaluate(input => input.checkValidity()), false);
+  await expect(feedback).toHaveText('');
+
+  await name.fill('Anna Andersson');
+  await email.fill('inte-en-adress');
+  await button.click();
+  assert.equal(await email.evaluate(input => input.checkValidity()), false);
+  await expect(feedback).toHaveText('');
+
+  await email.fill('anna@example.com');
+  await message.fill('Kort');
+  await button.click();
+  assert.equal(await message.evaluate(input => input.checkValidity()), false);
+  await expect(feedback).toHaveText('');
+
+  await message.fill('            ');
+  await button.click();
+  assert.equal(await message.evaluate(input => input.checkValidity()), false);
+  await expect(feedback).toHaveText('');
+
+  await name.fill('  Anna Andersson  ');
+  await message.fill('  Hej, jag vill hyra en maskin.  ');
+  await button.click();
+  await expect(feedback).toContainText('inget meddelande har skickats');
+  await expect(name).toHaveValue('Anna Andersson');
+  await expect(email).toHaveValue('anna@example.com');
+  await expect(message).toHaveValue('Hej, jag vill hyra en maskin.');
+  await expect(page).toHaveURL(origin + '/kontakt.html');
+  assert.deepEqual(submissions, [], 'Övningsformuläret får inte skicka data eller navigera');
+
+  await message.fill('Jag har också en fråga om leverans.');
+  await expect(feedback).toHaveText('');
+  await expect(name).toHaveValue('Anna Andersson');
+  await expect(email).toHaveValue('anna@example.com');
+  await expect(message).toHaveValue('Jag har också en fråga om leverans.');
+});
+
+test('kontaktformuläret fungerar på mobil och med etiketter Tab och Enter', async () => {
+  await page.setViewportSize({ width: 320, height: 900 });
+  await page.goto(origin + '/kontakt.html');
+  const name = page.getByRole('textbox', { name: 'Namn', exact: true });
+  const email = page.getByRole('textbox', { name: 'E-post', exact: true });
+  const message = page.getByRole('textbox', { name: 'Meddelande', exact: true });
+  const button = page.getByRole('button', { name: 'Skicka', exact: true });
+  await expect(button).toBeEnabled();
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+  const mobileName = await name.boundingBox();
+  const mobileEmail = await email.boundingBox();
+  assert.ok(Math.abs(mobileName.x - mobileEmail.x) <= 1 && mobileEmail.y > mobileName.y);
+
+  await page.locator('label[for="contact-name"]').click();
+  await expect(name).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(email).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(message).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(button).toBeFocused();
+
+  await name.fill('Anna Andersson');
+  await email.fill('anna@example.com');
+  await message.fill('Hej, jag vill hyra en maskin.');
+  const submissions = [];
+  page.on('request', request => {
+    if (request.isNavigationRequest() || ['fetch', 'xhr'].includes(request.resourceType()) || request.method() !== 'GET') {
+      submissions.push(request.method() + ' ' + request.url());
+    }
+  });
+  await name.press('Enter');
+  await expect(page.locator('#contact-feedback')).toContainText('inget meddelande har skickats');
+  await expect(page).toHaveURL(origin + '/kontakt.html');
+  assert.deepEqual(submissions, [], 'Enter får inte navigera eller skicka kontaktuppgifter');
+
+  await page.setViewportSize({ width: 1280, height: 900 });
+  const desktopName = await name.boundingBox();
+  const desktopEmail = await email.boundingBox();
+  assert.ok(desktopEmail.x > desktopName.x && Math.abs(desktopName.y - desktopEmail.y) <= 1);
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
+});

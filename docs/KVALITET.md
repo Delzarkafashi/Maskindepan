@@ -25,3 +25,7 @@ Välj elevprojektets `v4` eller `main`. Kör sedan `npm ci` och `npm test` från
 API- och webbläsartesterna använder tillfälliga data. Kurskontrollerna granskar fyra veckogrenar och nitton kodsteg. UI-testerna använder Playwright med Google Chrome. Om Chrome inte finns på den vanliga Windows-sökvägen kan utbildaren ange `CHROME_PATH` eller installera Playwright Chromium.
 
 Kurstesterna läser manifestet i lärarstödet och Git-grenarna i syskonmappen `../Maskinportalen`. Vid annan placering kan utbildaren sätta `COURSE_ROOT` för Git-repot och `FRONTEND_ROOT` för elevfilerna.
+
+## Kontaktformuläret
+
+Kontrollera att Skicka är inaktiv i vecka 2–3 och att Enter inte navigerar eller lägger uppgifter i URL:en. Från vecka 4: prova tomma fält, blanksteg, felaktig e-post och för kort meddelande. Giltiga uppgifter ska ge lokal återkoppling som tydligt säger att inget meddelande skickats. Inmatningen ska finnas kvar och tidigare återkoppling rensas vid ändring. Prova tangentbord och 320 px utan horisontell skroll.

@@ -5,7 +5,7 @@ Elevens projekt är en ren, platt mapp. Lärarstöd, mock-API, dokumentation och
 | Vecka | Innehåll |
 | --- | --- |
 | **1 – Sidstruktur, innehåll och grundstil** | Tre sidor, header, navigation, main, footer, korta texter och enkel CSS. |
-| **2 – Bilder, maskinkort och formgivning** | Hårdkodade maskiner, lokala bilder, kort, status, färger och avstånd. |
+| **2 – Bilder, maskinkort och formgivning** | Hårdkodade maskiner, lokala bilder, kort, kontaktformulär, färger och avstånd. |
 | **3 – Flexbox, Grid och mobilanpassning** | Navigationens layout, kortens rutnät, media queries och olika skärmbredder. |
 | **4 – JavaScript och hela API-flödet** | Klick, DOM, array, sökning, moduler, JSON, GET, POST, PUT, PATCH, DELETE och kvalitet. |
 
@@ -40,3 +40,7 @@ Eleverna bygger frontend. Mock-API och låtsasdatabas är förberedda av utbilda
 Kör `npm ci` och sedan `npm test` här i lärarstödet med elevmappen på `v4` eller `main`. Testerna använder tillfälliga data. `COURSE_ROOT` kan ange elevrepots plats för Git-kontrollerna och `FRONTEND_ROOT` platsen för webbläsartesterna.
 
 Tidigare lokala versioner är bevarade under taggarna `backup/2026-12-19/fore-ren-elevmapp/main` och `backup/2026-12-19/fore-ren-elevmapp/v1`–`backup/2026-12-19/fore-ren-elevmapp/v4`. Äldre stödverktyg, tidigare lokala API-data och VS Code-inställningen finns sparade i lärarstödet. Inga ändringar har skickats till GitHub.
+
+## Kontaktformuläret
+
+I `v2-02` byggs formuläret på kontaktsidan med namn, e-post, meddelande och grundstil. Skicka-knappen är inaktiv i vecka 2–3. I `v3-02` anpassas fälten för mobil och dator. Från `v4-01` tillkommer `kontakt.js` med submit-händelse, trimning, validering och återkoppling. Formuläret är en lokal övning och skickar inga meddelanden. Riktig leverans kräver ett separat förberett kontakt-API.

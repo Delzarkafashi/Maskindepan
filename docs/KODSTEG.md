@@ -12,7 +12,7 @@
 | v1-01 | Skapa rena HTML-sidor med en gemensam CSS-fil. |
 | v1-02 | Fyll sidstommen med meny text och grundstil. |
 | v2-01 | Ge maskinsidan ett bildkort och enkel kortstil. |
-| v2-02 | Fyll listan med tre bildkort och utveckla formgivningen. |
+| v2-02 | Bygg tre maskinkort och kontaktformulärets HTML och CSS. |
 | v3-01 | Ordna sidhuvud meny och maskinkort med Flexbox och Grid. |
 | v3-02 | Gör den statiska webbplatsen tydlig på mobil och dator. |
 | v4-01 | Aktivera statusknappar och räkna maskiner. |
@@ -32,3 +32,5 @@
 Manifestet ligger i lärarstödets gren `lararstod`. `commitSubject` pekar entydigt på stegets commit i elevgrenen. `files` är relativa sökvägar till elevens kod i samma commit. För API-introduktionen `v4-04` och kvalitetsgenomgången `v4-13` är elevkoden oförändrad; lärarhandledningen finns i manifestets separata `teacherFiles` i lärarstödet.
 
 Vecka 1 slutar med text, meny och grundstil. Vecka 2 bygger hårdkodade bildkort och vecka 3 deras responsiva layout. Inga JavaScript-filer finns före vecka 4. I vecka 4 kommer statusknappar, array/DOM och moduler före API-kopplingen. Läraren står för server och databas.
+
+Kontaktformuläret introduceras i `v2-02` med HTML/CSS, får responsiv layout i `v3-02` och validering och återkoppling från `v4-01` via `kontakt.js`. Ingen leverans sker i övningsformuläret.

@@ -39,7 +39,7 @@
       "id": "v2",
       "week": 2,
       "title": "Bilder, maskinkort och formgivning",
-      "description": "Hårdkodade maskiner, lokala bilder, kort, status, färger och avstånd.",
+      "description": "Hårdkodade maskiner, lokala bilder, kort, status, färger och avstånd. Kontaktformulär med namn, e-post och meddelande.",
       "steps": [
         {
           "id": "v2-01",
@@ -53,13 +53,14 @@
         },
         {
           "id": "v2-02",
-          "title": "Fyll listan med tre bildkort och utveckla formgivningen",
-          "description": "Utöka till tre staplade HTML-kort och arbeta vidare med färger och avstånd. Korten är statiska; JavaScript börjar vecka 4.",
+          "title": "Bygg tre maskinkort och kontaktformulärets HTML och CSS",
+          "description": "Utöka till tre staplade HTML-kort och arbeta vidare med färger och avstånd. Korten är statiska; JavaScript börjar vecka 4. Lägg även namn, e-post, meddelande och en inaktiv Skicka-knapp på kontaktsidan.",
           "files": [
+            "kontakt.html",
             "maskiner.html",
             "style.css"
           ],
-          "commitSubject": "v2-02: Fyll listan med tre bildkort och utveckla formgivningen"
+          "commitSubject": "v2-02: Fyll listan med tre bildkort och utveckla formgivningen (kontaktformulär)"
         }
       ]
     },
@@ -76,16 +77,16 @@
           "files": [
             "style.css"
           ],
-          "commitSubject": "v3-01: Ordna sidhuvud meny och maskinkort med Flexbox och Grid"
+          "commitSubject": "v3-01: Ordna sidhuvud meny och maskinkort med Flexbox och Grid (kontaktformulär)"
         },
         {
           "id": "v3-02",
           "title": "Gör den statiska webbplatsen tydlig på mobil och dator",
-          "description": "Anpassa rutnät, meny, bilder och avstånd med media queries. Prova smal och bred skärm samt tangentbord.",
+          "description": "Anpassa rutnät, meny, bilder och avstånd med media queries. Prova smal och bred skärm samt tangentbord. Anpassa kontaktformuläret till en kolumn på mobil och namn och e-post bredvid varandra på bredare skärmar.",
           "files": [
             "style.css"
           ],
-          "commitSubject": "v3-02: Gör den statiska webbplatsen tydlig på mobil och dator"
+          "commitSubject": "v3-02: Gör den statiska webbplatsen tydlig på mobil och dator (kontaktformulär)"
         }
       ]
     },
@@ -98,13 +99,15 @@
         {
           "id": "v4-01",
           "title": "Aktivera statusknappar och räkna maskiner",
-          "description": "Skapa app.js och lägg till statusknappar och räknare på maskinsidan. Öva variabler, villkor, funktioner, loop och klickhändelser.",
+          "description": "Skapa app.js och lägg till statusknappar och räknare på maskinsidan. Öva variabler, villkor, funktioner, loop och klickhändelser. Aktivera kontaktformuläret med separat kontakt.js, validera och visa lokal återkoppling utan att skicka meddelanden.",
           "files": [
             "app.js",
+            "kontakt.html",
+            "kontakt.js",
             "maskiner.html",
             "style.css"
           ],
-          "commitSubject": "v4-01: Aktivera statusknappar och räkna maskiner"
+          "commitSubject": "v4-01: Aktivera statusknappar och räkna maskiner (kontaktformulär)"
         },
         {
           "id": "v4-02",
@@ -114,7 +117,7 @@
             "app.js",
             "maskiner.html"
           ],
-          "commitSubject": "v4-02: Bygg kort från objekt och en array"
+          "commitSubject": "v4-02: Bygg kort från objekt och en array (kontaktformulär)"
         },
         {
           "id": "v4-03",
@@ -126,7 +129,7 @@
             "maskiner.html",
             "style.css"
           ],
-          "commitSubject": "v4-03: Filtrera maskinlistan och dela JavaScript i moduler"
+          "commitSubject": "v4-03: Filtrera maskinlistan och dela JavaScript i moduler (kontaktformulär)"
         },
         {
           "id": "v4-04",
@@ -137,7 +140,7 @@
             "machines.js",
             "maskiner.html"
           ],
-          "commitSubject": "v4-04: Undersök lärarens API och JSON-svar",
+          "commitSubject": "v4-04: Undersök lärarens API och JSON-svar (kontaktformulär)",
           "teacherFiles": [
             "docs/API.md"
           ]
@@ -152,7 +155,7 @@
             "machines.js",
             "maskiner.html"
           ],
-          "commitSubject": "v4-05: Hämta maskiner med GET från det färdiga API:t"
+          "commitSubject": "v4-05: Hämta maskiner med GET från det färdiga API:t (kontaktformulär)"
         },
         {
           "id": "v4-06",
@@ -164,7 +167,7 @@
             "maskiner.html",
             "style.css"
           ],
-          "commitSubject": "v4-06: Spara nya maskiner med formulär och POST"
+          "commitSubject": "v4-06: Spara nya maskiner med formulär och POST (kontaktformulär)"
         },
         {
           "id": "v4-07",
@@ -173,7 +176,7 @@
           "files": [
             "app.js"
           ],
-          "commitSubject": "v4-07: Visa validering väntan och sparfel"
+          "commitSubject": "v4-07: Visa validering väntan och sparfel (kontaktformulär)"
         },
         {
           "id": "v4-08",
@@ -183,7 +186,7 @@
             "api.js",
             "app.js"
           ],
-          "commitSubject": "v4-08: Redigera maskiner via formuläret och PUT"
+          "commitSubject": "v4-08: Redigera maskiner via formuläret och PUT (kontaktformulär)"
         },
         {
           "id": "v4-09",
@@ -193,7 +196,7 @@
             "app.js",
             "maskiner.html"
           ],
-          "commitSubject": "v4-09: Återställ redigeringsläget med Avbryt"
+          "commitSubject": "v4-09: Återställ redigeringsläget med Avbryt (kontaktformulär)"
         },
         {
           "id": "v4-10",
@@ -203,7 +206,7 @@
             "api.js",
             "app.js"
           ],
-          "commitSubject": "v4-10: Spara maskinstatus med PATCH"
+          "commitSubject": "v4-10: Spara maskinstatus med PATCH (kontaktformulär)"
         },
         {
           "id": "v4-11",
@@ -213,7 +216,7 @@
             "api.js",
             "app.js"
           ],
-          "commitSubject": "v4-11: Bekräfta och ta bort med DELETE"
+          "commitSubject": "v4-11: Bekräfta och ta bort med DELETE (kontaktformulär)"
         },
         {
           "id": "v4-12",
@@ -223,7 +226,7 @@
             "app.js",
             "machines.js"
           ],
-          "commitSubject": "v4-12: Kontrollera hämtade uppgifter och säkra bildval"
+          "commitSubject": "v4-12: Kontrollera hämtade uppgifter och säkra bildval (kontaktformulär)"
         },
         {
           "id": "v4-13",
@@ -234,7 +237,7 @@
             "app.js",
             "machines.js"
           ],
-          "commitSubject": "v4-13: Granska och prova hela projektets flöden",
+          "commitSubject": "v4-13: Granska och prova hela projektets flöden (kontaktformulär)",
           "teacherFiles": [
             "docs/KVALITET.md",
             "tests/ui.test.cjs",

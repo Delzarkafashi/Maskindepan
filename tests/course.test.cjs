@@ -48,7 +48,7 @@ function sourceFiles(ref) {
 
 function assertStudentFiles(files, label, hasJavaScript) {
   const rootFiles = ['.gitignore', ...pages, 'style.css'];
-  if (hasJavaScript) rootFiles.push('app.js', 'api.js', 'machines.js');
+  if (hasJavaScript) rootFiles.push('app.js', 'api.js', 'machines.js', 'kontakt.js');
   for (const file of files) {
     assert.ok(rootFiles.includes(file) || /^bilder\/[^/]+\.svg$/i.test(file),
       `${label}: elevfilen ${file} ligger utanför den enkla projektstrukturen`);
