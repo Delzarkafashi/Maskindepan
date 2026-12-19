@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="En övningswebbplats för att lära sig HTML, CSS och JavaScript.">
+  <title>Hem | Maskindepån</title>
+</head>
+<body>
+  <a class="hoppa-till-innehall" href="#huvudinnehall">Hoppa till innehållet</a>
+
+  <header class="sidhuvud">
+    <div class="inramning">
+      <a class="logotyp" href="index.html">Maskindepån</a>
+
+      <nav class="huvudmeny" aria-label="Huvudmeny">
+        <ul>
+          <li><a href="index.html" aria-current="page">Hem</a></li>
+          <li><a href="maskiner.html">Maskiner</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="inramning" id="huvudinnehall">
+    <section class="intro" aria-labelledby="startsida-rubrik">
+      <h1 id="startsida-rubrik">Rätt maskin för ditt bygge</h1>
+      <p>Hos Maskindepån hittar du små maskiner för stora idéer.</p>
+      <p>Den här webbplatsen är en kursövning. Inga riktiga bokningar görs.</p>
+      <a class="knapp" href="maskiner.html">Se våra maskiner</a>
+    </section>
+
+    <section aria-labelledby="sa-fungerar-det">
+      <h2 id="sa-fungerar-det">Så fungerar det</h2>
+      <ol class="steglista">
+        <li>Titta på maskinerna.</li>
+        <li>Välj en maskin som passar arbetet.</li>
+        <li>Öva på att fylla i kontaktformuläret.</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="dagens-maskin">
+      <h2 id="dagens-maskin">En maskin att lära känna</h2>
+      <figure class="maskinfigur">
+        <img src="assets/images/gravmaskin.svg" width="320" height="200" alt="Gul grävmaskin med skopa och larvband.">
+        <figcaption>En liten grävmaskin passar när utrymmet är begränsat.</figcaption>
+      </figure>
+    </section>
+
+    <section class="ovningsruta" aria-labelledby="tryggt-val">
+      <h2 id="tryggt-val">Tänk efter före ditt val</h2>
+      <p>Vad behöver du flytta? Hur mycket plats finns på arbetsområdet?</p>
+      <ul>
+        <li>Välj storlek efter arbetsplatsen.</li>
+        <li>Planera hur materialet ska flyttas.</li>
+        <li>Läs alltid maskinens säkerhetsanvisningar vid riktig användning.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="sidfot">
+    <div class="inramning">
+      <p>Maskindepån – ett påhittat företag i en kursövning.</p>
+      <p><a href="kontakt.html#kontaktformular">Hitta kontaktformuläret</a></p>
+    </div>
+  </footer>
+</body>
+</html>

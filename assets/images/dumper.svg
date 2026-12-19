@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+  <title>En orange dumper</title>
+  <rect width="320" height="200" rx="16" fill="#eef4f7"/>
+  <path d="M25 168H295" stroke="#90a5af" stroke-width="4"/>
+  <path d="M58 139V100H115L140 139Z" fill="#e58b48"/>
+  <path d="M66 100V66H109L123 100Z" fill="#e58b48" stroke="#a95725" stroke-width="3"/>
+  <path d="M74 93V74H104L113 93Z" fill="#c6e4ed"/>
+  <path d="M130 84H264L244 133H151Z" fill="#efa568" stroke="#b86936" stroke-width="3"/>
+  <rect x="116" y="134" width="137" height="12" rx="4" fill="#596d78"/>
+  <circle cx="88" cy="147" r="23" fill="#263e4a"/>
+  <circle cx="88" cy="147" r="10" fill="#a5b6be"/>
+  <circle cx="211" cy="147" r="23" fill="#263e4a"/>
+  <circle cx="211" cy="147" r="10" fill="#a5b6be"/>
+</svg>

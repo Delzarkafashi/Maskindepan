@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+  <title>En blå hjullastare</title>
+  <rect width="320" height="200" rx="16" fill="#eef4f7"/>
+  <path d="M25 168H295" stroke="#90a5af" stroke-width="4"/>
+  <path d="M62 139V105H172L195 139Z" fill="#568ebc"/>
+  <path d="M92 104V65H137L154 104Z" fill="#568ebc" stroke="#315675" stroke-width="3"/>
+  <path d="M100 96V73H132L142 96Z" fill="#c6e4ed"/>
+  <path d="M179 117L231 136" fill="none" stroke="#426e95" stroke-width="13" stroke-linecap="round"/>
+  <path d="M230 121L250 144H284V160H239L220 141Z" fill="#596d78"/>
+  <circle cx="91" cy="147" r="23" fill="#263e4a"/>
+  <circle cx="91" cy="147" r="10" fill="#a5b6be"/>
+  <circle cx="176" cy="147" r="23" fill="#263e4a"/>
+  <circle cx="176" cy="147" r="10" fill="#a5b6be"/>
+</svg>

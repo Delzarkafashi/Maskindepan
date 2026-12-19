@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="En övningswebbplats för att lära sig HTML, CSS och JavaScript.">
+  <title>Kontakt | Maskindepån</title>
+</head>
+<body>
+  <a class="hoppa-till-innehall" href="#huvudinnehall">Hoppa till innehållet</a>
+
+  <header class="sidhuvud">
+    <div class="inramning">
+      <a class="logotyp" href="index.html">Maskindepån</a>
+
+      <nav class="huvudmeny" aria-label="Huvudmeny">
+        <ul>
+          <li><a href="index.html">Hem</a></li>
+          <li><a href="maskiner.html">Maskiner</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="inramning" id="huvudinnehall">
+    <section class="intro" aria-labelledby="kontakt-rubrik">
+      <h1 id="kontakt-rubrik">Kontakta Maskindepån</h1>
+      <p>Här tränar vi på ett tydligt och tillgängligt formulär.</p>
+      <p>Exempeladress: <a href="mailto:kontakt@maskindepan.example">kontakt@maskindepan.example</a></p>
+    </section>
+
+    <section aria-labelledby="formular-rubrik">
+      <h2 id="formular-rubrik">Din övningsförfrågan</h2>
+      <p id="kontakt-hjalp">Använd påhittade uppgifter. Inget skickas eller sparas.</p>
+      <p>Skicka-knappen aktiveras när vi skriver formulärets JavaScript i vecka 4.</p>
+
+      <form class="formular" id="kontaktformular" aria-describedby="kontakt-hjalp">
+        <fieldset>
+          <legend>Dina uppgifter</legend>
+
+          <div class="formularfalt">
+            <label for="kontakt-namn">Namn</label>
+            <input id="kontakt-namn" name="namn" type="text" autocomplete="name" required minlength="2" maxlength="80">
+          </div>
+
+          <div class="formularfalt">
+            <label for="kontakt-epost">E-post</label>
+            <input id="kontakt-epost" name="epost" type="email" autocomplete="email" required maxlength="120">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Vad vill du öva på att fråga om?</legend>
+
+          <div class="formularfalt">
+            <label for="kontakt-maskin">Välj en maskintyp</label>
+            <select id="kontakt-maskin" name="maskin" required>
+              <option value="">Välj en typ</option>
+              <option value="gravmaskin">Grävmaskin</option>
+              <option value="hjullastare">Hjullastare</option>
+              <option value="dumper">Dumper</option>
+            </select>
+          </div>
+
+          <div class="formularfalt">
+            <label for="kontakt-text">Meddelande</label>
+            <textarea id="kontakt-text" name="meddelande" rows="5" required minlength="10" maxlength="500" aria-describedby="meddelande-hjalp"></textarea>
+            <p class="information" id="meddelande-hjalp">Skriv minst 10 tecken och använd inga riktiga personuppgifter.</p>
+          </div>
+        </fieldset>
+
+        <button class="knapp" type="submit" disabled>Prova förfrågan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="sidfot">
+    <div class="inramning">
+      <p>Maskindepån – ett påhittat företag i en kursövning.</p>
+      <p><a href="kontakt.html#kontaktformular">Hitta kontaktformuläret</a></p>
+    </div>
+  </footer>
+</body>
+</html>

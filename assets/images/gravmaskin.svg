@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+  <title>En gul grävmaskin</title>
+  <rect width="320" height="200" rx="16" fill="#eef4f7"/>
+  <path d="M25 168H295" stroke="#90a5af" stroke-width="4"/>
+  <rect x="54" y="142" width="154" height="26" rx="13" fill="#263e4a"/>
+  <circle cx="77" cy="155" r="8" fill="#a5b6be"/>
+  <circle cx="185" cy="155" r="8" fill="#a5b6be"/>
+  <path d="M78 141V105H145L165 141Z" fill="#f3bd45"/>
+  <path d="M86 104V65H132L149 104Z" fill="#f3bd45" stroke="#986e16" stroke-width="3"/>
+  <path d="M94 96V73H127L138 96Z" fill="#b9dce8"/>
+  <path d="M158 115L198 64L241 102" fill="none" stroke="#e9a926" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M238 100L258 130L280 133L273 151H249L230 120Z" fill="#596d78"/>
+</svg>

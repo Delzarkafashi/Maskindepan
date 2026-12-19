@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="En övningswebbplats för att lära sig HTML, CSS och JavaScript.">
+  <title>Maskiner | Maskindepån</title>
+</head>
+<body>
+  <a class="hoppa-till-innehall" href="#huvudinnehall">Hoppa till innehållet</a>
+
+  <header class="sidhuvud">
+    <div class="inramning">
+      <a class="logotyp" href="index.html">Maskindepån</a>
+
+      <nav class="huvudmeny" aria-label="Huvudmeny">
+        <ul>
+          <li><a href="index.html">Hem</a></li>
+          <li><a href="maskiner.html" aria-current="page">Maskiner</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="inramning" id="huvudinnehall">
+    <section class="intro" aria-labelledby="maskiner-rubrik">
+      <h1 id="maskiner-rubrik">Våra maskiner</h1>
+      <p>Jämför maskinernas typ, dagspris och status.</p>
+    </section>
+
+    <section aria-labelledby="maskinlista-rubrik">
+      <h2 id="maskinlista-rubrik">Maskinlistan</h2>
+
+      <ul class="maskinlista" id="maskinlista">
+        <li class="maskinkort">
+          <img src="assets/images/gravmaskin.svg" width="320" height="200" alt="Gul grävmaskin med skopa och larvband.">
+          <h3>Lilla grävaren</h3>
+          <p>Grävmaskin</p>
+          <p>950 kr per dag</p>
+          <p class="status status-ledig">Ledig</p>
+        </li>
+        <li class="maskinkort">
+          <img src="assets/images/hjullastare.svg" width="320" height="200" alt="Blå hjullastare med stor skopa.">
+          <h3>Stadiga hjullastaren</h3>
+          <p>Hjullastare</p>
+          <p>1200 kr per dag</p>
+          <p class="status status-uthyrd">Uthyrd</p>
+        </li>
+        <li class="maskinkort">
+          <img src="assets/images/dumper.svg" width="320" height="200" alt="Orange dumper med öppet lastflak.">
+          <h3>Smidiga dumpern</h3>
+          <p>Dumper</p>
+          <p>800 kr per dag</p>
+          <p class="status status-ledig">Ledig</p>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="pris-information">
+      <h2 id="pris-information">Om priserna</h2>
+      <p>Alla priser och maskiner är påhittade. Använd listan för att träna på webbutveckling.</p>
+      <a href="kontakt.html">Fortsätt till kontaktformuläret</a>
+    </section>
+  </main>
+
+  <footer class="sidfot">
+    <div class="inramning">
+      <p>Maskindepån – ett påhittat företag i en kursövning.</p>
+      <p><a href="kontakt.html#kontaktformular">Hitta kontaktformuläret</a></p>
+    </div>
+  </footer>
+</body>
+</html>
