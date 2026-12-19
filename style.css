@@ -24,6 +24,7 @@ h1, a {
 
 nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
   background-color: #755000;
   padding: 12px;
@@ -40,6 +41,8 @@ nav a[aria-current="page"] {
 }
 
 .machine-card {
+  min-width: 0;
+  overflow-wrap: break-word;
   background-color: white;
   padding: 16px;
   border: 1px solid #ccc;
@@ -68,6 +71,35 @@ img {
 
 .service {
   color: #a12622;
+}
+
+@media (max-width: 899px) {
+  .machine-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 599px) {
+  body {
+    padding: 12px;
+  }
+
+  header, main, footer {
+    padding: 12px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  .machine-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+a:focus-visible {
+  outline: 3px solid #176a9b;
+  outline-offset: 3px;
 }
 
 
@@ -99,6 +131,7 @@ input, select {
 form {
   margin: 20px 0;
 }
+
 
 /* Kontaktformuläret får innehåll och grundstil i vecka 2. */
 .contact-form {
@@ -140,4 +173,21 @@ form {
 .contact-form button:disabled {
   opacity: 0.65;
   cursor: default;
+}
+
+
+/* Vecka 3: två formulärkolumner när skärmens bredd räcker. */
+@media (min-width: 600px) {
+  .contact-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible,
+.contact-form button:focus-visible {
+  outline: 3px solid #176a9b;
+  outline-offset: 3px;
 }
