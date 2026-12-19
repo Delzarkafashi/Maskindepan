@@ -4,9 +4,9 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v2 – Hårdkodat innehåll och enkel CSS
 
-Aktuellt kodsteg: **v2-01 – Fyll sidorna med innehåll och ett hårdkodat bildkort**.
+Aktuellt kodsteg: **v2-02 – Utöka HTML-listan till tre statiska maskinkort**.
 
-Lägg namn och text i header och main, kontakt i footer samt en maskin med bild på maskinsidan. Börja med enkel CSS.
+Skriv ytterligare två maskiner direkt i HTML och utveckla kortens enkla stil. Statusknapparna är ännu inaktiva.
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. Använd menyn för att öppna Maskiner och Kontakt.
 
