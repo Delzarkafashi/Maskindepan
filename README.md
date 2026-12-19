@@ -4,11 +4,11 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v4 – JavaScript och hela API-flödet
 
-Aktuellt kodsteg: **v4-03 – Sök och filtrera lokal data i JavaScript-moduler**.
+Aktuellt kodsteg: **v4-04 – Läs JSON från utbildarens färdiga mock-API**.
 
-Lägg till sökfält och statusval. Samla lokal data och gemensamma värden i en modul och öppna med Live Server.
+Starta den förberedda servern och öppna /api/machines. Läs GET-svaret och dess JSON; frontend använder ännu lokal data.
 
-Öppna `index.html` med Live Server. Från detta steg använder JavaScript moduler och behöver HTTP. Maskinlistan är fortfarande lokal.
+Starta utbildarens förberedda server med `npm start` och öppna http://localhost:3000. Använd menyn för att gå till Maskiner, eller öppna http://localhost:3000/maskiner.html. Inga npm-paket behöver installeras för att starta servern. Node.js 22 eller senare behövs.
 
 ## Veckoplanering
 
