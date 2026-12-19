@@ -43,6 +43,7 @@ nav a[aria-current="page"] {
   padding: 16px;
   border: 1px solid #ccc;
   border-radius: 6px;
+  line-height: 1.5;
 }
 
 .machine-card + .machine-card {
@@ -64,4 +65,47 @@ img {
 
 .service {
   color: #a12622;
+}
+
+
+/* Kontaktformuläret får innehåll och grundstil i vecka 2. */
+.contact-form {
+  max-width: 640px;
+  margin: 20px 0;
+}
+
+.contact-field {
+  margin-bottom: 16px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.contact-form input, .contact-form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  font: inherit;
+  padding: 10px 20px;
+  color: white;
+  background-color: #755000;
+  border: 0;
+  border-radius: 4px;
+}
+
+.contact-form button:disabled {
+  opacity: 0.65;
+  cursor: default;
 }
