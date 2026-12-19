@@ -2,11 +2,11 @@
 
 En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Samma tre sidor växer fram under fyra veckor: först struktur, sedan hårdkodat innehåll, därefter layout och sist JavaScript med hela API-flödet.
 
-## Den här grenen: v1 – Struktur och navigation
+## Den här grenen: v2 – Hårdkodat innehåll och enkel CSS
 
-Aktuellt kodsteg: **v1-02 – Koppla ihop sidstommarna med en gemensam meny**.
+Aktuellt kodsteg: **v2-01 – Fyll sidorna med innehåll och ett hårdkodat bildkort**.
 
-Länka mellan Hem, Maskiner och Kontakt. Sidområdena kan vara tomma; prova att byta sida och hitta tillbaka.
+Lägg namn och text i header och main, kontakt i footer samt en maskin med bild på maskinsidan. Börja med enkel CSS.
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. Använd menyn för att öppna Maskiner och Kontakt.
 
