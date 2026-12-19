@@ -1,1 +1,33 @@
-/* Sidans utseende byggs i nästa steg. */
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header, main, footer {
+  margin-bottom: 20px;
+}
+
+.site-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+h1, a {
+  color: #755000;
+}
+
+nav a {
+  margin-right: 16px;
+}
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
