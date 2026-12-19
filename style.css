@@ -103,6 +103,13 @@ a:focus-visible {
 }
 
 
+button {
+  font: inherit;
+  padding: 8px;
+  cursor: pointer;
+}
+
+
 /* Kontaktformuläret får innehåll och grundstil i vecka 2. */
 .contact-form {
   max-width: 640px;
