@@ -1,34 +1,81 @@
-const cards = document.querySelectorAll('.machine-card');
+const machines = [
+  {
+    id: 'm1',
+    name: 'Volvo EC220 E',
+    type: 'Grävmaskin',
+    status: 'available',
+    image: 'bilder/excavator.svg',
+  },
+  {
+    id: 'm2',
+    name: 'Volvo L120H',
+    type: 'Hjullastare',
+    status: 'rented',
+    image: 'bilder/loader.svg',
+  },
+  {
+    id: 'm3',
+    name: 'Volvo A30G',
+    type: 'Dumper',
+    status: 'service',
+    image: 'bilder/dumper.svg',
+  },
+];
+
+const statusLabels = {
+  available: 'Tillgänglig',
+  rented: 'Uthyrd',
+  service: 'På service',
+};
+
+const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
 
-function countAvailable() {
+function nextStatus(status) {
+  if (status === 'available') return 'rented';
+  if (status === 'rented') return 'service';
+  return 'available';
+}
+
+function renderMachines() {
+  list.replaceChildren();
   let count = 0;
-  for (const card of cards) {
-    if (card.querySelector('.available')) {
+
+  for (const machine of machines) {
+    const card = document.createElement('article');
+    card.className = 'machine-card';
+
+    const heading = document.createElement('h2');
+    heading.textContent = machine.name;
+
+    const image = document.createElement('img');
+    image.src = machine.image;
+    image.alt = machine.type;
+    image.width = 300;
+
+    const type = document.createElement('p');
+    type.textContent = machine.type;
+
+    const status = document.createElement('p');
+    status.textContent = statusLabels[machine.status];
+    status.className = machine.status;
+
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = 'Byt status';
+    button.addEventListener('click', () => {
+      machine.status = nextStatus(machine.status);
+      renderMachines();
+    });
+
+    card.append(heading, image, type, status, button);
+    list.append(card);
+
+    if (machine.status === 'available') {
       count = count + 1;
     }
   }
   countElement.textContent = count;
 }
 
-for (const card of cards) {
-  const status = card.querySelector('.machine-status');
-  const button = card.querySelector('button');
-
-  button.addEventListener('click', () => {
-    if (status.classList.contains('available')) {
-      status.textContent = 'Uthyrd';
-      status.className = 'machine-status rented';
-    } else if (status.classList.contains('rented')) {
-      status.textContent = 'På service';
-      status.className = 'machine-status service';
-    } else {
-      status.textContent = 'Tillgänglig';
-      status.className = 'machine-status available';
-    }
-    countAvailable();
-  });
-  button.disabled = false;
-}
-
-countAvailable();
+renderMachines();
