@@ -2,7 +2,7 @@
 
 En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Samma tre sidor växer fram under fyra veckor: först struktur, sedan hårdkodat innehåll, därefter layout och sist JavaScript med hela API-flödet.
 
-## Den här grenen: v4 – JavaScript och hela API-flödet
+## Den här grenen: main – Det färdiga fyraveckorsprojektet
 
 Aktuellt kodsteg: **v4-13 – Prova fyraveckorsprojektets flöden och granska kvalitet**.
 
