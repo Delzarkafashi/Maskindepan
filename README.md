@@ -2,11 +2,11 @@
 
 En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Samma tre sidor växer fram under fyra veckor: först struktur, sedan hårdkodat innehåll, därefter layout och sist JavaScript med hela API-flödet.
 
-## Den här grenen: v3 – Layout med Flexbox Grid och mobilanpassning
+## Den här grenen: v4 – JavaScript och hela API-flödet
 
-Aktuellt kodsteg: **v3-02 – Anpassa sidornas layout för mobil och dator**.
+Aktuellt kodsteg: **v4-01 – Aktivera maskinernas statusknappar med JavaScript**.
 
-Använd media queries och flexibla bilder. Prova menyn, korten och tangentbordsfokus på smala och breda skärmar.
+Börja med variabler, villkor och klickhändelser. Koppla de befintliga HTML-korten med en loop och visa en räknare. Ändringar är lokala.
 
 Öppna `index.html` direkt i webbläsaren eller med Live Server. Använd menyn för att öppna Maskiner och Kontakt.
 
