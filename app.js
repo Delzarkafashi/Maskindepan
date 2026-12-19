@@ -1,4 +1,8 @@
-import { machines, statusLabels } from './machines.js';
+import { statusLabels } from './machines.js';
+import { getMachines } from './api.js';
+
+let machines = [];
+const message = document.querySelector('#message');
 
 const list = document.querySelector('#machine-list');
 const countElement = document.querySelector('#available-count');
@@ -67,4 +71,14 @@ statusFilter.addEventListener('change', renderMachines);
 search.disabled = false;
 statusFilter.disabled = false;
 
-renderMachines();
+async function start() {
+  try {
+    machines = await getMachines();
+    renderMachines();
+    message.textContent = '';
+  } catch (error) {
+    message.textContent = 'Kunde inte hämta maskiner. ' + error.message + ' Ladda om sidan för att försöka igen.';
+  }
+}
+
+start();
