@@ -21,3 +21,11 @@ export async function createMachine(machine) {
     body: JSON.stringify(machine),
   });
 }
+
+export async function updateMachine(id, machine) {
+  return request(API_URL + '/' + encodeURIComponent(id), {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(machine),
+  });
+}
