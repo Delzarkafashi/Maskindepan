@@ -13,6 +13,13 @@ export async function getMachines() {
   return request(API_URL);
 }
 
+export async function changeMachineStatus(id, status) {
+  return request(API_URL + '/' + encodeURIComponent(id), {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ status }),
+  });
+}
 
 export async function createMachine(machine) {
   return request(API_URL, {

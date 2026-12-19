@@ -4,9 +4,9 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v4 – JavaScript och hela API-flödet
 
-Aktuellt kodsteg: **v4-09 – Avbryt redigering och återställ formulärets fokus**.
+Aktuellt kodsteg: **v4-10 – Spara statusknappens ändringar med PATCH**.
 
-Lägg till Avbryt och återställ fält, rubrik, knapptext och redigeringsläge. Flytta fokus till namn-fältet.
+Ersätt lokala statusbyten med PATCH. Uppdatera listan efter lyckat svar och behåll tidigare status vid fel.
 
 Starta utbildarens förberedda server med `npm start` och öppna http://localhost:3000. Använd menyn för att gå till Maskiner, eller öppna http://localhost:3000/maskiner.html. Inga npm-paket behöver installeras för att starta servern. Node.js 22 eller senare behövs.
 
