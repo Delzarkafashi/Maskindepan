@@ -1,4 +1,4 @@
-import { statusLabels } from './machines.js';
+import { statusLabels, machineImages, validateMachines } from './machines.js';
 import { getMachines, changeMachineStatus, createMachine, updateMachine, deleteMachine } from './api.js';
 
 let machines = [];
@@ -58,7 +58,7 @@ function renderMachines() {
     heading.textContent = machine.name;
 
     const image = document.createElement('img');
-    image.src = machine.image;
+    image.src = machineImages[machine.type];
     image.alt = machine.type;
     image.width = 300;
 
@@ -183,7 +183,7 @@ form.addEventListener('submit', async event => {
 async function start() {
   setBusy(true);
   try {
-    machines = await getMachines();
+    machines = validateMachines(await getMachines());
     loaded = true;
     renderMachines();
     message.textContent = '';
