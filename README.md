@@ -4,9 +4,9 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v4 – JavaScript och hela API-flödet
 
-Aktuellt kodsteg: **v4-12 – Kontrollera API-data och visa text och bilder säkert**.
+Aktuellt kodsteg: **v4-13 – Prova fyraveckorsprojektets flöden och granska kvalitet**.
 
-Validera hämtade maskiner, välj bilder från den egna listan och visa användarens och API:ts text med textContent.
+Prova navigation, mobil, formulär och hela API-flödet. Granska ett litet AI-förslag och kör utbildarens färdiga kontroller.
 
 Starta utbildarens förberedda server med `npm start` och öppna http://localhost:3000. Använd menyn för att gå till Maskiner, eller öppna http://localhost:3000/maskiner.html. Inga npm-paket behöver installeras för att starta servern. Node.js 22 eller senare behövs.
 
