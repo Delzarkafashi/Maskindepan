@@ -74,3 +74,23 @@ button {
   font: inherit;
   padding: 8px;
 }
+
+/* Navigationen ordnas med Flexbox och maskinkorten med Grid. */
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  margin-right: 0;
+}
+
+.machine-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.machine-card + .machine-card {
+  margin-top: 0;
+}
