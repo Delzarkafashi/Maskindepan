@@ -4,9 +4,9 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v4 – JavaScript och hela API-flödet
 
-Aktuellt kodsteg: **v4-04 – Läs JSON från utbildarens färdiga mock-API**.
+Aktuellt kodsteg: **v4-05 – Hämta maskiner från API med fetch och GET**.
 
-Starta den förberedda servern och öppna /api/machines. Läs GET-svaret och dess JSON; frontend använder ännu lokal data.
+Ersätt den lokala maskinlistan med GET. Använd async/await och visa ett begripligt fel om listan inte kan hämtas.
 
 Starta utbildarens förberedda server med `npm start` och öppna http://localhost:3000. Använd menyn för att gå till Maskiner, eller öppna http://localhost:3000/maskiner.html. Inga npm-paket behöver installeras för att starta servern. Node.js 22 eller senare behövs.
 
