@@ -4,9 +4,9 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v4 – JavaScript och hela API-flödet
 
-Aktuellt kodsteg: **v4-11 – Ta bort maskiner med bekräftelse och DELETE**.
+Aktuellt kodsteg: **v4-12 – Kontrollera API-data och visa text och bilder säkert**.
 
-Bekräfta borttagning och hantera API:ts tomma 204-svar. Uppdatera lista, räknare och eventuell redigering.
+Validera hämtade maskiner, välj bilder från den egna listan och visa användarens och API:ts text med textContent.
 
 Starta utbildarens förberedda server med `npm start` och öppna http://localhost:3000. Använd menyn för att gå till Maskiner, eller öppna http://localhost:3000/maskiner.html. Inga npm-paket behöver installeras för att starta servern. Node.js 22 eller senare behövs.
 
