@@ -4,9 +4,9 @@ En liten webbplats för maskiner, byggd med HTML, CSS och vanlig JavaScript. Sam
 
 ## Den här grenen: v4 – JavaScript och hela API-flödet
 
-Aktuellt kodsteg: **v4-06 – Lägg till maskiner med formulär och POST**.
+Aktuellt kodsteg: **v4-07 – Validera formuläret och behåll uppgifter vid fel**.
 
-Bygg ett formulär med namn och typ. Spara med POST och skydda mot sparning före laddning och under väntande anrop.
+Trimma namn, kontrollera inmatning och visa väntan och API-fel. Återställ formulär och filter först efter lyckat sparande.
 
 Starta utbildarens förberedda server med `npm start` och öppna http://localhost:3000. Använd menyn för att gå till Maskiner, eller öppna http://localhost:3000/maskiner.html. Inga npm-paket behöver installeras för att starta servern. Node.js 22 eller senare behövs.
 
